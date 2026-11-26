@@ -1,6 +1,6 @@
 # Scansa : texte intégral des pages de scansa.fr
 
-Information générale sur le droit français, à jour au 17 novembre 2026. Ne remplace pas l'avis d'un professionnel du droit.
+Information générale sur le droit français, à jour au 26 novembre 2026. Ne remplace pas l'avis d'un professionnel du droit.
 
 ---
 
@@ -155,7 +155,10 @@ Acte extrajudiciaire reçu : les délais
 Tous les guides
 Outils gratuits
 Des calculs simples qui citent l’article appliqué et tournent dans votre navigateur.
+Quittance de loyer à imprimer
 Restitution du dépôt de garantie
+Prix d’un état des lieux
+Congé du bail commercial
 Préavis du locataire
 Période d’essai
 Validité d’un justificatif
@@ -226,7 +229,7 @@ Sur ce site, nous comptons les visites pour savoir quelles pages sont lues et d�
 04 Vos droits (RGPD)
 Conformément au Règlement Général sur la Protection des Données (RGPD), vous disposez des droits suivants concernant vos données personnelles :
 Droit d’accès et de rectification
-Droit à l’effacement (droit à l’oubli)
+Droit à l’effacement (droit à l’oubli) : voir comment supprimer votre compte et vos données
 Droit à la limitation du traitement et à l’opposition
 Droit à la portabilité de vos données
 05 Nous contacter
@@ -323,7 +326,7 @@ La loi du 6 juillet 1989 énumère vingt clauses qu’un bail d’habitation ne 
 Télécharger sur App Store
 Obtenir sur Google Play
 Ce que Scansa vérifie Clauses interdites Les chiffres Les papiers Impayés Vide ou meublé Questions fréquentes
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Une clause interdite par l’article 4 de la loi du 6 juillet 1989 est réputée non écrite : le bail tient, elle seule tombe.
 Dépôt de garantie : un mois de loyer hors charges en location vide, deux mois en meublé, aucun en bail mobilité.
@@ -497,7 +500,7 @@ L’agence peut-elle me facturer l’état des lieux de sortie ?
 Non. Seul l’état des lieux d’entrée peut donner lieu à des honoraires à la charge du locataire, plafonnés à 3,03 € par mètre carré en 2026. À la sortie, la seule dépense partagée est celle d’un professionnel habilité, quand l’état des lieux n’a pas pu être établi à l’amiable.
 Un bail déjà signé peut-il encore être contesté ?
 Oui. Une clause réputée non écrite le reste après la signature. Pour réclamer une somme versée à tort, vous disposez de trois ans à compter du jour où vous avez connu les faits (article 7-1 de la loi du 6 juillet 1989).
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -509,7 +512,7 @@ Accueil / Guides / Dépôt de garantie : le maximum légal
 Guide · Location
 Dépôt de garantie : le maximum légal et le délai pour le récupérer
 Un mois de loyer hors charges en location vide, deux mois en meublé, rien en bail mobilité. Le bailleur a ensuite un ou deux mois pour le rendre, à compter de la remise des clés.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Location vide : un mois de loyer hors charges au plus (article 22).
 Meublé : deux mois au plus (article 25-6). Bail mobilité : aucun dépôt (article 25-17).
@@ -554,7 +557,7 @@ Puis-je ne pas payer le dernier mois de loyer et laisser le dépôt en échange 
 Non. Le loyer est dû jusqu’à la fin du préavis, et le dépôt de garantie n’est pas une avance sur loyer : il se règle après la remise des clés, une fois les comptes faits.
 Que risque le bailleur qui rend le dépôt en retard ?
 Une majoration de 10 % du loyer mensuel hors charges pour chaque mois de retard commencé. Elle n’est pas due si le retard vient de ce que le locataire n’a pas communiqué sa nouvelle adresse.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -566,7 +569,7 @@ Accueil / Guides / Assurance habitation imposée par le bailleur
 Guide · Location
 Le bailleur peut-il vous imposer son assurance habitation ?
 Non. Vous devez être assuré, pas chez l’assureur qu’il a choisi. La clause qui désigne une compagnie est réputée non écrite.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 L’assurance des risques locatifs est obligatoire pour le locataire (article 7 g).
 La clause qui impose la compagnie du bailleur est réputée non écrite (article 4 b).
@@ -601,24 +604,25 @@ Que risque un locataire qui n’est pas assuré ?
 Le bailleur peut le mettre en demeure puis, un mois plus tard, assurer le logement pour son compte et lui refacturer la prime, majorée de 10 % au plus. Si le bail contient une clause résolutoire pour défaut d’assurance, il peut aussi la faire jouer, un mois après un commandement resté sans effet.
 Le bailleur peut-il me demander l’attestation tous les ans ?
 Oui. L’article 7 g prévoit que le locataire justifie de son assurance à la remise des clés, puis chaque année à la demande du bailleur.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
 
-## Frais d’état des lieux : qui paie, à l’entrée et à la sortie ? | Scansa
+## Prix d’un état des lieux : qui paie, combien au m² ? | Scansa
 URL : https://scansa.fr/guides/frais-etat-des-lieux.html
 
 Accueil / Guides / État des lieux : qui paie quoi
 Guide · Location
 Frais d’état des lieux : qui paie, à l’entrée et à la sortie ?
 À l’entrée, l’agence peut facturer au locataire une part plafonnée. À la sortie, rien ne peut être mis à sa charge, sauf le recours partagé à un professionnel habilité.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 À l’entrée : des honoraires d’agence plafonnés à 3,03 € par m² en 2026, et jamais plus que la part du bailleur.
 À la sortie : rien ne peut être facturé au locataire (article 4 k).
 Professionnel habilité : coût partagé par moitié, seulement quand l’état des lieux amiable est impossible.
 Vous avez dix jours pour faire compléter l’état des lieux d’entrée.
+Pour calculer votre part selon la surface : le calcul du prix de l’état des lieux .
 01 À l’entrée dans le logement
 Entre un bailleur et un locataire qui s’en chargent eux-mêmes, l’état des lieux ne coûte rien. Quand une agence l’établit, ses honoraires sont partagés entre les deux parties. La part du locataire ne peut pas dépasser celle du bailleur, ni un plafond fixé par mètre carré de surface habitable : 3,03 € en 2026.
 Pour un logement de 40 m², cela donne 121,20 € au plus. Le plafond est révisé chaque année.
@@ -651,7 +655,7 @@ Que se passe-t-il s’il n’y a pas eu d’état des lieux d’entrée ?
 Le locataire est présumé avoir reçu le logement en bon état de réparations locatives, sauf preuve contraire. Le bailleur qui a lui-même empêché l’état des lieux ne peut pas invoquer cette présomption.
 Puis-je faire corriger l’état des lieux d’entrée après l’avoir signé ?
 Oui, dans les dix jours qui suivent, en demandant au bailleur de le compléter. Pour les éléments de chauffage, vous avez le premier mois de la période de chauffe.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -663,7 +667,7 @@ Accueil / Guides / Colocation : la clause de solidarité
 Guide · Location
 Clause de solidarité en colocation : jusqu’à quand êtes-vous engagé ?
 Tant que vous êtes au bail, le bailleur peut vous réclamer tout le loyer. Après votre congé, la loi limite cet engagement à six mois au plus.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Avec une clause de solidarité, chaque colocataire répond de tout le loyer, pas seulement de sa part.
 Après un congé régulier, la solidarité cesse dès qu’un remplaçant entre au bail.
@@ -696,24 +700,25 @@ Mon garant est-il libéré en même temps que moi ?
 Oui. L’engagement de la personne qui s’est portée caution pour vous prend fin dans les mêmes conditions que votre solidarité.
 Sans clause de solidarité, que peut réclamer le bailleur ?
 À chaque colocataire, sa part du loyer et des charges, pas davantage.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
 
-## Préavis du locataire : un mois ou trois mois ? | Scansa
+## Préavis locataire : 1 mois ou 3 mois ? Les cas de préavis réduit | Scansa
 URL : https://scansa.fr/guides/preavis-locataire-un-mois-ou-trois.html
 
 Accueil / Guides / Préavis du locataire : un mois ou trois
 Guide · Location
 Préavis du locataire : un mois ou trois mois ?
 Trois mois en location vide, un mois en meublé. Et un mois aussi en vide dans six situations que la loi énumère, à condition de le dire et de le justifier dans la lettre de congé.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Location vide : trois mois de préavis. Meublé : un mois.
 Un mois aussi en vide dans six cas : zone tendue, emploi, santé, violences, RSA ou AAH, logement social.
 Le motif du préavis réduit doit être indiqué et justifié dans la lettre de congé. Sinon, c’est trois mois.
 Le délai court à la réception de la lettre, pas à son envoi.
+Pour connaître votre durée et le dernier jour de loyer dû : le calcul du préavis du locataire .
 01 La règle
 Le locataire peut donner congé à tout moment, sans avoir à se justifier. Le préavis est de trois mois en location vide (article 15 de la loi du 6 juillet 1989) et d’un mois en meublé (article 25-8).
 02 Les cas de préavis d’un mois en location vide
@@ -745,7 +750,7 @@ Non. Le congé se donne par lettre recommandée avec avis de réception, par act
 À partir du jour où le bailleur reçoit la lettre recommandée, où l’acte lui est signifié ou où la lettre lui est remise en main propre. La date d’envoi ne compte pas.
 Dois-je payer tout le préavis si je pars plus tôt ?
 Oui, quand le congé vient de vous. Sauf si un autre locataire occupe le logement avant la fin du préavis, en accord avec le bailleur.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -757,7 +762,7 @@ Accueil / Guides / Congé donné par le bailleur
 Guide · Location
 Congé donné par le bailleur : trois motifs, six mois, une lettre à vérifier
 Un propriétaire ne met pas fin au bail quand il veut. Il doit attendre l’échéance, prévenir six mois avant en location vide, et invoquer l’un des trois motifs que la loi admet.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Le bailleur ne peut donner congé que pour la fin du bail.
 En location vide, la lettre doit arriver six mois avant ; en meublé, trois mois avant.
@@ -798,24 +803,25 @@ Peut-il reprendre le logement pour y loger son frère ou sa nièce ?
 Non. Les bénéficiaires possibles sont le bailleur, son conjoint, son partenaire de PACS, son concubin notoire depuis au moins un an, leurs ascendants et leurs descendants. Un frère ou une nièce n’en font pas partie.
 Que faire si le congé me paraît irrégulier ?
 Ne quittez pas le logement sur la seule foi de la lettre. La commission départementale de conciliation peut être saisie d’un litige sur un congé en location vide, et le juge des contentieux de la protection tranche.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
 
-## Quittance de loyer : gratuite, sur demande, sans frais | Scansa
+## Quittance de loyer : obligation du bailleur, gratuite, modèle | Scansa
 URL : https://scansa.fr/guides/quittance-de-loyer.html
 
 Accueil / Guides / Quittance de loyer : gratuite et sur demande
 Guide · Location
 Quittance de loyer : gratuite, sur simple demande
 Le bailleur doit remettre une quittance au locataire qui la demande. Il ne peut rien facturer pour cela, ni pour l’avis d’échéance.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Le bailleur remet gratuitement une quittance au locataire qui la demande (article 21).
 Elle distingue le loyer et les charges.
 Aucun frais pour la quittance, l’avis d’échéance, la relance ou l’envoi.
 Paiement partiel : le bailleur délivre un reçu.
+Pour en établir une tout de suite : le modèle de quittance de loyer gratuit , rempli et imprimé dans votre navigateur.
 01 Ce que dit l’article 21
 La quittance est transmise gratuitement au locataire qui en fait la demande.
 Elle porte le détail des sommes versées, en distinguant le loyer et les charges.
@@ -852,7 +858,7 @@ J’ai payé une partie du loyer, ai-je droit à une quittance ?
 Vous avez droit à un reçu pour la somme versée. La quittance atteste d’un paiement complet.
 L’agence facture 2 € d’« envoi de quittance », est-ce légal ?
 Non. L’article 21 interdit de facturer la gestion de l’avis d’échéance ou de la quittance, et l’article 4 p répute non écrite la clause qui prévoit des frais d’expédition de la quittance.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -865,7 +871,7 @@ Guide · Abonnement · code de la consommation
 Contrat d’abonnement : ce qu’il faut vérifier avant de s’engager
 Salle de sport, box internet, forfait mobile, streaming, alarme : un abonnement se signe en deux minutes et se quitte rarement aussi vite. Voici les clauses qui comptent, ce que le code de la consommation en dit et la phrase à envoyer quand le professionnel ne le respecte pas.
 Les quatre points Clauses à vérifier Délais et montants Téléphone et internet Salles de sport Rétractation Questions fréquentes
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Reconduction tacite : le professionnel doit vous écrire entre trois mois et un mois avant la date limite pour refuser le renouvellement. S’il ne l’a pas fait, vous arrêtez le contrat quand vous voulez, sans frais, à partir de la reconduction.
 Un contrat qui se souscrit en ligne se résilie en ligne, gratuitement.
@@ -973,7 +979,7 @@ Puis-je résilier mon abonnement de salle de sport si je déménage ou si je me 
 Cela dépend de votre contrat : aucun texte ne vous donne ce droit automatiquement. La Commission des clauses abusives recommande que l’abonné puisse résilier quand une cause indépendante de sa volonté, notamment de santé ou professionnelle, l’empêche de profiter de la salle, mais ses recommandations n’ont pas force de loi. Relisez la clause de résiliation anticipée et écrivez à la salle avec vos justificatifs.
 Qu’est-ce qu’une clause abusive ?
 C’est une clause qui crée, à votre détriment, un déséquilibre significatif entre vos droits et ceux du professionnel. Elle est réputée non écrite : elle ne vous engage pas et le reste du contrat continue. Douze clauses sont toujours interdites, dix autres sont présumées abusives. Voir les deux listes .
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -985,7 +991,7 @@ Accueil / Guides / Résiliation en ligne : ce que la loi impose
 Guide · Consommation
 Résiliation en trois clics : ce que la loi impose vraiment
 On parle de « résiliation en trois clics ». La loi ne compte pas les clics : elle exige qu’un contrat souscrit en ligne puisse se résilier en ligne, gratuitement, par un accès direct. Voici ce que le professionnel doit mettre en place, ce que la règle ne change pas, et quoi écrire quand le bouton n’existe pas.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 « Trois clics » est un nom d’usage. Le texte impose une fonction gratuite de résiliation en ligne, d’accès facile, direct et permanent.
 Elle est due dans deux cas : le contrat a été conclu en ligne, ou le professionnel propose la souscription en ligne le jour où vous résiliez.
@@ -1027,7 +1033,7 @@ La résiliation en ligne prend-elle effet tout de suite ?
 Pas forcément. Vous indiquez la date de fin souhaitée, mais elle s’applique sous réserve de la loi et du contrat : une période d’engagement ou un préavis restent valables. Le professionnel vous confirme la date de fin par écrit.
 La règle vaut-elle pour mon assurance ?
 Oui, pour les contrats qui couvrent un particulier hors activité professionnelle, quand ils ont été conclus en ligne ou que l’assureur propose la souscription en ligne le jour de la résiliation (code des assurances, art. L. 113-14).
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -1039,7 +1045,7 @@ Accueil / Guides / Clauses abusives : liste noire et liste grise
 Guide · Consommation
 Clauses abusives : la liste noire et la liste grise
 Le code de la consommation dresse deux listes : douze clauses toujours interdites, dix clauses présumées abusives. Les connaître permet de repérer en quelques minutes ce qui, dans un contrat, ne vous engage pas.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Une clause est abusive quand elle crée, à votre détriment, un déséquilibre significatif entre vos droits et ceux du professionnel.
 Douze clauses sont toujours abusives : c’est la liste noire. Il n’y a rien à prouver.
@@ -1106,7 +1112,7 @@ Ces règles valent-elles entre deux professionnels ?
 Non. Les deux listes protègent les consommateurs et les non-professionnels, c’est-à-dire les personnes morales qui n’agissent pas à des fins professionnelles. Entre professionnels, d’autres règles existent, mais elles ne reposent pas sur ces listes.
 Puis-je contester un prix trop élevé comme clause abusive ?
 Non. Le contrôle ne porte ni sur ce que vous achetez ni sur le rapport entre le prix et le service, tant que la clause est rédigée de façon claire et compréhensible (art. L. 212-1). Ce qui se conteste, c’est la façon dont le prix peut changer en cours de contrat.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -1119,7 +1125,7 @@ Guide · Contrat d’assurance · code des assurances
 Contrat d’assurance : les clauses à vérifier avant de signer
 On lit rarement un contrat d’assurance avant le jour du sinistre. C’est pourtant dans les conditions générales que se trouvent les délais à tenir, les exclusions et la façon d’en sortir. Voici les clauses qui comptent, ce que le code des assurances en dit et ce que vous pouvez répondre.
 Les quatre points Clauses à vérifier Les délais Résilier Renoncer Assurance de prêt Questions fréquentes
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Vous avez au moins cinq jours ouvrés pour déclarer un sinistre, deux pour un vol. Un retard ne vous prive de la garantie que si le contrat le prévoit et si l’assureur prouve que ce retard lui a causé un préjudice.
 Exclusions et déchéances ne valent que si elles sont écrites en caractères très apparents. Une exclusion doit en plus être formelle et limitée.
@@ -1218,7 +1224,7 @@ Combien de temps ai-je pour faire valoir mes droits auprès de mon assureur ?
 Deux ans à compter de l’événement, ou du jour où vous en avez eu connaissance si vous prouvez que vous l’ignoriez. Une lettre recommandée avec accusé de réception réclamant l’indemnité interrompt ce délai, tout comme la désignation d’un expert (art. L. 114-1 et L. 114-2).
 Puis-je changer l’assurance de mon prêt immobilier ?
 Oui, à tout moment : la règle s’applique aux nouveaux prêts depuis le 1er juin 2022 et aux contrats en cours depuis le 1er septembre 2022 (loi du 28 février 2022). Le nouveau contrat doit offrir des garanties équivalentes ; la banque ne peut alors pas le refuser (code des assurances, art. L. 113-12-2 ; code de la consommation, art. L. 313-30).
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -1231,7 +1237,7 @@ Guide · Crédit à la consommation · code de la consommation
 Crédit à la consommation : ce qu’il faut vérifier avant de signer
 Une offre de crédit tient en quelques pages, mais ce qui coûte cher s’y trouve rarement en première ligne : l’assurance, les pénalités, l’indemnité de remboursement anticipé. Voici les clauses à lire de près, ce que le code de la consommation en dit et ce que vous pouvez répondre au prêteur.
 Les quatre points Clauses à vérifier Délais et plafonds Avant la signature Crédit lié à un achat Réforme de novembre 2026 Questions fréquentes
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Vous avez quatorze jours pour vous rétracter après avoir accepté l’offre, sans motif. Aucune clause ne peut vous faire renoncer à ce délai.
 L’offre reste valable quinze jours au moins, et aucun paiement ne peut avoir lieu pendant les sept jours qui suivent votre acceptation.
@@ -1331,7 +1337,7 @@ J’ai financé un achat à crédit et je me rétracte : que devient la vente ?
 Si vous vous rétractez du crédit dans le délai, la vente est résolue de plein droit, sans indemnité. Quand vous avez demandé une livraison immédiate, cet effet ne joue que pendant les trois premiers jours (art. L. 312-52).
 Pendant combien de temps le prêteur peut-il me poursuivre pour un impayé ?
 Il doit saisir le juge dans les deux ans qui suivent le premier impayé non régularisé. Passé ce délai, son action n’est plus recevable (art. R. 312-35).
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -1344,7 +1350,7 @@ Guide · Mandat de vente · loi Hoguet et décret du 20 juillet 1972
 Mandat de vente : ce qu’il faut vérifier avant de signer avec une agence
 Signer un mandat de vente, c’est s’engager avec une agence pour plusieurs mois, parfois en exclusivité. Le document est souvent un formulaire que l’on signe en fin de rendez-vous. Voici les clauses à lire avant, ce que permettent la loi du 2 janvier 1970, dite loi Hoguet, et son décret d’application, et ce que vous pouvez répondre à l’agence.
 Les quatre points Clauses à vérifier Les règles en bref Contenu du mandat Rétractation Honoraires Questions fréquentes
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Un mandat de vente est écrit, signé avant toute démarche de l’agence et limité dans le temps. Sans durée, il est nul.
 Un mandat exclusif se dénonce à tout moment une fois passés trois mois, avec quinze jours de préavis, par lettre recommandée avec avis de réception.
@@ -1438,7 +1444,7 @@ J’ai signé le mandat chez moi : puis-je me rétracter ?
 Selon la DGCCRF, oui : un mandat signé hors de l’agence ouvre un délai de rétractation de quatorze jours, sans motif. L’agence doit vous remettre un formulaire pour l’exercer (code de la consommation, art. L. 221-18).
 Les honoraires d’agence sont-ils plafonnés ?
 Pas pour une vente : ils sont libres, mais le barème doit être affiché et le mandat doit préciser leur montant et la partie qui les paie. L’agence ne peut pas percevoir plus que ce que le mandat prévoit. Pour une location, la part du locataire est plafonnée.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -1453,7 +1459,7 @@ Trois mois, un an, pas de délai du tout : l’ancienneté acceptée change selo
 Télécharger sur App Store
 Obtenir sur Google Play
 Ce que Scansa vérifie Les treize documents Les refus Hébergé chez un proche L’outil gratuit Questions fréquentes
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Il n’existe pas une liste unique : chaque organisme fixe les documents qu’il accepte et leur ancienneté.
 Pour une carte d’identité ou un passeport, le justificatif doit avoir moins d’un an. Bailleurs, banques et employeurs demandent souvent moins de trois mois.
@@ -1517,7 +1523,7 @@ Je vis chez mes parents, que fournir ?
 Une attestation d’hébergement signée par l’un d’eux, la copie de sa pièce d’identité et un justificatif de domicile récent à son nom.
 Une quittance faite par un particulier est-elle valable ?
 Elle peut l’être, mais certains organismes ne retiennent que les quittances émises par un professionnel, une agence ou un bailleur social. Scansa la rend « avec réserve » quand elle n’a pas d’en-tête.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -1529,7 +1535,7 @@ Accueil / Guides / Bail mobilité : qui peut le signer, ce qu’il interdit
 Guide · Location
 Bail mobilité : qui peut le signer, ce qu’il interdit
 Pensé pour les stages, les études et les missions, le bail mobilité est plus souple qu’un bail meublé. Il obéit aussi à des règles strictes, et une seule mention oubliée lui fait perdre son régime.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Réservé à qui, au début du bail, est étudiant, apprenti, stagiaire, en formation professionnelle, en service civique, en mutation ou en mission temporaire.
 Un mois au moins, dix mois au plus, sans renouvellement ni reconduction. Un seul avenant possible, dans la limite des dix mois.
@@ -1565,24 +1571,25 @@ Le bailleur peut-il demander un dépôt de garantie ?
 Non, c’est interdit (article 25-13). Il peut demander une caution, ou accepter la garantie Visale.
 Quel préavis pour quitter un bail mobilité ?
 Un mois, à tout moment, par lettre recommandée, acte extrajudiciaire ou remise en main propre contre récépissé.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
 
-## Bail commercial : neuf ans, congé triennal, renouvellement | Scansa
+## Bail commercial : congé triennal, durée de 9 ans, renouvellement | Scansa
 URL : https://scansa.fr/guides/bail-commercial-clauses.html
 
 Accueil / Guides / Bail commercial : durée, congé, renouvellement
 Guide · Location
 Bail commercial : durée, congé, renouvellement
 Le bail commercial n’obéit pas à la loi de 1989 mais au code de commerce. Ses règles protègent le fonds du commerçant, et quelques-unes ne peuvent pas être écartées par le contrat.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Neuf ans au moins. Le locataire peut donner congé à la fin de chaque période de trois ans, six mois à l’avance.
 Des exceptions existent : bail de plus de neuf ans, locaux monovalents, bureaux, locaux de stockage.
 À l’échéance, le locataire a droit au renouvellement. Le bailleur qui refuse doit en principe une indemnité d’éviction.
 La clause résolutoire ne joue qu’un mois après un commandement resté sans effet, qui doit rappeler ce délai.
+Pour connaître vos dates : le calcul des échéances triennales et de la date limite du congé .
 01 La durée et le congé du locataire
 Le bail commercial est conclu pour neuf ans au moins (code de commerce, art. L. 145-4). Le locataire peut donner congé à l’expiration de chaque période triennale, au moins six mois à l’avance, par lettre recommandée avec accusé de réception ou par acte extrajudiciaire.
 Le contrat peut supprimer cette faculté dans quatre cas seulement : un bail de plus de neuf ans, des locaux construits pour une seule utilisation, des locaux à usage exclusif de bureaux, des locaux de stockage. Ailleurs, la clause qui l’écarte ne vaut rien.
@@ -1608,7 +1615,7 @@ Peut-on quitter un bail commercial avant neuf ans ?
 Oui, à la fin de chaque période de trois ans, avec six mois de préavis, sauf dans les cas où le bail peut écarter cette faculté : bail de plus de neuf ans, locaux monovalents, bureaux, stockage.
 Le bailleur peut-il refuser le renouvellement ?
 Oui, mais il doit en principe verser une indemnité d’éviction, sauf motif grave et légitime.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -1620,7 +1627,7 @@ Accueil / Guides / Location saisonnière : le contrat et ses règles
 Guide · Location
 Location saisonnière : le contrat et ses règles
 Une semaine au bord de la mer, un mois pour un chantier : la location saisonnière se signe vite. Elle échappe à la loi de 1989, et le contrat compte d’autant plus.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Le contrat est écrit et indique le prix et un état descriptif des lieux.
 Un même client ne peut pas louer plus de quatre-vingt-dix jours consécutifs dans l’année civile.
@@ -1649,7 +1656,7 @@ Quelle durée maximale pour une location saisonnière ?
 Quatre-vingt-dix jours consécutifs pour un même client sur l’année civile. Au-delà, il ne s’agit plus d’un meublé de tourisme.
 Le contrat doit-il être écrit ?
 Oui. L’offre comme le contrat sont écrits et indiquent le prix et un état descriptif des lieux (article L. 324-2 du code du tourisme).
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -1661,7 +1668,7 @@ Accueil / Guides / Permis de louer : déclaration et autorisation
 Guide · Location
 Permis de louer : déclaration de mise en location, autorisation préalable et amendes
 Dans un périmètre fixé par la commune ou l’intercommunalité, le bailleur déclare sa mise en location sous 15 jours (CCH L634-1) ou obtient une autorisation avant de louer (L635-1). Le défaut expose à une amende, sans effet sur le bail du locataire.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Deux régimes existent, décidés par la commune ou l’intercommunalité pour un périmètre précis : la déclaration de mise en location (article L634-1 du Code de la construction et de l’habitation) et l’autorisation préalable (article L635-1).
 Déclaration : dans les 15 jours qui suivent la conclusion du bail. Autorisation : avant la mise en location, le silence gardé un mois valant accord.
@@ -1710,7 +1717,7 @@ Le bail est-il nul si le bailleur n’a rien déclaré ou demandé ?
 Non. Les articles L634-3 et L635-8 précisent que l’absence de déclaration ou d’autorisation est sans effet sur le bail dont bénéficie le locataire. Le bailleur s’expose en revanche à une amende.
 Combien le bailleur risque-t-il ?
 Jusqu’à 5 000 € pour une déclaration manquante. Pour l’autorisation : jusqu’à 5 000 € si aucune demande n’a été déposée (15 000 € en cas de nouveau manquement dans les trois ans), et jusqu’à 15 000 € si le bien est loué malgré un refus.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -1722,7 +1729,7 @@ Accueil / Guides / Dossier de location : les pièces autorisées
 Guide · Location
 Dossier de location : les pièces qu’un bailleur peut demander, et celles qu’il ne peut pas
 Le décret du 5 novembre 2015 fixe une liste limitative de pièces. En demander d’autres expose le bailleur à une amende administrative de 3 000 € (personne physique) ou 15 000 € (personne morale), article 22-2 de la loi du 6 juillet 1989.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 La liste des pièces qu’un bailleur peut demander est fixée par le décret n° 2015-1437 du 5 novembre 2015 : elle est limitative.
 Demander une pièce qui n’y figure pas est sanctionné par une amende administrative de 3 000 € au plus pour une personne physique, 15 000 € pour une personne morale (article 22-2 de la loi du 6 juillet 1989).
@@ -1769,7 +1776,7 @@ Le bailleur peut-il exiger un parent comme cosignataire du bail ?
 Non. L’article 22-2 interdit d’exiger la cosignature d’un ascendant ou d’un descendant du locataire. Une caution peut être proposée, dans les conditions de l’article 22-1.
 Faut-il fournir les originaux des documents ?
 Non, des copies suffisent pour constituer le dossier. Le bailleur peut demander à voir les originaux, qui doivent alors pouvoir être présentés.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -1781,7 +1788,7 @@ Accueil / Guides / Zone tendue : préavis et évolution du loyer
 Guide · Location
 Zone tendue : préavis d’un mois, évolution du loyer et liste officielle des communes
 En zone tendue, le locataire d’un logement vide donne un préavis d’un mois (article 15 de la loi du 6 juillet 1989). Les communes concernées figurent dans une liste fixée par décret, que le service-public.fr permet de consulter.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 En zone tendue, le préavis du locataire est d’un mois en location vide (article 15 de la loi du 6 juillet 1989), à condition que la lettre le mentionne.
 Les communes concernées sont celles de la liste fixée par décret : c’est cette liste, et non l’impression locale, qui fait foi.
@@ -1822,7 +1829,7 @@ Comment savoir si ma commune est en zone tendue ?
 En consultant le simulateur officiel du service-public.fr, qui demande la date de signature du bail, la liste ayant été modifiée en août 2023 puis en décembre 2025. La liste de référence est celle du décret du 10 mai 2013 et de ses modifications.
 Que se passe-t-il pour le loyer à la relocation en zone tendue ?
 Le loyer ne peut pas dépasser le dernier loyer, sauf hausse limitée à la variation de l’indice de référence des loyers et exceptions prévues par la loi (loyer sous-évalué, travaux). Le décret annuel en vigueur court du 1er août 2026 au 31 juillet 2027.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -1834,7 +1841,7 @@ Accueil / Guides / GLI et caution : pas les deux
 Guide · Location
 GLI et caution : pourquoi le bailleur ne peut pas demander les deux
 Un bailleur qui a souscrit une assurance contre les loyers impayés ne peut pas exiger de caution, à peine de nullité (article 22-1 de la loi du 6 juillet 1989), sauf pour un étudiant ou un apprenti.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Quand le bailleur a souscrit une assurance ou une autre garantie couvrant les obligations locatives, il ne peut pas demander de caution, à peine de nullité (article 22-1 de la loi du 6 juillet 1989).
 L’exception vise les locataires étudiants ou apprentis.
@@ -1879,7 +1886,7 @@ Quelles mentions l’acte de cautionnement doit-il contenir ?
 Le montant du loyer et ses conditions de révision, la reproduction de l’avant-dernier alinéa de l’article 22-1 et la mention de l’article 2297 du Code civil, apposée par la caution elle-même. L’absence d’une de ces mentions entraîne la nullité.
 La caution peut-elle se retirer ?
 Si la durée n’est pas précisée, oui, par lettre recommandée avec avis de réception, avec effet à la fin du bail en cours. Si une durée est précisée, la caution reste engagée jusqu’à son terme.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -1891,7 +1898,7 @@ Accueil / Guides / Vérifier un avis d’imposition
 Guide · Location
 Vérifier un avis d’imposition : le service officiel et le 2D-Doc
 Le service de vérification des avis d’impots.gouv.fr compare le numéro fiscal et la référence de l’avis (13 chiffres chacun) au dernier avis connu ; le 2D-Doc imprimé sur l’avis confirme que les données n’ont pas été modifiées.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Le service de vérification des avis d’impots.gouv.fr compare le numéro fiscal et la référence de l’avis, deux numéros de 13 chiffres, au dernier avis connu de l’administration.
 « Conforme » : l’avis présenté est le plus récent pour ce foyer. « Non-conforme » : un avis plus récent existe, ou l’un des numéros a été mal saisi.
@@ -1934,7 +1941,7 @@ Comment lire le 2D-Doc d’un avis d’imposition ?
 Avec une application de lecture de 2D-Doc installée sur un téléphone. Le 2D-Doc confirme que les données imprimées n’ont pas été modifiées ; il ne dit pas si l’avis est le plus récent.
 Quel avis d’imposition le bailleur peut-il demander ?
 Le décret n° 2015-1437 prévoit, pour le candidat locataire, le dernier ou l’avant-dernier avis d’imposition ou de non-imposition, et pour la caution personne physique le dernier avis. La liste des pièces est limitative.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -1946,7 +1953,7 @@ Accueil / Guides / État des lieux : les mentions obligatoires
 Guide · Location
 État des lieux : les mentions obligatoires, à l’entrée et à la sortie
 L’article 2 du décret n° 2016-382 du 30 mars 2016 liste les informations qu’un état des lieux comporte au moins ; trois mentions s’y ajoutent à la sortie. À l’entrée, dix jours permettent de le faire compléter.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Le décret n° 2016-382 liste les informations qu’un état des lieux comporte au moins (article 2), à l’entrée comme à la sortie.
 À la sortie, trois mentions s’y ajoutent : le nouveau domicile du locataire, la date de l’état des lieux d’entrée et les évolutions constatées depuis.
@@ -1997,7 +2004,7 @@ L’état des lieux peut-il être électronique ?
 Oui. L’article 3 du décret n° 2016-382 prévoit un support papier ou électronique, remis en main propre ou par voie dématérialisée à chaque partie au moment de la signature.
 Le locataire paie-t-il l’état des lieux de sortie ?
 Non, la clause qui le lui facture est réputée non écrite (article 4 k de la loi du 6 juillet 1989). L’exception est l’intervention d’un professionnel habilité quand l’état des lieux amiable est impossible : le coût est alors partagé par moitié.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -2009,7 +2016,7 @@ Accueil / Guides / Un acte reçu : ce qu’il ouvre et les délais
 Guide · Location
 Vous avez reçu un acte sur votre logement : ce qu’il signifie et le délai qu’il ouvre
 Un commandement de payer visant la clause résolutoire ouvre six semaines pour payer (article 24 de la loi du 6 juillet 1989) ; un jugement signifié, un mois pour faire appel ; un commandement de quitter les lieux, deux mois avant l’expulsion.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Commandement de payer visant la clause résolutoire : six semaines pour payer (article 24 de la loi du 6 juillet 1989, pour les baux conclus, reconduits ou renouvelés depuis le 29 juillet 2023).
 Jugement signifié : un mois pour faire appel en matière contentieuse (article 538 du code de procédure civile).
@@ -2058,7 +2065,7 @@ Quel délai pour faire appel d’un jugement signifié ?
 Un mois en matière contentieuse, à compter de la notification du jugement (article 538 du code de procédure civile).
 Peut-on être expulsé pendant la trêve hivernale ?
 Non, l’exécution des expulsions est suspendue du 1er novembre au 31 mars (article L412-6 du code des procédures civiles d’exécution). Le jugement et le commandement de quitter les lieux restent possibles, et le loyer reste dû.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -2070,7 +2077,7 @@ Accueil / Guides / Bail d’habitation : les mentions obligatoires
 Guide · Location
 Bail d’habitation : mentions obligatoires, annexes et mention manquante
 L’article 3 de la loi du 6 juillet 1989 impose un bail écrit, conforme au contrat type du décret n° 2015-587, avec des mentions et des annexes ; si l’une manque, chaque partie peut demander un contrat conforme.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Le bail d’habitation est écrit et suit le contrat type du décret n° 2015-587 (article 3 de la loi du 6 juillet 1989).
 Sont obligatoires, entre autres : les parties, la durée, la surface habitable, le loyer, le dépôt de garantie, et en annexe la notice d’information, le dossier de diagnostic technique et, en copropriété, des extraits du règlement.
@@ -2122,7 +2129,7 @@ Que faire si la surface habitable n’est pas indiquée ?
 Mettre en demeure le bailleur de la porter au bail dans le mois qui suit la prise d’effet. S’il ne répond pas dans le mois ou refuse, le locataire peut saisir le juge dans les trois mois pour obtenir, le cas échéant, une diminution du loyer.
 Que se passe-t-il quand une autre mention manque ?
 Le bailleur ne peut pas se prévaloir de la violation de l’article 3, et chaque partie peut demander à tout moment un contrat conforme.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -2137,7 +2144,7 @@ Le téléchargement et un premier quota de pages sont gratuits. Les abonnements 
 Télécharger sur App Store
 Obtenir sur Google Play
 Ce qui est gratuit Les abonnements Payer et résilier Avis Questions fréquentes
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 01 Ce qui est gratuit
 Scansa se télécharge gratuitement sur l’App Store et sur Google Play, et un quota de pages est offert sans obligation d’achat : vous photographiez ou importez votre bail, votre courrier ou votre justificatif, et l’application vous montre les clauses à vérifier, l’article de loi qui s’applique et ce qu’il faut faire.
 Ce quota sert à juger l’analyse sur un vrai document avant de payer quoi que ce soit.
@@ -2176,7 +2183,7 @@ Accueil / Outils / Mon justificatif est-il encore valable ?
 Outil gratuit
 Mon justificatif de domicile est-il encore valable ?
 Choisissez le document, indiquez sa date, et l’outil vous dit jusqu’à quel jour il reste dans les délais.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Trois mois pour une facture, une quittance ou une attestation d’hébergement ; douze mois pour un avis d’impôt.
 Pour l’assurance habitation, la fin de garantie inscrite sur l’attestation.
@@ -2188,7 +2195,7 @@ Le détail des treize documents, ce que chacun prouve et ce qui le fait refuser 
 ? Questions fréquentes
 Un justificatif de plus de trois mois est-il refusé ?
 Pas toujours : tout dépend de l’organisme. Pour une carte d’identité ou un passeport, la limite est d’un an. Bailleurs, banques et employeurs demandent souvent moins de trois mois.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -2200,7 +2207,7 @@ Accueil / Outils / Dépôt de garantie : montant, délai, majoration
 Outil gratuit
 Dépôt de garantie : montant maximum, date de restitution, majoration de retard
 Indiquez le loyer, le dépôt versé et la date de remise des clés. L’outil calcule ce que le bailleur doit, jusqu’à quand, et prépare la lettre si le délai est dépassé.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Location vide : un mois de loyer hors charges au plus. Meublée : deux mois. Bail mobilité : aucun dépôt.
 Restitution sous un mois si l’état des lieux de sortie est conforme à celui d’entrée, deux mois sinon.
@@ -2217,7 +2224,7 @@ Analyse de bail de location Contrat
 À partir de la remise des clés au bailleur ou à son mandataire, en main propre ou par lettre recommandée (article 22 de la loi du 6 juillet 1989).
 Comment se calcule la majoration de retard ?
 10 % du loyer mensuel hors charges pour chaque période mensuelle commencée en retard. Elle n’est pas due quand le retard vient du locataire qui n’a pas donné sa nouvelle adresse.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -2229,7 +2236,7 @@ Accueil / Outils / Préavis du locataire : un mois ou trois
 Outil gratuit
 Préavis du locataire : la durée et la date de fin
 Le type de bail, la commune, votre situation, et la date de réception de votre lettre : l’outil donne le dernier jour de votre préavis.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Location vide : trois mois, ramenés à un mois en zone tendue ou dans les situations de l’article 15.
 Location meublée et bail mobilité : un mois.
@@ -2246,19 +2253,19 @@ Mon préavis commence-t-il le jour où j’envoie la lettre ?
 Non, le jour où le bailleur la reçoit : date de l’accusé de réception, de la signification ou de la remise en main propre.
 Comment savoir si mon logement est en zone tendue ?
 La liste des communes est fixée par décret. Le simulateur de service-public.gouv.fr permet de vérifier une adresse ; Scansa la vérifie aussi quand il lit votre bail.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
 
-## Période d’essai : calcul de la date de fin | Scansa
+## Calcul de la période d’essai CDI et CDD : date de fin | Scansa
 URL : https://scansa.fr/outils/periode-d-essai.html
 
 Accueil / Outils / Période d’essai : durée, renouvellement, délai de prévenance
 Outil gratuit
 Période d’essai : la date de fin et le délai de prévenance
 Le contrat, la catégorie, le premier jour : l’outil donne la date de fin, celle d’un renouvellement et le délai à respecter pour rompre.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 CDI : deux mois pour les ouvriers et employés, trois pour les agents de maîtrise et techniciens, quatre pour les cadres.
 Un seul renouvellement, s’il est prévu par un accord de branche étendu et par le contrat.
@@ -2273,20 +2280,125 @@ La période d’essai se compte-t-elle en jours ouvrés ?
 Non. Sauf mention contraire du contrat ou de la convention, elle se compte en jours calendaires, du premier jour de travail à la veille du même quantième.
 L’employeur peut-il rompre la période d’essai le dernier jour ?
 Il peut notifier la rupture, mais le délai de prévenance ne prolonge pas la période d’essai. S’il n’est pas respecté, le salarié a droit à une indemnité égale aux salaires du délai restant.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
 
-## Outils gratuits : dépôt de garantie, préavis, essai | Scansa
+## Quittance de loyer gratuite : modèle à remplir et imprimer | Scansa
+URL : https://scansa.fr/outils/quittance-de-loyer.html
+
+Accueil / Outils / Quittance de loyer : modèle gratuit à remplir
+Outil gratuit
+Quittance de loyer : le modèle gratuit, à remplir et imprimer
+Le bailleur, le locataire, le mois, le loyer et les charges : l’outil rédige la quittance, ou le reçu si le paiement est partiel. Rien n’est envoyé.
+Mis à jour le 26 novembre 2026
+L’essentiel
+Le bailleur remet gratuitement une quittance au locataire qui la demande (loi du 6 juillet 1989, art. 21).
+Elle distingue le loyer et les charges.
+Aucun frais ne peut être facturé pour l’établir ou l’envoyer.
+Paiement partiel : le bailleur délivre un reçu, pas une quittance.
+01 Le modèle à remplir
+Le calcul se fait dans votre navigateur : rien de ce que vous saisissez n’est envoyé ni enregistré.
+02 Ce que doit contenir une quittance
+Le nom du bailleur et celui du locataire, l’adresse du logement.
+La période payée.
+Le détail des sommes, en distinguant le loyer et les charges.
+La date et la signature du bailleur ou de son mandataire.
+Elle peut être envoyée par courriel si le locataire l’accepte expressément. Le locataire la conserve : elle prouve le paiement, et sert souvent de justificatif de domicile.
+→ À lire aussi
+Quittance de loyer : gratuite et sur demande Guide
+Validité d’un justificatif de domicile Outil
+Analyse de bail de location Contrat
+? Questions fréquentes
+Le bailleur peut-il faire payer la quittance ?
+Non. L’article 21 de la loi du 6 juillet 1989 interdit de facturer au locataire des frais pour l’avis d’échéance ou la quittance, envoi compris.
+Que remettre si le locataire n’a payé qu’une partie du loyer ?
+Un reçu, qui indique la somme versée. La quittance n’est due que pour un paiement complet du loyer et des charges de la période.
+Une quittance peut-elle être envoyée par courriel ?
+Oui, sous forme dématérialisée, avec l’accord exprès du locataire.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Prix d’un état des lieux : calcul de la part du locataire au m² | Scansa
+URL : https://scansa.fr/outils/frais-etat-des-lieux.html
+
+Accueil / Outils / Prix d’un état des lieux : la part du locataire
+Outil gratuit
+Prix de l’état des lieux : ce que le locataire peut payer
+La surface, qui établit l’état des lieux, la somme demandée : l’outil donne le maximum légal et dit si on vous demande trop.
+Mis à jour le 26 novembre 2026
+L’essentiel
+À l’entrée, une agence peut facturer au locataire 3,03 € par m² au plus en 2026, et jamais plus que la part du bailleur.
+À la sortie, rien ne peut être mis à la charge du locataire (art. 4 k).
+Entre bailleur et locataire, l’état des lieux est gratuit.
+Professionnel habilité : coût partagé par moitié, seulement si l’état des lieux amiable est impossible.
+01 Le calcul
+Le calcul se fait dans votre navigateur : rien de ce que vous saisissez n’est envoyé ni enregistré.
+02 Exemples
+Studio de 25 m², état des lieux d’entrée par une agence : 75,75 € au plus pour le locataire.
+Appartement de 40 m² : 121,20 € au plus.
+Maison de 90 m² : 272,70 € au plus, si la part du bailleur est au moins égale.
+Le plafond au mètre carré est révisé chaque année. Les honoraires de visite, de dossier et de rédaction du bail suivent d’autres plafonds, fixés selon la zone.
+→ À lire aussi
+État des lieux : qui paie quoi Guide
+Analyse de bail et d’état des lieux Contrat
+Restitution du dépôt de garantie Outil
+? Questions fréquentes
+Combien coûte un état des lieux d’entrée fait par une agence ?
+Pour le locataire, 3,03 € par m² de surface habitable au plus en 2026, sans dépasser la part payée par le bailleur. Pour 40 m², 121,20 € au plus.
+L’agence peut-elle facturer l’état des lieux de sortie ?
+Non. L’article 4 k de la loi du 6 juillet 1989 répute non écrite la clause qui le met à la charge du locataire.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Congé bail commercial : calcul des échéances triennales | Scansa
+URL : https://scansa.fr/outils/conge-bail-commercial.html
+
+Accueil / Outils / Bail commercial : échéances triennales et congé
+Outil gratuit
+Congé du bail commercial : les échéances triennales et la date limite
+La date de prise d’effet et la durée du bail : l’outil donne chaque échéance de trois ans et le jour où le congé doit être reçu au plus tard.
+Mis à jour le 26 novembre 2026
+L’essentiel
+Le bail commercial dure neuf ans au moins (code de commerce, art. L. 145-4).
+Le locataire peut partir à la fin de chaque période de trois ans, avec un congé donné six mois à l’avance.
+Congé triennal du locataire : lettre recommandée avec accusé de réception ou acte extrajudiciaire.
+Après neuf ans sans congé ni renouvellement, le bail se prolonge : le congé vaut alors pour la fin d’un trimestre civil, six mois à l’avance (art. L. 145-9).
+01 Le calcul
+Le calcul se fait dans votre navigateur : rien de ce que vous saisissez n’est envoyé ni enregistré.
+02 Donner congé
+Le délai de six mois se compte jusqu’à la réception du congé par le bailleur, pas jusqu’à son envoi. Pour une échéance au 31 décembre, le congé doit arriver au plus tard le 30 juin. Un congé tardif ne vaut que pour l’échéance suivante.
+Le bailleur, lui, ne peut donner congé à la fin d’une période triennale que pour construire, reconstruire ou surélever l’immeuble, ou pour certains travaux prévus par la loi (art. L. 145-4). Son congé se donne par acte extrajudiciaire.
+À la fin des neuf ans ou pendant la prolongation du bail, le congé se donne par acte extrajudiciaire, pour les deux parties (art. L. 145-9).
+→ À lire aussi
+Bail commercial : durée, congé, renouvellement Guide
+Analyse de bail Contrat
+? Questions fréquentes
+Quand envoyer le congé triennal d’un bail commercial ?
+Le bailleur doit le recevoir au moins six mois avant la fin de la période de trois ans. Pour un bail qui a pris effet un 1er janvier, au plus tard le 30 juin précédant l’échéance.
+Peut-on donner congé par lettre recommandée ?
+Oui pour le congé triennal du locataire (art. L. 145-4). Le congé du bailleur, lui, se donne par acte extrajudiciaire.
+Que se passe-t-il après neuf ans sans congé ?
+Le bail se prolonge tacitement. Chaque partie peut y mettre fin pour le dernier jour d’un trimestre civil, avec six mois de préavis (art. L. 145-9).
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Outils gratuits : quittance, dépôt de garantie, préavis, essai | Scansa
 URL : https://scansa.fr/outils/
 
 Accueil / Outils
 Outils gratuits
 Les calculs du bail et du contrat de travail, faits pour vous.
-Dépôt de garantie, préavis, période d’essai, justificatif de domicile : la règle, le calcul, la date.
-Mis à jour le 17 novembre 2026
-Quatre calculs que l’on fait souvent à la main, et souvent de travers. Chacun cite l’article appliqué et tourne dans votre navigateur, sans compte et sans envoi de données.
+Quittance, dépôt de garantie, préavis, état des lieux, bail commercial, période d’essai, justificatif : la règle, le calcul, la date.
+Mis à jour le 26 novembre 2026
+Sept calculs que l’on fait souvent à la main, et souvent de travers. Chacun cite l’article appliqué et tourne dans votre navigateur, sans compte et sans envoi de données.
 Mon justificatif est-il encore valable ?
 Le document, sa date, et le jour où il devient trop ancien.
 Gratuit
@@ -2298,6 +2410,15 @@ Un mois ou trois, et le dernier jour de loyer dû.
 Gratuit
 Période d’essai : durée, renouvellement, délai de prévenance
 Fin de la période d’essai, renouvellement, délai de prévenance.
+Gratuit
+Quittance de loyer : modèle gratuit à remplir
+Quittance ou reçu, loyer et charges distingués, à imprimer.
+Gratuit
+Prix d’un état des lieux : la part du locataire
+Plafond au m² à l’entrée, gratuité à la sortie, frais partagés en dernier recours.
+Gratuit
+Bail commercial : échéances triennales et congé
+Échéances triennales, date limite du congé, prolongation tacite.
 Gratuit
 Pour vérifier un bail entier, un état des lieux ou un contrat de travail, l’application Scansa lit le document et croise chaque clause avec la loi.
 ← Retour à l’accueil
@@ -2312,7 +2433,7 @@ Méthode
 Méthode et sources
 Scansa signale des clauses et cite des articles de loi : 932, tirés des codes et des lois en vigueur. Cette page explique d’où viennent ces règles, comment elles sont vérifiées, et ce qu’une analyse automatique ne peut pas faire à votre place.
 Sources Rédaction Niveaux d’alerte L’application Limites Signaler une erreur
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 01 D’où viennent les règles citées
 Chaque page de ce site s’appuie sur des sources que vous pouvez ouvrir vous-même.
 Les textes en vigueur. Lois, codes, décrets et arrêtés, tels qu’ils sont publiés sur Légifrance . Nous citons le numéro de l’article, pas seulement le nom de la loi.
@@ -2380,7 +2501,7 @@ Scansa, le tiers de confiance du logement
 Un bail, un état des lieux, un justificatif, un acte reçu : on signe ou on répond souvent sans savoir ce que la règle prévoit. Scansa a été créé pour que les deux parties lisent le même document de la même façon.
 Télécharger sur App Store
 Obtenir sur Google Play
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 01 Ce que fait Scansa
 Scansa est une application pour iPhone et Android qui vérifie les documents du logement selon la règle. Vous photographiez les pages ou vous importez le PDF ; l’application compare chaque clause aux textes qui s’appliquent, classe chaque point conforme, à vérifier ou à corriger, cite l’article et dit quoi faire.
 Scansa se veut un tiers de confiance : il ne défend ni le locataire ni le propriétaire, et rend le même rapport aux deux parties. Il sert avant la signature comme après : pour relire un bail avant un congé, préparer la restitution du dépôt de garantie ou vérifier une clause.
@@ -2416,7 +2537,7 @@ Un contrat de travail se signe vite, souvent le jour de l’embauche. Certaines 
 Télécharger sur App Store
 Obtenir sur Google Play
 Ce que Scansa vérifie Clauses à vérifier Les chiffres CDD, temps partiel, forfait Informations à l’embauche Questions fréquentes
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Une clause de non-concurrence n’est valable que si elle réunit quatre conditions, dont une contrepartie financière versée après la rupture.
 Période d’essai en CDI : deux mois pour les ouvriers et employés, trois pour les agents de maîtrise et techniciens, quatre pour les cadres. Elle ne se présume pas : il faut qu’elle soit écrite.
@@ -2547,7 +2668,7 @@ Que se passe-t-il si mon CDD n’indique pas de motif ?
 Il est réputé conclu pour une durée indéterminée (article L. 1242-12 du code du travail). La même règle vaut pour un CDD qui n’a pas été établi par écrit. Un contrat simplement remis en retard, plus de deux jours ouvrables après l’embauche, ouvre droit à une indemnité d’un mois de salaire au plus.
 Mon contrat est signé, puis-je encore contester une clause ?
 Oui. Signer ne rend pas valable une clause que la loi interdit ou que les juges écartent. Vous pouvez demander à l’employeur de ne pas l’appliquer, puis saisir le conseil de prud’hommes. Les délais pour agir sont courts : faites-vous conseiller sans attendre par un syndicat, un défenseur syndical ou un avocat.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -2559,7 +2680,7 @@ Accueil / Guides / Clause de non-concurrence : les quatre conditions
 Guide · Travail
 Clause de non-concurrence : les quatre conditions pour qu’elle soit valable
 Une clause de non-concurrence vous interdit, après votre départ, de travailler pour un concurrent. Elle n’est valable que si elle réunit quatre conditions fixées par la Cour de cassation en 2002. La plus souvent oubliée : la contrepartie financière.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Quatre conditions cumulatives : intérêt légitime de l’entreprise, limite dans le temps et dans l’espace, prise en compte de l’emploi du salarié, contrepartie financière.
 La contrepartie se verse après la rupture. Incluse dans le salaire, ou dérisoire, elle ne compte pas.
@@ -2613,7 +2734,7 @@ L’employeur peut-il renoncer à la clause plusieurs semaines après mon dépar
 Seulement si le contrat ou la convention collective fixe un délai et qu’il le respecte. S’il vous a dispensé de préavis, la renonciation doit intervenir au plus tard le jour de votre départ effectif, même si le contrat prévoit un délai plus long (Cass. soc., 13 mars 2013, n° 11-21.150).
 La contrepartie peut-elle être versée chaque mois avec mon salaire ?
 Non. Elle indemnise une interdiction qui commence après la rupture et se paie donc après la rupture. La Cour de cassation a jugé nulle la clause dont la contrepartie était incluse dans la rémunération versée pendant le contrat (7 mars 2007, n° 05-45.511).
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -2625,12 +2746,13 @@ Accueil / Guides / Période d’essai : durées maximales et rupture
 Guide · Travail
 Période d’essai : la durée maximale, le renouvellement et la rupture
 Deux mois pour un employé, trois pour un technicien, quatre pour un cadre : la loi plafonne la période d’essai d’un CDI, et rien ne permet d’aller au-delà. Encore faut-il que l’essai soit écrit dans le contrat.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 CDI : deux mois pour les ouvriers et employés, trois pour les agents de maîtrise et techniciens, quatre pour les cadres.
 Un seul renouvellement, si un accord de branche étendu le prévoit et si le contrat le mentionne : quatre, six ou huit mois au total.
 Pas de période d’essai sans mention écrite dans le contrat ou la lettre d’engagement.
 L’employeur qui rompt l’essai prévient à l’avance : de 24 heures à un mois selon votre ancienneté.
+Pour obtenir vos dates, en CDI comme en CDD : le calcul de la période d’essai .
 01 Les durées maximales en CDI
 Catégorie Durée de la période d’essai Texte
 Ouvriers et employés Deux mois au plus, quatre mois renouvellement compris L. 1221-19 et L. 1221-21
@@ -2675,7 +2797,7 @@ La période d’essai peut-elle être renouvelée deux fois ?
 Non. Elle ne peut être renouvelée qu’une fois, à condition qu’un accord de branche étendu le prévoie et que le contrat en mentionne la possibilité. Renouvellement compris, elle ne dépasse pas quatre mois pour un ouvrier ou un employé, six pour un agent de maîtrise ou un technicien, huit pour un cadre.
 Que se passe-t-il si l’employeur ne respecte pas le délai de prévenance ?
 L’essai n’est pas prolongé pour autant. L’employeur vous doit une indemnité compensatrice, égale au salaire et aux avantages que vous auriez perçus jusqu’à la fin du délai de prévenance, sauf faute grave de votre part (article L. 1221-25).
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -2687,7 +2809,7 @@ Accueil / Guides / Clause de mobilité : ce que le contrat peut prévoir
 Guide · Travail
 Clause de mobilité : ce que votre contrat peut prévoir, et ce qu’il ne peut pas
 En signant une clause de mobilité, vous acceptez à l’avance un changement de lieu de travail. La Cour de cassation y a mis trois limites : une zone précise, pas de changement d’employeur, et le respect de votre vie personnelle et familiale.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 La clause définit de façon précise sa zone géographique d’application.
 L’employeur ne peut pas se réserver le droit d’étendre cette zone.
@@ -2727,7 +2849,7 @@ L’employeur peut-il me muter dans une autre société du groupe ?
 Pas sur le fondement d’une clause signée à l’embauche. La clause par laquelle un salarié accepte à l’avance d’être muté dans une autre société, même du même groupe, est nulle (Cass. soc., 23 septembre 2009, n° 07-44.200). Il faut votre accord au moment du changement.
 Puis-je refuser une mutation prévue par ma clause ?
 Une clause valable vous engage en principe. Quand la mutation porte atteinte à votre vie personnelle et familiale, le juge vérifie toutefois qu’elle est justifiée par la tâche à accomplir et proportionnée au but recherché. Un refus peut avoir des conséquences sur votre contrat : exposez vos raisons par écrit et faites-vous conseiller avant de refuser.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -2742,7 +2864,7 @@ Neuf familles de documents et les justificatifs de domicile. Pour chacune : les 
 Télécharger sur App Store
 Obtenir sur Google Play
 Logement Travail Justificatifs Non analysés Limites Questions fréquentes
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Scansa lit neuf familles de documents : huit pour le logement, dont l’acte extrajudiciaire reçu, et le contrat de travail. S’y ajoutent les justificatifs de domicile.
 Chaque point est comparé à une base de 932 articles tirés de 18 textes, relevés le 25 octobre 2026. Le modèle indique la règle en cause, le programme en déduit l’article : aucun numéro n’est écrit au hasard.
@@ -2832,7 +2954,7 @@ Que se passe-t-il si j’envoie un document que Scansa ne connaît pas ?
 Il est refusé. Il n’est pas enregistré et ne compte pas dans vos analyses.
 Scansa peut-il me dire si un acte extrajudiciaire est nul ?
 Non. Scansa indique si les mentions exigées sont présentes et calcule vos délais. Une mention absente ne suffit pas à annuler un acte : seul un juge peut le faire.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -2847,7 +2969,7 @@ De la candidature au départ, les documents qui engagent un locataire et ce que 
 Télécharger sur App Store
 Obtenir sur Google Play
 Avant de signer Dossier État des lieux Pendant la location Au départ Questions fréquentes
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Avant de signer, Scansa relit le bail clause par clause et indique, pour chacune, l’article qui la régit.
 À l’entrée et à la sortie, il vérifie que l’état des lieux porte les mentions obligatoires.
@@ -2895,7 +3017,7 @@ Puis-je faire vérifier un bail déjà signé ?
 Oui. Une clause que la loi répute non écrite ne s’applique pas, même après la signature. Le rapport vous dit lesquelles sont concernées.
 Scansa vérifie-t-il un bail meublé ?
 Oui. Le bail meublé est vérifié comme le bail vide, avec en plus l’inventaire du mobilier, la durée d’un an (ou neuf mois pour un étudiant) et le dépôt de garantie de deux mois au plus.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -2910,7 +3032,7 @@ Les documents qu’un bailleur prépare ou reçoit, et ce que Scansa y vérifie.
 Télécharger sur App Store
 Obtenir sur Google Play
 Le bail Dossier État des lieux Congé et actes Autres locations Questions fréquentes
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Avant d’envoyer le bail, Scansa vérifie chaque clause, les annexes obligatoires et les montants encadrés.
 Il signale ce qui dépend de votre situation : bailleur personne morale, logement classé F ou G, ville soumise à un loyer de référence, zone tendue.
@@ -2960,7 +3082,7 @@ Puis-je faire vérifier un modèle de bail avant de le remplir ?
 Oui. Sur un modèle non rempli, seules les clauses sont vérifiées : sans noms, dates ni montants, le reste ne peut pas l’être.
 Scansa vérifie-t-il un mandat de gestion ou un mandat de vente ?
 Non. Le mandat de vente n’est pas analysé ; le site propose un guide de lecture. Une version pour les professionnels de l’immobilier est en préparation.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -2973,7 +3095,7 @@ Professionnels
 Scansa pour les professionnels de l’immobilier.
 Une version pensée pour ceux qui vérifient des baux, des états des lieux et des dossiers chaque semaine est en préparation. Elle sortira bientôt.
 Pour qui Aujourd’hui Nous écrire Questions fréquentes
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 L’essentiel
 Une version de Scansa pour les professionnels de l’immobilier est en préparation.
 Elle repose sur la même base de règles que l’application : 932 articles tirés de 18 textes.
@@ -2993,7 +3115,7 @@ Quand la version professionnelle sera-t-elle disponible ?
 Bientôt. Nous ne donnons pas de date tant qu’elle n’est pas prête. Écrivez-nous pour être prévenu.
 Scansa rédige-t-il des actes ou des baux ?
 Non. Scansa vérifie des documents existants. Il ne rédige jamais d’acte extrajudiciaire : c’est le rôle d’un professionnel habilité.
-Cette page donne une information générale, à jour au 17 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
 ← Retour à l’accueil
 
 ---
@@ -3005,7 +3127,7 @@ Accueil / Guides
 Guides pratiques
 La règle, clause par clause.
 Des réponses courtes aux questions qui reviennent avant de signer un contrat ou d’y mettre fin : ce que dit la loi, le texte qui s’applique, ce qu’il est utile de faire. Chaque guide indique ses sources et sa date de mise à jour.
-Mis à jour le 17 novembre 2026
+Mis à jour le 26 novembre 2026
 Location
 Dépôt de garantie : le maximum légal
 Un mois en vide, deux en meublé, aucun en bail mobilité. Délai de restitution et majoration de 10 %.

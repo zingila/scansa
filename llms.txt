@@ -12,7 +12,7 @@
 - Non analysés : contrats d'assurance, de crédit, d'abonnement, mandats de vente (guides de lecture seulement).
 - Limites : information générale, pas un conseil juridique ; une analyse automatique peut se tromper ; l'état réel d'un logement n'est pas jugé sur photo ; seul un juge peut annuler un acte.
 
-Les pages donnent une information générale, à jour au 17 novembre 2026. Elles ne remplacent pas l'avis d'un professionnel du droit. Les textes cités se consultent sur Légifrance.
+Les pages donnent une information générale, à jour au 26 novembre 2026. Elles ne remplacent pas l'avis d'un professionnel du droit. Les textes cités se consultent sur Légifrance.
 
 ## Ce que Scansa analyse
 
@@ -37,7 +37,10 @@ Les pages donnent une information générale, à jour au 17 novembre 2026. Elles
 
 ## Outils gratuits
 
+- [Quittance de loyer à imprimer](https://scansa.fr/outils/quittance-de-loyer.html)
 - [Restitution du dépôt de garantie](https://scansa.fr/outils/depot-de-garantie-restitution.html)
+- [Prix d'un état des lieux](https://scansa.fr/outils/frais-etat-des-lieux.html)
+- [Congé du bail commercial](https://scansa.fr/outils/conge-bail-commercial.html)
 - [Préavis du locataire](https://scansa.fr/outils/preavis-locataire.html)
 - [Période d'essai](https://scansa.fr/outils/periode-d-essai.html)
 - [Validité d'un justificatif](https://scansa.fr/outils/validite-justificatif-de-domicile.html)
