@@ -3201,3 +3201,1067 @@ Clauses abusives : liste noire et liste grise
 Douze clauses toujours interdites, dix présumées abusives : les deux listes en clair, et comment s’en servir.
 Code de la consommation · R. 212-1 et R. 212-2
 ← Retour à l’accueil
+
+## Logement indécent, insalubre ou dangereux : les différences et les recours | Scansa
+URL : https://scansa.fr/blog/logement-indecent-insalubre-dangereux.html
+
+Accueil / Blog / Logement indécent, insalubre, dangereux
+Dossier · Habitat indigne
+Logement indécent, insalubre ou dangereux : trois niveaux, trois procédures
+Humidité qui ne part pas, chauffage en panne, installation électrique douteuse : le mot qui revient est souvent « insalubre ». En droit, il désigne une situation précise, plus grave que la simple non-décence. Savoir où se situe son logement décide de la personne à saisir, et de ce qui arrive au loyer.
+Mis à jour le 26 novembre 2026
+Par la rédaction de Scansa 7 min de lecture
+9 m² la surface minimale d’une pièce principale, avec 2,20 m sous plafond, ou un volume habitable d’au moins 20 m³.
+En bref
+La non-décence se règle entre locataire et propriétaire, devant la commission de conciliation puis le juge. Le loyer reste dû tant que le juge n’a pas statué.
+L’insalubrité et le danger relèvent du maire ou du préfet, par un arrêté. Dès le mois qui suit sa notification, le loyer n’est plus dû.
+Héberger une personne vulnérable dans des conditions indignes est un délit, puni jusqu’à sept ans de prison et 200 000 € d’amende.
+Sommaire
+Quatre mots, quatre réalités
+Ce qu’est un logement décent
+Trois niveaux de gravité
+Faire valoir la non-décence
+Quand un arrêté est pris
+Peut-on cesser de payer son loyer ?
+Signaler un logement
+Côté locataire, côté propriétaire
+01 Quatre mots, quatre réalités
+Le vocabulaire du mal-logement est employé de façon interchangeable, alors que chaque mot renvoie à un texte et à une autorité différente. Un logement peut être non décent sans être insalubre. Il peut être dangereux à cause d’un balcon qui menace de tomber, sans aucun problème d’humidité.
+La distinction qui compte le plus est celle-ci. La décence est une affaire civile, entre deux parties à un contrat de bail. L’insalubrité et le danger relèvent de la police administrative : c’est la puissance publique qui constate et qui ordonne. L’habitat indigne, enfin, est la notion large posée par la loi du 31 mai 1990, qui recouvre les locaux impropres par nature à l’habitation et les logements dont l’état expose les occupants à des risques manifestes pour leur santé ou leur sécurité.
+Notion Texte Qui intervient Effet principal
+Non-décence Art. 6 loi du 6 juillet 1989, décret 2002-120 Le juge, après la commission de conciliation si elle est saisie Travaux ordonnés, loyer réduit ou suspendu par le juge
+Infraction au règlement sanitaire départemental Règlement sanitaire du département Le maire Mise en demeure, amende jusqu’à 750 € par désordre
+Insalubrité Art. L511-2 CCH, art. L1331-22 et L1331-23 CSP Le préfet Arrêté de traitement, loyer suspendu
+Mise en sécurité Art. L511-2 CCH Le maire Arrêté de mise en sécurité, loyer suspendu
+Sources : Légifrance et Signal Logement (beta.gouv.fr). À Paris, la compétence est partagée entre le maire de Paris et le préfet de police.
+02 Ce qu’est un logement décent
+L’article 6 de la loi du 6 juillet 1989 oblige le propriétaire à remettre un logement décent, sans risque manifeste pour la sécurité physique ou la santé, exempt de nuisibles et de parasites, et d’un niveau de performance énergétique minimal. Le décret du 30 janvier 2002 en donne le détail.
+Les critères du décret
+Le clos et le couvert : toiture, murs et menuiseries protègent des infiltrations d’eau et d’air.
+La sécurité : garde-corps en état, matériaux sans risque, réseaux de gaz et d’électricité, chauffage et eau chaude sans danger.
+L’aération et la lumière : une ventilation suffisante et un éclairage naturel dans les pièces principales.
+Les équipements : chauffage, eau potable, évacuation des eaux usées, coin cuisine avec évier, WC, douche ou baignoire.
+La surface : au moins une pièce principale de 9 m² et 2,20 m de hauteur sous plafond, ou un volume habitable de 20 m³.
+L’énergie : depuis le 1er janvier 2025, un logement classé G au DPE n’est plus décent en métropole.
+Le décret ajoute une règle qui fait le lien avec la suite : un logement frappé d’un arrêté de mise en sécurité ou de traitement de l’insalubrité ne peut pas être considéré comme décent.
+03 Trois niveaux de gravité
+Du différend locatif au délit
+Niveau 1
+Non décent
+Loi de 1989, décret 2002-120
+Qui agit Le locataire, puis la commission de conciliation et le juge des contentieux de la protection. Ce que cela change Le juge ordonne les travaux et peut réduire ou suspendre le loyer. Les aides au logement peuvent être conservées par la CAF.
+Niveau 2
+Insalubre ou dangereux
+Code de la construction, art. L511-1 et suivants
+Qui agit Le maire ou le préfet, après une procédure contradictoire avec le propriétaire. Ce que cela change Un arrêté prescrit les travaux. Le loyer cesse d’être dû. Le propriétaire héberge ou reloge si l’habitation est interdite.
+Niveau 3
+Hébergement indigne
+Code pénal, art. 225-14
+Qui agit Le procureur de la République et le tribunal correctionnel. Ce que cela change Jusqu’à sept ans d’emprisonnement et 200 000 € d’amende lorsque la personne hébergée est vulnérable ou dépendante.
+Un même logement peut relever de plusieurs niveaux. L’expression « marchand de sommeil » est d’usage courant, elle ne figure pas dans la loi.
+04 Faire valoir la non-décence
+La procédure est fixée par l’article 20-1 de la loi de 1989. Elle commence toujours par un écrit adressé au propriétaire, qui doit pouvoir répondre.
+La marche à suivre
+Rassembler les preuves Photos datées, échanges avec le propriétaire, attestations, rapport d’un technicien si vous en avez un.
+Demander la mise en conformité Par lettre recommandée avec accusé de réception, en listant les désordres et en demandant les travaux.
+Saisir la commission de conciliation Sans réponse ou sans accord dans les deux mois. La commission est gratuite et rend son avis dans un délai de deux mois au plus. Cette étape n’est pas obligatoire avant le juge.
+Saisir le juge Le juge des contentieux de la protection fixe les travaux et leur délai, peut réduire le loyer ou en suspendre le paiement, avec ou sans consignation, et transmet sa décision au préfet.
+Article 20-1 de la loi du 6 juillet 1989 et Service-public.fr, fiche F1216. Pour une demande jusqu’à 5 000 €, une tentative de résolution amiable est en principe exigée avant le juge.
+Les aides au logement mises de côté
+Quand la CAF ou la MSA constate qu’un logement n’est pas décent, l’allocation peut être conservée au lieu d’être versée au propriétaire, pendant un délai fixé à dix-huit mois. Le locataire paie alors le loyer et les charges diminués de l’allocation, sans que cela puisse fonder une résiliation du bail.
+Si le logement est mis en conformité dans le délai, l’allocation conservée est versée au propriétaire. Sinon, il ne la perçoit pas et ne peut pas la réclamer au locataire.
+05 Quand un arrêté est pris
+Depuis l’ordonnance du 16 septembre 2020, en vigueur le 1er janvier 2021, les anciennes procédures de péril et d’insalubrité sont réunies dans une police unique de la sécurité et de la salubrité des immeubles. L’article L511-2 du code de la construction en vise quatre cas : la solidité des bâtiments, les équipements communs d’un immeuble collectif, l’entreposage de matières explosives ou inflammables, et l’insalubrité.
+Le maire est compétent pour les trois premiers, le préfet pour l’insalubrité. Avant de prendre un arrêté, l’autorité mène une procédure contradictoire avec le propriétaire. Les occupants sont informés en même temps.
+Ce qui change pour l’occupant
+Le loyer n’est plus dû à compter du premier jour du mois qui suit la notification ou l’affichage de l’arrêté, jusqu’au premier jour du mois qui suit sa mainlevée.
+Le bail est prolongé de la durée correspondante. Les loyers payés à tort sont remboursés ou déduits.
+Si l’habitation est interdite temporairement, le propriétaire doit assurer un hébergement décent.
+Si l’interdiction est définitive, il doit reloger l’occupant et lui verser une indemnité égale à trois mois du nouveau loyer.
+En cas de défaillance du propriétaire, le maire, le président de l’intercommunalité ou le préfet prennent le relais, à ses frais.
+Ces protections valent pour l’occupant de bonne foi de sa résidence principale, qu’il soit locataire, sous-locataire ou titulaire d’un autre droit. Le propriétaire qui refuse délibérément d’exécuter les travaux prescrits encourt un an d’emprisonnement et 50 000 € d’amende, et trois ans et 100 000 € s’il dégrade les lieux pour faire partir les occupants.
+06 Peut-on cesser de payer son loyer ?
+C’est la question la plus fréquente, et la réponse est différente selon le niveau. Sous arrêté, le loyer cesse d’être dû par l’effet de la loi. Pour un logement simplement non décent, le locataire continue de payer tant que le juge n’a pas statué.
+Le code civil prévoit bien qu’une partie peut suspendre son obligation lorsque l’autre ne remplit pas la sienne de façon suffisamment grave. Mais la Cour de cassation l’admet très rarement pour un loyer : elle exige que le logement soit totalement impossible à habiter. Dans un arrêt du 13 mars 2025, elle a refusé la suspension à un locataire dont le logement n’était pas décent, faute de démontrer cette impossibilité.
+Le risque est concret : un loyer impayé peut conduire à un commandement de payer, puis à la résiliation du bail. La suspension du paiement s’obtient du juge, qui peut aussi ordonner une consignation.
+07 Signaler un logement
+Le service public Signal Logement permet de déclarer en ligne un logement en mauvais état. Il est utilisé dans 87 départements par les pôles départementaux chargés de l’habitat indigne, qui orientent ensuite le dossier vers la bonne procédure. Le service communal d’hygiène et de santé, quand la commune en a un, ou l’agence régionale de santé peuvent aussi être saisis directement.
+08 Côté locataire, côté propriétaire
+Les bons réflexes
+Côté locataire
+Décrivez chaque désordre avec précision et datez vos photos. Une lettre vague obtient une réponse vague.
+Ne cessez pas de payer de votre propre initiative. Saisissez la commission ou le juge, et la CAF si vous percevez une aide.
+Côté propriétaire
+Répondez par écrit à toute demande de mise en conformité, avec un calendrier de travaux.
+Un arrêté suspend le loyer et peut vous obliger à héberger ou reloger : traitez les désordres avant ce stade.
+Pour aller plus loin
+La lettre de mise en demeure qui ouvre la procédure fait partie des documents que Scansa relit, avec le bail dont elle invoque les clauses. Voir comment Scansa relit un bail →
+§ Textes et sources
+Loi n° 89-462 du 6 juillet 1989, articles 6 et 20-1 Légifrance
+Décret n° 2002-120 du 30 janvier 2002 relatif au logement décent Légifrance
+Code de la construction et de l’habitation, article L511-2 Légifrance
+Code de la construction et de l’habitation, article L521-2 Légifrance
+Habitat indigne : quelles procédures ? Signal Logement, beta.gouv.fr
+Commission départementale de conciliation Service-public.fr, fiche F1216
+Cour de cassation, 3e chambre civile, 13 mars 2025, n° 22-23.406 Légifrance
+→ À lire aussi
+Passoires thermiques et DPE Dossier
+Travaux et réparations : qui paie Dossier
+Le permis de louer Guide
+? Questions fréquentes
+Quelle différence entre un logement indécent et un logement insalubre ?
+La non-décence est une question civile entre locataire et propriétaire, tranchée par le juge. L’insalubrité est constatée par le préfet, par un arrêté qui prescrit des travaux et suspend le loyer.
+Un logement non décent permet-il d’arrêter de payer le loyer ?
+Non, pas de sa propre initiative. Le loyer reste dû tant que le juge n’a pas statué. La Cour de cassation n’admet la suspension spontanée que si le logement est totalement inhabitable.
+Qui contacter pour un logement insalubre ?
+La mairie, le service communal d’hygiène et de santé ou l’agence régionale de santé. Le service en ligne Signal Logement, utilisé dans 87 départements, oriente le signalement.
+Le propriétaire doit-il me reloger ?
+Oui si un arrêté interdit d’habiter le logement : hébergement décent si l’interdiction est temporaire, relogement et indemnité de trois mois du nouveau loyer si elle est définitive.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Geler ou suspendre son loyer : ce que la loi permet vraiment | Scansa
+URL : https://scansa.fr/blog/geler-ou-suspendre-son-loyer.html
+
+Accueil / Blog / Geler ou suspendre son loyer
+Dossier · Loyer
+Geler ou suspendre son loyer : ce que la loi permet, et ce qu’elle ne permet pas
+« Geler le loyer » recouvre trois situations qui n’ont presque rien en commun. Un loyer que le propriétaire n’a plus le droit d’augmenter, une hausse annuelle qu’il a laissé passer, un loyer que le juge autorise à ne plus payer. Le locataire qui confond les trois prend un risque réel ; le bailleur aussi.
+Mis à jour le 26 novembre 2026
+Par la rédaction de Scansa 7 min de lecture
+0 € de hausse possible pour un logement classé F ou G, depuis le 24 août 2022, même à l’arrivée d’un nouveau locataire.
+En bref
+Un logement classé F ou G au DPE ne peut plus voir son loyer augmenter : ni révision annuelle, ni hausse entre deux locataires, ni hausse au renouvellement.
+La révision à l’IRL n’est possible qu’une fois par an, si le bail la prévoit, et elle se perd si le bailleur attend plus d’un an pour la demander.
+Le locataire ne peut pas décider seul d’arrêter de payer. Seul le juge peut réduire ou suspendre le loyer d’un logement indécent.
+Sommaire
+Trois situations derrière un même mot
+Le gel légal des logements F et G
+La révision annuelle et ses limites
+Suspendre le paiement : le rôle du juge
+Les aides au logement mises de côté
+Ce que chacun doit vérifier
+01 Trois situations derrière un même mot
+Dans les forums comme dans les conversations entre voisins, « geler son loyer » sert à tout. Le mot désigne parfois une interdiction faite au propriétaire, parfois une décision du locataire, parfois une décision de justice. Le droit, lui, les traite séparément, avec des textes différents et des conséquences sans rapport.
+La première situation tient au logement lui-même. Quand il est classé F ou G au diagnostic de performance énergétique, la loi bloque toute hausse. Le locataire n’a rien à demander : le blocage s’applique de plein droit.
+La deuxième tient au bail. La révision annuelle du loyer n’est pas automatique. Elle suppose une clause, un indice, et une demande faite à temps. Un loyer peut donc rester au même montant pendant des années sans que personne n’ait rien « gelé ».
+La troisième tient à l’état du logement. Lorsqu’il n’est pas décent, le locataire peut obtenir une baisse ou une suspension du loyer. Mais c’est le juge qui l’accorde, et en attendant le loyer reste dû.
+De quel « gel » parle-t-on ?
+Pourquoi le loyer devrait-il rester bloqué ?
+Le logement est classé F ou G Gel légal : aucune hausse possible depuis le 24 août 2022, sans démarche du locataire.
+Le bailleur n’a pas demandé la révision La révision non demandée dans l’année est perdue, et elle ne rétroagit jamais.
+Le logement est en mauvais état Seul le juge peut réduire ou suspendre le loyer. Arrêter de payer seul expose à une procédure d’impayé.
+Les trois cas relèvent de règles distinctes de la loi du 6 juillet 1989 : articles 17 et 17-1 pour les hausses, article 20-1 pour le logement non décent.
+02 Le gel légal des logements F et G
+Depuis le 24 août 2022, le loyer d’un logement classé F ou G ne peut plus augmenter. La règle vient de la loi Climat et résilience du 22 août 2021, qui a modifié les articles 17 et 17-1 de la loi du 6 juillet 1989. Elle vise le parc privé, location vide comme meublée, bail mobilité compris. Les meublés de tourisme en sont exclus.
+Le blocage joue à trois moments. Pendant le bail, la révision annuelle à l’IRL n’est plus possible. Entre deux locataires, le nouveau loyer ne peut pas dépasser l’ancien. Au renouvellement, le propriétaire ne peut pas proposer de hausse, même s’il estime son loyer sous-évalué, et même dans une ville où les loyers sont encadrés.
+Moment Logement classé A à E Logement classé F ou G
+Révision annuelle Possible une fois par an si le bail la prévoit, dans la limite de l’IRL Interdite
+Changement de locataire Libre hors zone tendue ; limitée en zone tendue Interdite : le loyer précédent reste le plafond
+Renouvellement du bail Hausse possible si le loyer est manifestement sous-évalué, selon une procédure stricte Interdite
+Règle applicable aux contrats conclus, renouvelés ou reconduits depuis le 24 août 2022 en métropole. En outre-mer, la révision est interdite pour les logements F et G depuis le 1er juillet 2024.
+Comment le gel prend fin
+Le gel s’arrête quand le logement sort des classes F et G. Il faut pour cela des travaux qui amènent le logement au moins en classe E, et un nouveau DPE qui le constate. Tant que ce diagnostic n’existe pas, le loyer reste bloqué, quelle que soit l’ampleur des travaux réalisés.
+Le gel ne s’applique qu’aux contrats signés, renouvelés ou reconduits après le 24 août 2022. Un bail de trois ans signé en 2021 n’y est entré qu’à sa première reconduction. En pratique, quatre ans après l’entrée en vigueur, la quasi-totalité des baux en cours y sont soumis.
+Le DPE à vérifier
+La classe à retenir est celle du DPE annexé au bail. Sans DPE annexé, le locataire peut le réclamer : l’article 3-3 de la loi de 1989 impose de le fournir à la signature, et le locataire peut exiger un DPE valide au moment de la reconduction tacite.
+Un DPE « vierge », sans étiquette, ne permet pas d’établir la classe du logement. Il ne permet pas non plus au propriétaire de soutenir que le logement échappe au gel.
+03 La révision annuelle et ses limites
+Hors logements F et G, le propriétaire peut réviser le loyer une fois par an. Trois conditions doivent être réunies. Le bail doit contenir une clause de révision. La hausse ne peut pas dépasser la variation de l’indice de référence des loyers (IRL) publié par l’Insee. Et le bailleur doit en faire la demande.
+Le calcul
+Le nouveau loyer se calcule ainsi : loyer actuel, multiplié par l’IRL du trimestre de référence de l’année en cours, divisé par l’IRL du même trimestre de l’année précédente. Le trimestre de référence est celui que mentionne le bail ; à défaut, c’est le dernier indice publié à la date de signature.
+L’exemple donné par l’administration : un loyer de 600 €, révisé avec l’IRL du deuxième trimestre 2026 (148,37) et celui du deuxième trimestre 2025 (146,68), passe à 600 × 148,37 / 146,68, soit 606,91 €. Le dernier indice publié, celui du troisième trimestre 2026, vaut 148,06, en hausse de 1,57 % sur un an.
+La révision dans le temps
+1 Date prévue au bail La révision devient possible En général à la date anniversaire du bail.
+2 Demande du bailleur Le nouveau loyer s’applique Seulement à partir de la demande, jamais avant.
+3 Un an après la date La révision non demandée est perdue Le bailleur ne peut plus réclamer cette année-là.
+Article 17-1 de la loi du 6 juillet 1989 (logement vide) et article 25-9 (meublé). Le bail mobilité exclut toute révision.
+Deux règles protègent ici le locataire, et elles sont souvent ignorées. La révision n’est jamais rétroactive : si la date de révision était le 13 mars et que le propriétaire écrit le 13 juin, la hausse ne vaut que pour les loyers à partir du 13 juin. Et si le propriétaire laisse passer un an sans rien demander, il perd la révision de cette année. Il pourra réviser l’année suivante, mais il ne rattrapera pas la hausse manquée.
+C’est le seul « gel » que le temps produit seul. Il ne résulte d’aucune décision : il naît du silence du bailleur.
+04 Suspendre le paiement : le rôle du juge
+Un logement humide, mal chauffé, aux installations dangereuses : la tentation est forte de cesser de payer jusqu’aux réparations. La loi ne l’autorise pas. Tant que le juge n’a pas statué, le locataire doit continuer de régler son loyer. S’il s’arrête, le propriétaire peut lui faire délivrer un commandement de payer, puis engager la procédure d’expulsion prévue par la clause résolutoire du bail.
+La voie prévue est celle de l’article 20-1 de la loi du 6 juillet 1989. Elle passe par trois étapes.
+La procédure pour un logement non décent
+Demander la mise en conformité Par écrit, au propriétaire. Une lettre recommandée avec accusé de réception permet de dater la demande et d’en décrire le contenu.
+Saisir la commission de conciliation Facultatif. La commission départementale de conciliation peut rapprocher les parties, sans frais, avant le juge.
+Saisir le juge Le juge des contentieux de la protection peut ordonner les travaux, réduire le loyer, suspendre son paiement avec ou sans consignation, et suspendre la durée du bail jusqu’aux travaux.
+Article 20-1 de la loi du 6 juillet 1989. En copropriété, le juge ne peut pas ordonner les travaux si le bailleur prouve ses démarches et l’impossibilité d’atteindre le niveau requis.
+La consignation mérite une explication. Le juge peut décider que le locataire versera son loyer non au propriétaire, mais sur un compte tenu par un tiers, jusqu’à la fin des travaux. Le locataire montre ainsi sa bonne foi, le propriétaire sait que l’argent existe, et la somme est débloquée une fois le logement remis en état.
+Depuis 2023, la performance énergétique fait partie de la décence. Un logement qui ne respecte pas le seuil applicable peut donc relever de cette procédure, au même titre qu’un logement aux installations dangereuses. Le dossier consacré au logement indécent, insalubre ou dangereux détaille les critères et les autorités compétentes.
+05 Les aides au logement mises de côté
+Une règle moins connue produit un effet proche d’une suspension. Lorsque la caisse d’allocations familiales ou la MSA constate qu’un logement n’est pas décent, elle peut cesser de verser l’aide au propriétaire et la conserver, pendant dix-huit mois au plus. Pendant ce temps, le locataire ne paie que le loyer diminué du montant de l’aide.
+Si le propriétaire fait les travaux dans ce délai, l’aide conservée lui est versée. Sinon, il la perd. Le dispositif pousse le bailleur à agir sans que le locataire ait à cesser de payer sa part.
+06 Ce que chacun doit vérifier
+Le même loyer, vu des deux côtés
+Côté locataire
+Regardez la classe du DPE annexé à votre bail. Si elle est F ou G, toute hausse demandée depuis votre entrée ou votre renouvellement est à contester.
+Pour une révision, vérifiez la clause, le trimestre de référence et la date de la demande. Une hausse réclamée pour des mois passés n’est pas due.
+Si le logement est en mauvais état, continuez de payer et écrivez. La suspension se demande au juge.
+Côté propriétaire
+Avant toute révision ou relocation, contrôlez la classe énergétique. Une hausse appliquée à un logement F ou G est à rembourser.
+Notez la date de révision de chaque bail. Une révision oubliée plus d’un an est définitivement perdue pour l’année concernée.
+Après des travaux de rénovation, faites établir un nouveau DPE : c’est lui seul qui met fin au gel.
+Pour aller plus loin
+Une clause de révision, un trimestre de référence ou une classe énergétique se vérifient dans le bail lui-même. Scansa relit ces points, chiffres compris, avec l’article de loi qui s’applique à chacun. Voir ce que Scansa relit dans un bail →
+§ Textes et sources
+Loi n° 89-462 du 6 juillet 1989, articles 3-3, 17, 17-1, 20-1 et 25-9 Légifrance
+Location : gel des loyers des passoires énergétiques Ministère de la Transition écologique
+Révision du loyer et indice de référence des loyers Service-public.fr, IRL du 3e trimestre 2026
+Indice de référence des loyers, 3e trimestre 2026 Insee, 15 octobre 2026
+→ À lire aussi
+Logement indécent, insalubre ou dangereux Dossier
+Passoires thermiques : le calendrier Dossier
+Zone tendue et bail Guide
+? Questions fréquentes
+Mon logement est classé F : le propriétaire peut-il augmenter le loyer à mon renouvellement ?
+Non. Depuis le 24 août 2022, aucune hausse n’est possible pour un logement classé F ou G, ni à la révision annuelle, ni au renouvellement, ni entre deux locataires.
+Le propriétaire peut-il réclamer les révisions des années passées ?
+Non. La révision ne vaut qu’à partir de la demande, et celle qui n’a pas été demandée dans l’année suivant la date prévue est perdue.
+Puis-je arrêter de payer mon loyer tant que les réparations ne sont pas faites ?
+Non. Le loyer reste dû tant que le juge n’a pas statué. Le juge peut réduire le loyer, en suspendre le paiement ou ordonner sa consignation.
+Comment le propriétaire sort-il du gel des loyers ?
+Par des travaux qui amènent le logement au moins en classe E, constatés par un nouveau DPE.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Passoires thermiques : le calendrier d’interdiction de louer, classe par classe | Scansa
+URL : https://scansa.fr/blog/dpe-passoires-thermiques-calendrier.html
+
+Accueil / Blog / Passoires thermiques et DPE
+Dossier · DPE et énergie
+Passoires thermiques : ce que la classe du DPE change pour un logement loué
+Le diagnostic de performance énergétique n’est plus une simple information jointe au bail. Depuis 2023, il fait partie des critères de décence d’un logement. Sa classe décide si le loyer peut augmenter, si le bail peut être renouvelé dans l’état, et ce que le locataire peut exiger.
+Mis à jour le 26 novembre 2026
+Par la rédaction de Scansa 5 min de lecture
+2028 les logements classés F ne pourront plus être loués comme logements décents en métropole, après les G en 2025.
+En bref
+Les logements classés G ne répondent plus aux critères de décence depuis le 1er janvier 2025. Les F suivront le 1er janvier 2028, les E le 1er janvier 2034.
+L’interdiction vise les nouveaux baux, les renouvellements et les reconductions tacites. Un bail en cours n’est concerné qu’à son échéance.
+Le loyer des logements F et G est gelé depuis le 24 août 2022. Le locataire d’un logement devenu indécent peut saisir le juge.
+Sommaire
+Quand l’énergie devient une question de décence
+Le calendrier, classe par classe
+À quel moment l’interdiction s’applique
+Le DPE dans le bail
+Les recours du locataire
+Ce que le propriétaire peut faire
+Ce qui pourrait encore changer
+01 Quand l’énergie devient une question de décence
+Pendant longtemps, un logement mal isolé restait un logement légalement louable. Le locataire payait des factures élevées, mais le bail ne posait pas de difficulté. La loi Énergie-climat de 2019, puis la loi Climat et résilience du 22 août 2021, ont changé cela en ajoutant un critère de performance énergétique à la définition du logement décent, posée par l’article 6 de la loi du 6 juillet 1989.
+La conséquence est simple à énoncer. Un logement trop énergivore n’est plus seulement inconfortable : il n’est plus décent. Et le propriétaire est tenu de remettre au locataire un logement décent. Le DPE sert de mesure, et sa classe, de A à G, de seuil.
+02 Le calendrier, classe par classe
+Les étapes en métropole
+1 1er janvier 2023 Seuil de 450 kWh Les logements consommant 450 kWh d’énergie finale par m² et par an ou plus ne sont plus décents.
+2 1er janvier 2025 Classe G Toute la classe G sort du parc décent. La classe F devient le minimum.
+3 1er janvier 2028 Classe F La classe E devient le minimum.
+4 1er janvier 2034 Classe E La classe D devient le minimum.
+Article 6 de la loi du 6 juillet 1989, modifié par l’article 160 de la loi Climat et résilience du 22 août 2021, et décret n° 2002-120 du 30 janvier 2002.
+Statut de chaque classe au 26 novembre 2026
+A Décent, loyer libre dans les règles habituelles
+B Décent
+C Décent
+D Décent
+E Décent jusqu’au 31 décembre 2033
+F Décent jusqu’au 31 décembre 2027, loyer gelé
+G Non décent depuis le 1er janvier 2025, loyer gelé
+La longueur des barres illustre l’ordre des classes, elle ne représente pas une consommation.
+Dans les départements d’outre-mer
+En Guadeloupe, en Martinique, en Guyane, à La Réunion et à Mayotte, le calendrier est décalé. La classe G cessera d’être décente le 1er janvier 2028 et la classe F le 1er janvier 2031.
+Classe Métropole Outre-mer
+G Non décente depuis le 1er janvier 2025 Non décente à partir du 1er janvier 2028
+F Non décente à partir du 1er janvier 2028 Non décente à partir du 1er janvier 2031
+E Non décente à partir du 1er janvier 2034 Pas d’échéance fixée dans les sources consultées
+Sources : ministère de la Transition écologique et Service-public.fr, actualité du 3 janvier 2025.
+03 À quel moment l’interdiction s’applique
+Le calendrier ne fait pas tomber les baux en cours. Chaque échéance s’applique aux contrats conclus après cette date, ainsi qu’aux renouvellements et aux reconductions tacites. Un locataire entré en 2023 dans un logement classé G, avec un bail de trois ans, a vu ce bail devenir concerné au moment de sa reconduction en 2026, pas le 1er janvier 2025.
+La reconduction tacite compte : le propriétaire ne peut pas éviter la règle en laissant le bail se prolonger sans rien signer. C’est souvent à ce moment que la question surgit, parce que personne n’a relu le DPE depuis l’entrée dans les lieux.
+Un logement non décent reste occupé
+Le logement non décent n’est pas un logement que le locataire doit quitter. Le bail continue. Ce qui change, ce sont les obligations du propriétaire et les droits du locataire : remise en état, baisse ou suspension du loyer décidée par le juge, aides au logement mises de côté.
+Le logement peut en revanche relever d’une procédure plus lourde s’il présente un danger pour la santé ou la sécurité. C’est l’objet du dossier sur l’habitat indigne.
+04 Le DPE dans le bail
+L’article 3-3 de la loi de 1989 impose d’annexer le DPE au bail. Le locataire peut aussi exiger un DPE valide au moment d’une reconduction tacite. Trois points se vérifient sur ce document.
+Sa validité. Les DPE réalisés entre le 1er janvier 2018 et le 30 juin 2021 ne valent plus depuis le 31 décembre 2024 ; ceux d’avant 2018 ne valent plus depuis le 31 décembre 2022.
+Son contenu. Un DPE « vierge », sans étiquette, ne prouve pas que le logement respecte le seuil de décence.
+Sa classe, qui décide du gel du loyer et de la date à laquelle le logement cessera d’être décent.
+Le DPE est opposable : une erreur manifeste du diagnostiqueur engage sa responsabilité. Un locataire ou un propriétaire qui découvre un écart important entre le DPE et la réalité peut le faire valoir.
+Depuis le 1er janvier 2022, les annonces de logements classés F ou G doivent porter la mention « logement à consommation énergétique excessive » et une estimation des dépenses annuelles d’énergie. L’amende administrative peut atteindre 3 000 € pour une personne physique et 15 000 € pour une personne morale.
+05 Les recours du locataire
+Le locataire d’un logement devenu non décent suit la procédure de l’article 20-1 de la loi de 1989. Il demande d’abord par écrit la mise en conformité. Il peut saisir la commission départementale de conciliation, puis le juge, qui peut ordonner les travaux, réduire le loyer ou en suspendre le paiement, avec ou sans consignation.
+Deux limites sont à connaître. Le locataire continue de payer tant que le juge n’a pas statué. Et en copropriété, le juge ne peut pas ordonner les travaux si le propriétaire prouve qu’il a fait les démarches nécessaires et qu’il ne peut pas atteindre le niveau requis, par exemple parce que l’assemblée générale a refusé une isolation des parties communes.
+Les aides au logement peuvent aussi être conservées par la CAF ou la MSA, jusqu’à dix-huit mois, le locataire ne payant alors que le loyer net de l’aide.
+06 Ce que le propriétaire peut faire
+Le propriétaire d’un logement F ou G a deux horizons. À court terme, son loyer est gelé : aucune révision, aucune hausse au renouvellement ni entre deux locataires. À moyen terme, son logement cessera d’être décent à une date connue.
+La sortie passe par des travaux qui amènent le logement au moins en classe E, puis par un nouveau DPE qui le constate. Le gel du loyer prend fin avec ce nouveau diagnostic. Le dossier consacré aux travaux et réparations précise ce que le propriétaire peut imposer au locataire en place pendant un chantier.
+Avant la prochaine échéance du bail
+Côté locataire
+Relisez la classe et la date du DPE annexé à votre bail.
+Si le logement est classé G et que votre bail a été reconduit depuis 2025, il n’est plus décent : écrivez au propriétaire avant toute autre démarche.
+Côté propriétaire
+Faites refaire un DPE ancien avant le prochain renouvellement.
+Planifiez les travaux selon l’échéance de chaque bail, pas selon le 1er janvier de l’année concernée.
+07 Ce qui pourrait encore changer
+Le calendrier fait l’objet de débats parlementaires réguliers. À la fin novembre 2026, un projet de loi relatif au logement en discussion au Parlement contient des dispositions qui pourraient le modifier. Tant qu’un texte n’est pas adopté définitivement et publié au Journal officiel, les règles décrites dans ce dossier restent celles qui s’appliquent. Nous mettrons cette page à jour à la publication.
+Pour aller plus loin
+La présence du DPE en annexe, sa date et la classe qui commande la révision du loyer font partie de ce que Scansa relit dans un bail d’habitation. Voir le détail des points relus →
+§ Textes et sources
+Loi n° 89-462 du 6 juillet 1989, articles 3-3, 6 et 20-1 Légifrance
+Location : gel des loyers des passoires énergétiques et calendrier de décence Ministère de la Transition écologique
+Logements classés G : interdiction de location depuis le 1er janvier 2025 Service-public.fr, 3 janvier 2025
+Décret n° 2002-120 du 30 janvier 2002 relatif aux caractéristiques du logement décent Légifrance
+→ À lire aussi
+Geler ou suspendre son loyer Dossier
+Logement indécent, insalubre ou dangereux Dossier
+Travaux et réparations : qui paie Dossier
+? Questions fréquentes
+Un logement classé G peut-il encore être loué ?
+Depuis le 1er janvier 2025, un logement classé G n’est plus décent en métropole. Un bail en cours continue, mais un nouveau bail, un renouvellement ou une reconduction tacite porte sur un logement non décent, avec les recours que cela ouvre au locataire.
+Mon bail en cours est-il concerné par l’interdiction ?
+Pas avant son échéance. La règle s’applique aux contrats conclus, renouvelés ou tacitement reconduits après chaque date du calendrier.
+Le propriétaire doit-il me donner le DPE ?
+Oui. Il est annexé au bail à la signature, et le locataire peut exiger un DPE valide au moment d’une reconduction tacite.
+Quand les logements classés F seront-ils concernés ?
+Le 1er janvier 2028 en métropole et le 1er janvier 2031 dans les départements d’outre-mer.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Congé du propriétaire : reprise, vente ou motif sérieux, les règles à vérifier | Scansa
+URL : https://scansa.fr/blog/conge-du-proprietaire-reprise-vente-motif.html
+
+Accueil / Blog / Le congé du propriétaire
+Dossier · Congé et fin de bail
+Le congé du propriétaire, ligne par ligne
+Un propriétaire ne peut pas mettre fin à un bail d’habitation quand il le souhaite. Il ne le peut qu’à l’échéance, pour l’un des trois motifs prévus par la loi, en respectant un délai et une forme. Une seule mention manquante peut rendre le congé nul. Voici ce qu’il faut regarder, dans l’ordre.
+Mis à jour le 26 novembre 2026
+Par la rédaction de Scansa 5 min de lecture
+6 mois le délai minimal entre la réception du congé et la fin du bail, pour une location vide.
+En bref
+Le congé n’est possible qu’à l’échéance du bail, pour reprendre le logement, le vendre, ou pour un motif légitime et sérieux.
+Il doit être reçu au moins six mois avant l’échéance pour une location vide, trois mois pour un meublé.
+Le motif doit être écrit et précis. Un congé pour vente vaut offre de vente au locataire, au prix indiqué.
+Sommaire
+Seulement à l’échéance
+Les trois motifs possibles
+Le délai et la forme
+Le congé pour reprise
+Le congé pour vente et la préemption
+Les locataires âgés
+En location meublée
+Un congé frauduleux
+Les deux côtés
+01 Seulement à l’échéance
+Un bail de location vide est conclu pour trois ans quand le bailleur est une personne physique, six ans quand c’est une société. À son terme, il se renouvelle ou se reconduit tacitement. Le propriétaire ne peut y mettre fin qu’à ce moment-là, l’article 15 de la loi du 6 juillet 1989 ne lui ouvrant aucune autre fenêtre.
+Un congé daté pour le milieu du bail ne produit donc pas d’effet à la date indiquée. Avant même de lire le motif, la première vérification consiste à reprendre la date d’effet du bail et à calculer son échéance.
+02 Les trois motifs possibles
+Quel motif est donné ?
+Le congé mentionne-t-il un motif précis ?
+Reprise Le propriétaire veut habiter le logement, ou y loger un proche. Le nom, l’adresse du bénéficiaire et son lien avec le bailleur doivent figurer dans la lettre.
+Vente Le propriétaire veut vendre le logement libre. Le prix et les conditions de la vente doivent figurer dans la lettre, qui vaut offre au locataire.
+Motif légitime et sérieux Le plus souvent, un manquement du locataire : retards de paiement répétés, troubles de voisinage, défaut d’assurance.
+Aucun motif Le congé est nul. Le bail se poursuit comme s’il n’avait pas été donné.
+Article 15 I de la loi du 6 juillet 1989. Le motif doit être justifié, il ne suffit pas de le cocher.
+03 Le délai et la forme
+Le délai court à partir du jour où le locataire reçoit la lettre, pas du jour où elle est envoyée. Pour un recommandé, c’est la date de première présentation ou de signature de l’avis de réception.
+Location vide Location meublée
+Préavis du propriétaire 6 mois avant l’échéance 3 mois avant l’échéance
+Préavis du locataire 3 mois, ou 1 mois dans les cas prévus par la loi 1 mois
+Motifs admis Reprise, vente, motif légitime et sérieux Les mêmes
+Modes de remise Recommandé avec accusé de réception, acte extrajudiciaire, remise en main propre avec récépissé Les mêmes
+Articles 15 et 25-8 de la loi du 6 juillet 1989.
+Un arrêté du 13 décembre 2017 prévoit une notice d’information sur les droits du locataire, à joindre au congé donné pour reprise ou pour vente. Son absence est un point à faire examiner par un juriste.
+04 Le congé pour reprise
+La loi limite la liste des personnes au profit desquelles le propriétaire peut reprendre son logement :
+le bailleur lui-même ;
+son conjoint, son partenaire de PACS, ou son concubin notoire depuis au moins un an à la date du congé ;
+ses ascendants et ses descendants, ou ceux de son conjoint, partenaire ou concubin.
+Le logement doit devenir la résidence principale du bénéficiaire. La reprise au profit d’un frère, d’une sœur, d’un neveu ou d’un ami n’est pas prévue. Le juge peut contrôler la réalité et le sérieux de l’intention, y compris avant la fin du bail.
+05 Le congé pour vente et la préemption
+Le congé pour vente donne au locataire un droit de préemption : il est le premier à pouvoir acheter. La lettre vaut offre de vente, au prix et aux conditions qu’elle indique.
+Le calendrier de la préemption
+1 Réception du congé L’offre est ouverte Le prix et les conditions de la vente sont indiqués dans la lettre.
+2 Deux premiers mois du préavis Le locataire peut accepter Il lui suffit de répondre par écrit. Sans réponse, l’offre devient caduque.
+3 Après acceptation Deux mois pour signer Quatre mois si le locataire indique qu’il recourt à un prêt.
+4 Vente à un prix plus bas Nouvelle offre Si le propriétaire vend ensuite moins cher, le notaire doit le notifier au locataire, qui dispose d’un mois pour accepter.
+Article 15 II de la loi du 6 juillet 1989.
+Logement acheté avec son locataire
+Un acquéreur qui achète un logement déjà loué ne peut pas donner congé pour vente pendant les trois ans qui suivent l’achat. Pour une reprise, il doit attendre au moins deux ans après l’achat. Le dossier sur la vente d’un logement occupé détaille ces règles.
+06 Les locataires âgés
+Un propriétaire ne peut pas donner congé à un locataire de plus de 65 ans dont les ressources sont sous un plafond fixé chaque année, sans lui proposer un relogement adapté à ses besoins et à ses possibilités, dans les limites géographiques prévues par la loi. L’âge s’apprécie à l’échéance du bail, les ressources à la date de notification du congé.
+La protection ne s’applique pas si le propriétaire a lui-même plus de 65 ans ou des ressources inférieures au même plafond. Elle vaut aussi lorsque le locataire héberge une personne à charge de plus de 65 ans remplissant la condition de ressources.
+07 En location meublée
+Le bail meublé dure un an, neuf mois pour un étudiant. Le propriétaire peut donner congé à l’échéance, avec un préavis de trois mois, pour les mêmes trois motifs. Les mentions obligatoires et la protection des locataires âgés s’appliquent de la même façon, en vertu de l’article 25-8 de la loi de 1989.
+08 Un congé frauduleux
+Le propriétaire qui donne un congé pour vente ou pour reprise sans intention réelle de vendre ou de reprendre s’expose à une amende pénale pouvant atteindre 6 000 €, et 30 000 € pour une personne morale. Le locataire évincé peut en outre demander des dommages et intérêts.
+C’est souvent après le départ que la fraude se révèle : le logement est remis en location, ou reste vide pendant des mois. Garder une copie du congé et noter ce que devient le logement est utile.
+09 Les deux côtés
+Avant l’échéance
+Côté locataire
+Vérifiez d’abord la date d’échéance du bail, puis la date de réception du congé. Six mois pleins doivent les séparer.
+Pour une vente, notez la date limite de réponse à l’offre : deux mois à compter de la réception.
+Côté propriétaire
+Envoyez le congé tôt : un délai mal compté repousse la fin du bail d’un cycle entier.
+Écrivez le motif en entier, avec l’identité du bénéficiaire ou le prix. Une case cochée ne suffit pas.
+Pour aller plus loin
+La date d’échéance, le délai et les mentions d’un congé reçu sont ce que Scansa relit dans un courrier de ce type, avec le bail auquel il se rapporte. Voir ce qui est relu dans un courrier →
+§ Textes et sources
+Loi n° 89-462 du 6 juillet 1989, article 15 Légifrance
+Préavis et formalités du congé donné par le propriétaire Service-public.fr, fiche F929
+Loi n° 89-462 du 6 juillet 1989, article 25-8 (location meublée) Légifrance
+→ À lire aussi
+Vente d’un logement occupé Dossier
+Le congé du bailleur en bref Guide
+Préavis du locataire : un mois ou trois Guide
+? Questions fréquentes
+Mon propriétaire peut-il me donner congé en cours de bail ?
+Non. Le congé n’est possible qu’à l’échéance du bail, avec un préavis de six mois pour une location vide et de trois mois pour un meublé.
+Que se passe-t-il si le congé ne mentionne pas de motif ?
+Il est nul. Le bail se poursuit, comme si aucun congé n’avait été donné.
+Ai-je un droit de priorité si mon logement est vendu ?
+Oui, en cas de congé pour vente : la lettre vaut offre de vente, que vous pouvez accepter pendant les deux premiers mois du préavis.
+Le propriétaire peut-il reprendre le logement pour son neveu ?
+Non. La reprise est réservée au bailleur, à son conjoint, partenaire ou concubin d’au moins un an, et à leurs ascendants et descendants.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Logement vendu avec son locataire : ce qui continue, ce qui change | Scansa
+URL : https://scansa.fr/blog/vente-logement-occupe-droits-locataire.html
+
+Accueil / Blog / Vente d’un logement occupé
+Dossier · Congé et fin de bail
+Mon logement est vendu : ce que devient mon bail
+Apprendre que son logement est mis en vente inquiète, souvent à tort. Une vente ne met pas fin au bail : le locataire change de propriétaire, pas de contrat. Ce qui compte, c’est la manière dont le logement est vendu, et le moment où le propriétaire choisit de le faire.
+Mis à jour le 26 novembre 2026
+Par la rédaction de Scansa 4 min de lecture
+2 h la durée maximale des visites par jour ouvrable pendant la mise en vente, jamais un jour férié.
+En bref
+Vendu occupé, le logement est cédé avec son bail : le nouveau propriétaire reprend le contrat tel quel, loyer, durée et dépôt de garantie compris.
+Le locataire n’a pas de droit de préemption sur une vente occupée ordinaire. Il en a un si le propriétaire lui donne congé pour vendre, ou en cas de vente à la découpe.
+L’acquéreur d’un logement occupé doit attendre trois ans pour donner congé pour vente, deux ans pour une reprise.
+Sommaire
+Vendre libre ou vendre occupé
+Le bail continue
+Les visites pendant la vente
+La vente à la découpe
+La vente en bloc d’un immeuble
+Après la vente : ce que peut l’acquéreur
+Les deux côtés
+01 Vendre libre ou vendre occupé
+Un propriétaire qui veut vendre a deux options. Il peut attendre l’échéance du bail et donner congé pour vente, pour céder le logement vide. Ou il peut vendre à tout moment, sans attendre, un logement qui reste loué. Les droits du locataire ne sont pas les mêmes dans les deux cas.
+Comment le logement est-il vendu ?
+Avez-vous reçu un congé pour vente ?
+Oui, un congé Le logement sera vendu libre. Vous avez un droit de préemption pendant les deux premiers mois du préavis, au prix indiqué dans la lettre.
+Non, vente occupée Vous restez dans les lieux. Le bail se poursuit avec l’acquéreur, sans droit de préemption.
+Vente d’un lot après division Vente à la découpe : un droit de préemption propre s’applique, prévu par la loi du 31 décembre 1975.
+Le congé pour vente est traité en détail dans le dossier sur le congé du propriétaire.
+02 Le bail continue
+L’article 1743 du code civil pose la règle depuis deux siècles : l’acquéreur ne peut pas expulser le locataire qui a un bail authentique ou dont la date est certaine. Le bail d’habitation se transmet avec le logement.
+Élément du bail Après la vente
+Loyer et charges Inchangés. Ils sont désormais payés au nouveau propriétaire, à qui il revient de communiquer ses coordonnées.
+Durée du bail Inchangée. Le bail va jusqu’à son terme et se renouvelle selon les règles habituelles.
+Dépôt de garantie Le nouveau propriétaire le restitue au départ du locataire, même s’il ne l’a pas reçu du vendeur.
+Caution L’engagement de la personne qui s’est portée caution continue.
+Clauses du bail Elles restent les mêmes. L’acquéreur ne peut pas imposer un nouveau contrat.
+Article 1743 du code civil et Service-public.fr, fiche F32001.
+Le dépôt de garantie
+C’est la question qui revient le plus souvent. Le locataire n’a pas à réclamer son dépôt à l’ancien propriétaire : il le demande au propriétaire en place au moment de son départ. L’arrangement entre vendeur et acquéreur sur cette somme ne le concerne pas.
+03 Les visites pendant la vente
+La loi interdit les clauses qui obligent le locataire à laisser visiter le logement en vue de la vente plus de deux heures par jour ouvrable. Les jours fériés en sont exclus. Le locataire n’est pas tenu d’accepter des visites en dehors de ce cadre.
+En pratique, convenir d’un créneau régulier par écrit avec l’agence ou le propriétaire évite la plupart des tensions.
+04 La vente à la découpe
+On parle de vente à la découpe quand un immeuble est divisé en lots, pour la première fois, et que ces lots sont vendus séparément. L’article 10 de la loi du 31 décembre 1975 donne alors au locataire un droit de préemption, même sans congé.
+Le propriétaire doit notifier son offre par lettre recommandée avec accusé de réception, en indiquant le prix et les conditions. Sans cette notification, la vente est nulle.
+La préemption dans une vente à la découpe
+1 Notification Offre au locataire Par lettre recommandée, avec prix et conditions.
+2 2 mois Délai pour accepter Le locataire répond par écrit.
+3 2 ou 4 mois Délai pour signer Quatre mois si l’achat est financé par un prêt.
+Article 10 de la loi n° 75-1351 du 31 décembre 1975. En cas d’adjudication, le locataire est informé un mois à l’avance.
+Le droit de préemption ne joue pas si le lot est vendu à un parent du propriétaire jusqu’au quatrième degré, ni si l’immeuble est vendu en entier.
+05 La vente en bloc d’un immeuble
+Quand un immeuble de plus de cinq logements est vendu en totalité, l’article 10-1 de la même loi prévoit une procédure particulière. Une offre de vente est faite à chaque locataire pour son logement, avec un délai de quatre mois pour répondre. Le projet de règlement de copropriété et un diagnostic technique lui sont communiqués. Le maire de la commune est informé.
+Cette procédure ne s’applique pas lorsque l’acquéreur s’engage à prolonger les baux en cours pour une durée de six ans à compter de la signature de la vente.
+06 Après la vente : ce que peut l’acquéreur
+Le nouveau propriétaire peut, comme tout bailleur, donner congé à l’échéance du bail. La loi retarde toutefois ce droit quand il a acheté le logement occupé.
+Pour vendre à son tour, il doit attendre trois ans après l’achat.
+Pour reprendre le logement, il doit attendre deux ans après l’achat.
+Pour un motif légitime et sérieux, les règles habituelles s’appliquent.
+Ces délais s’ajoutent à la règle générale : le congé n’est possible qu’à l’échéance, avec six mois de préavis pour une location vide.
+07 Les deux côtés
+Au moment de la vente
+Côté locataire
+Demandez par écrit l’identité et les coordonnées du nouveau propriétaire, et à qui verser le loyer à partir de quand.
+Gardez votre bail, l’état des lieux d’entrée et la preuve du versement du dépôt : ils vous suivent dans la vente.
+Côté propriétaire
+Informez l’acquéreur du dépôt de garantie versé et transmettez le bail et l’état des lieux d’entrée.
+Pour une vente à la découpe, la notification au locataire est une condition de validité de la vente.
+Pour aller plus loin
+Un locataire qui change de propriétaire en cours de bail a intérêt à relire son contrat : ce sont ses clauses qui s’appliquent au nouveau bailleur. C’est ce que Scansa relit pendant la location. Voir l’accompagnement des locataires →
+§ Textes et sources
+Code civil, article 1743 Légifrance
+Loi n° 89-462 du 6 juillet 1989, articles 4 et 15 Légifrance
+Loi n° 75-1351 du 31 décembre 1975, articles 10 et 10-1 Légifrance
+Le propriétaire d’un logement loué peut-il le vendre en cours de bail ? Service-public.fr, fiche F32001
+→ À lire aussi
+Le congé du propriétaire Dossier
+État des lieux de sortie et dépôt de garantie Dossier
+Le montant maximal du dépôt de garantie Guide
+? Questions fréquentes
+Le nouveau propriétaire peut-il me faire partir ?
+Pas en cours de bail. Il reprend le contrat en l’état. Il peut donner congé à l’échéance, mais après un achat occupé, il doit attendre trois ans pour vendre et deux ans pour reprendre.
+Ai-je une priorité pour acheter le logement que je loue ?
+Pas en cas de vente occupée ordinaire. Vous en avez une si le propriétaire vous donne congé pour vendre, ou en cas de première vente après division de l’immeuble.
+Qui me rend le dépôt de garantie après la vente ?
+Le propriétaire en place au moment de votre départ, même s’il ne l’a pas reçu du vendeur.
+Dois-je accepter toutes les visites ?
+Non. Les visites en vue de la vente sont limitées à deux heures par jour ouvrable et exclues les jours fériés.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## État des lieux de sortie, vétusté et dépôt de garantie : les règles de la restitution | Scansa
+URL : https://scansa.fr/blog/etat-des-lieux-sortie-vetuste-depot-garantie.html
+
+Accueil / Blog / État des lieux de sortie et dépôt
+Dossier · État des lieux
+De l’état des lieux de sortie à la restitution du dépôt
+Le jour du départ, deux documents décident du sort du dépôt de garantie : l’état des lieux d’entrée et celui de sortie. Tout ce qui n’apparaît pas dans leur comparaison, ou qui relève de l’usure normale, ne peut pas être retenu. Le reste obéit à des délais précis, assortis d’une majoration si le propriétaire tarde.
+Mis à jour le 26 novembre 2026
+Par la rédaction de Scansa 5 min de lecture
+10 % du loyer mensuel hors charges, par mois de retard commencé, si le dépôt n’est pas rendu à temps.
+En bref
+Le dépôt est rendu dans un mois si l’état des lieux de sortie est conforme à celui d’entrée, dans deux mois sinon.
+La vétusté, c’est-à-dire l’usure normale due au temps et à l’usage, ne peut jamais être retenue sur le dépôt.
+Chaque mois de retard commencé ajoute 10 % du loyer hors charges à la somme due au locataire.
+Sommaire
+Tout part de la comparaison
+Le jour de l’état des lieux de sortie
+Usure normale ou dégradation
+Ce qui peut être retenu
+Les délais de restitution
+Si le dépôt ne revient pas
+Les deux côtés
+01 Tout part de la comparaison
+L’état des lieux d’entrée est la référence. Il décrit pièce par pièce l’état du logement et des équipements au jour de la remise des clés. À la sortie, un second état des lieux est établi selon la même méthode, et c’est l’écart entre les deux qui compte.
+Un détail oublié à l’entrée pèse lourd à la sortie. Pour cette raison, la loi permet au locataire de compléter l’état des lieux d’entrée dans les dix jours qui suivent son établissement, et pour le chauffage, pendant le premier mois de la période de chauffe.
+Sans état des lieux d’entrée
+Si aucun état des lieux d’entrée n’a été établi et que ce n’est pas du fait du locataire, le logement est présumé lui avoir été remis en bon état. C’est alors au propriétaire qui l’a empêché de prouver le contraire. À l’inverse, si le locataire a fait obstacle à l’état des lieux, la présomption joue en sa défaveur.
+02 Le jour de l’état des lieux de sortie
+L’état des lieux se fait contradictoirement, en présence du locataire et du propriétaire ou de son mandataire. Chacun en reçoit un exemplaire, papier ou électronique. Il vaut mieux le relire avant de signer : une remarque peut être ajoutée en face d’une mention avec laquelle on n’est pas d’accord.
+Si l’une des parties refuse ou ne se présente pas, l’état des lieux peut être établi par un professionnel habilité. Les parties sont convoquées au moins sept jours à l’avance par lettre recommandée.
+Le coût de cette intervention est partagé par moitié, selon un tarif fixé par décret.
+Les frais d’un état des lieux réalisé par une agence ne peuvent être facturés au locataire que dans la limite d’un plafond réglementaire, et seulement pour l’état des lieux d’entrée.
+03 Usure normale ou dégradation
+La vétusté désigne l’usure produite par le temps et par un usage normal du logement. Une peinture qui jaunit après huit ans, une moquette élimée dans un passage, des joints de salle de bains ternis : rien de cela n’est à la charge du locataire. Le décret du 26 août 1987 met à sa charge l’entretien courant et les menues réparations, mais exclut expressément ce qui relève de la vétusté.
+Peut-on retenir le coût de la remise en état ?
+L’élément était-il en bon état à l’entrée, et l’écart dépasse-t-il l’usure normale ?
+Usure du temps Peinture passée, sol usé dans les zones de passage, équipement en fin de vie. Aucune retenue.
+Défaut d’entretien Joints noircis faute d’aération, calcaire incrusté, ampoules manquantes. Retenue possible, au coût réel justifié.
+Dégradation Trou dans une porte, brûlure sur un plan de travail, vitre cassée. Retenue possible, déduction faite de la vétusté.
+Service-public.fr, fiche F33671. Le propriétaire doit pouvoir justifier chaque somme retenue.
+La grille de vétusté
+Le bail peut prévoir une grille de vétusté, qui fixe une durée de vie pour chaque élément et un abattement par année d’usage. Elle évite les discussions au cas par cas. En son absence, la vétusté s’apprécie selon l’âge de l’élément et la durée d’occupation, et le juge tranche en cas de désaccord.
+04 Ce qui peut être retenu
+Retenue Admise Condition
+Réparations locatives non faites Oui Justifiées par un devis ou une facture, après comparaison des états des lieux.
+Dégradations Oui Coût réel, déduction faite de la vétusté.
+Loyers et charges impayés Oui Montants dus à la date du départ.
+Provision sur charges en copropriété Oui, jusqu’à 20 % du dépôt Jusqu’à l’approbation des comptes de l’immeuble ; le solde est rendu dans le mois qui suit.
+Usure normale Non Exclue par le décret de 1987.
+Frais de relocation ou de nettoyage forfaitaire Non Seul un coût justifié par une dégradation ou un défaut d’entretien peut être retenu.
+Article 22 de la loi du 6 juillet 1989 et Service-public.fr. Le dépôt ne peut pas dépasser un mois de loyer hors charges en location vide.
+05 Les délais de restitution
+De la remise des clés au remboursement
+1 Jour J Remise des clés Le délai part de la remise des clés, en main propre ou par lettre recommandée.
+2 J + 1 mois État des lieux conforme Si l’état de sortie correspond à celui d’entrée, le dépôt doit être rendu en entier dans le mois, sauf sommes dues.
+3 J + 2 mois Différences constatées S’il y a des écarts, le propriétaire a deux mois pour rendre le solde, déduction faite des sommes justifiées.
+4 Au-delà Majoration 10 % du loyer mensuel hors charges par mois de retard commencé.
+Article 22 de la loi du 6 juillet 1989.
+La majoration est automatique. Elle n’est pas due si le retard vient de ce que le locataire n’a pas donné sa nouvelle adresse. Lui donner cette adresse par écrit, le jour de l’état des lieux, ferme cette porte.
+06 Si le dépôt ne revient pas
+La première démarche est une lettre recommandée qui rappelle la date de remise des clés, le délai applicable et le montant de la majoration déjà acquise. Si elle reste sans effet, la commission départementale de conciliation peut être saisie gratuitement, puis le juge des contentieux de la protection.
+Le locataire dispose de trois ans pour agir. Le calcul du délai et de la majoration se fait facilement à partir de trois dates : la remise des clés, la date du jour et le montant du loyer hors charges.
+07 Les deux côtés
+À la sortie des lieux
+Côté locataire
+Photographiez chaque pièce le jour de la sortie, dans les mêmes angles qu’à l’entrée.
+Remettez votre nouvelle adresse par écrit et notez la date exacte de remise des clés.
+Côté propriétaire
+Retenez seulement ce que vous pouvez justifier par un devis ou une facture, pièce par pièce.
+Appliquez la vétusté avant toute retenue pour dégradation : sinon la somme retenue est contestable.
+Pour aller plus loin
+Pour connaître la date limite de restitution et le montant de la majoration à partir de vos dates, un calcul gratuit est disponible sur Scansa, sans inscription. Calculer le délai de restitution →
+§ Textes et sources
+Loi n° 89-462 du 6 juillet 1989, articles 3-2 et 22 Légifrance
+Dépôt de garantie dans un bail d’habitation Service-public.fr, fiche F31269
+État des lieux de sortie pour un bail d’habitation Service-public.fr, fiche F33671
+Décret n° 87-712 du 26 août 1987 relatif aux réparations locatives Légifrance
+→ À lire aussi
+Les mentions obligatoires de l’état des lieux Guide
+Les frais d’état des lieux Guide
+Travaux et réparations : qui paie Dossier
+? Questions fréquentes
+Combien de temps le propriétaire a-t-il pour rendre le dépôt de garantie ?
+Un mois après la remise des clés si l’état des lieux de sortie est conforme à celui d’entrée, deux mois s’il y a des différences.
+Que se passe-t-il si le dépôt est rendu en retard ?
+La somme due est majorée de 10 % du loyer mensuel hors charges pour chaque mois de retard commencé.
+Le propriétaire peut-il retenir le coût d’une peinture à refaire ?
+Pas si la peinture est simplement usée par le temps : c’est de la vétusté. Il le peut en cas de dégradation, déduction faite de l’usure normale, et sur justificatif.
+Puis-je compléter l’état des lieux d’entrée ?
+Oui, dans les dix jours qui suivent son établissement, et pendant le premier mois de chauffe pour les équipements de chauffage.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Encadrement des loyers prolongé jusqu’en 2028 : plafond, complément de loyer, recours | Scansa
+URL : https://scansa.fr/blog/encadrement-des-loyers-complement-de-loyer.html
+
+Accueil / Blog / Encadrement des loyers
+Dossier · Loyer
+Encadrement des loyers : la règle prolongée, les délais allongés
+L’expérimentation devait s’achever le 24 novembre 2026. La loi du 21 novembre 2026, publiée au Journal officiel le lendemain, la prolonge de deux ans dans les mêmes territoires. Elle allonge aussi le délai dont dispose un locataire pour contester un loyer trop élevé, y compris pour les baux déjà signés.
+Mis à jour le 26 novembre 2026
+Par la rédaction de Scansa 5 min de lecture
++20 % au-dessus du loyer de référence : c’est le loyer de référence majoré, le plafond du loyer de base.
+En bref
+L’encadrement du niveau des loyers est prolongé, selon le calcul de l’ANIL, jusqu’au 24 novembre 2028, à périmètre constant.
+Le loyer de base ne peut pas dépasser le loyer de référence majoré, sauf complément de loyer justifié par des caractéristiques exceptionnelles.
+Le locataire a désormais un an pour contester un complément de loyer, et un an pour demander la baisse d’un loyer de base trop élevé.
+Sommaire
+Deux règles à ne pas confondre
+La prolongation de 2026
+Où la règle s’applique
+Comment se calcule le plafond
+Le complément de loyer
+Contester son loyer
+Les sanctions
+Les deux côtés
+01 Deux règles à ne pas confondre
+Le mot « encadrement » recouvre deux mécanismes distincts, et beaucoup de baux sont mal lus parce qu’on les mélange.
+Le premier encadre l’évolution du loyer. Dans les communes en zone tendue, un propriétaire qui reloue ou renouvelle un bail ne peut pas augmenter librement le loyer par rapport au précédent. Ce mécanisme repose sur l’article 18 de la loi du 6 juillet 1989 et sur un décret reconduit chaque année ; le dernier, du 20 juillet 2026, s’applique du 1er août 2026 au 31 juillet 2027.
+Le second encadre le niveau du loyer. Dans certains territoires seulement, le loyer ne peut pas dépasser un plafond fixé par le préfet. C’est l’objet de l’article 140 de la loi ELAN du 23 novembre 2018, et de ce dossier. Les deux règles peuvent s’appliquer en même temps au même logement.
+02 La prolongation de 2026
+Une expérimentation prolongée deux fois
+1 23 novembre 2018 Loi ELAN L’encadrement du niveau des loyers est ouvert pour cinq ans, à titre expérimental.
+2 2022 Loi 3DS La durée passe à huit ans, soit une fin prévue le 24 novembre 2026.
+3 21 novembre 2026 Loi 2026-1072 La durée passe de huit à dix ans. Publication au Journal officiel le 22 novembre.
+4 24 novembre 2028 Nouvelle échéance Date calculée par l’ANIL, la loi parlant seulement de dix ans.
+Loi n° 2026-1072 du 21 novembre 2026, article 1er, et analyse de l’ANIL n° 2026-12.
+La prolongation se fait à périmètre constant : aucune nouvelle commune ne peut entrer dans le dispositif. Le projet initial, qui prévoyait de le rendre définitif, a été abandonné au Sénat. Une nouveauté va dans l’autre sens : l’intercommunalité qui a demandé l’encadrement peut désormais demander d’y mettre fin avant le terme, sur tout ou partie de son territoire, et une commune peut demander à en sortir.
+03 Où la règle s’applique
+Territoire Décret d’application
+Paris 2019-315
+Lille, Hellemmes et Lomme 2020-41
+Plaine Commune 2020-1619
+Est Ensemble 2021-688
+Lyon et Villeurbanne 2021-1143
+Montpellier 2021-1144
+Bordeaux 2021-1145
+Pays basque 2023-981
+Grenoble-Alpes Métropole 2023-1046
+Liste établie par l’ANIL. Dans les intercommunalités, seules certaines communes sont concernées : l’arrêté préfectoral les énumère.
+04 Comment se calcule le plafond
+Chaque année, le préfet publie par arrêté trois loyers au mètre carré, selon le quartier, le nombre de pièces, l’époque de construction et le caractère vide ou meublé du logement. En 2026, les nouveaux montants s’appliquent depuis le 1er juillet à Paris et à Montpellier, depuis le 15 juillet à Bordeaux.
+Les trois loyers de référence, pour un loyer de référence de 25 €/m²
+-30 % Loyer de référence minoré : 17,50 €/m²
+Réf. Loyer de référence : 25 €/m²
++20 % Loyer de référence majoré : 30 €/m², le plafond
+Exemple de calcul. Les montants réels se lisent dans l’arrêté du territoire et sur le simulateur de la collectivité.
+Le loyer de base, hors charges et hors complément, ne doit pas dépasser le loyer de référence majoré en vigueur à la date de signature du bail. Le loyer de référence et le loyer de référence majoré doivent figurer dans le bail et dans l’annonce. Leur absence est un premier signal.
+Un calcul à faire soi-même
+Pour un logement de 40 m² dont le loyer de référence majoré est de 30 €/m², le loyer de base ne peut pas dépasser 1 200 € par mois. Un bail à 1 350 € sans complément de loyer justifié est au-dessus du plafond.
+05 Le complément de loyer
+Le propriétaire peut ajouter au loyer de base un complément de loyer, pour des caractéristiques de localisation ou de confort particulières, que n’ont pas les logements comparables du même secteur. Une terrasse, une vue exceptionnelle ou une hauteur sous plafond hors norme sont les exemples souvent discutés. Le montant et les caractéristiques qui le justifient doivent figurer dans le bail.
+Ce qui fait partie de la définition même du logement, comme le nombre de pièces, l’étage ou l’époque de construction, est déjà pris en compte dans le loyer de référence et ne justifie pas de complément.
+06 Contester son loyer
+La loi du 21 novembre 2026 allonge les délais. Ils s’appliquent aussi aux baux en cours, dans les conditions de l’article 2222 du code civil.
+Démarche Avant Depuis la loi 2026-1072
+Contester un complément de loyer 3 mois après la signature du bail 1 an après la signature du bail
+Saisir le juge après l’avis de la commission 3 mois 3 mois, inchangé
+Demander la baisse d’un loyer de base au-dessus du plafond 3 ans, règle générale 1 an à compter du jour où le locataire a connu ou aurait dû connaître les faits
+Article 140 de la loi ELAN modifié par l’article 1er de la loi 2026-1072, et analyse de l’ANIL. Un jugement du tribunal judiciaire de Paris du 21 octobre 2025 retient la signature du bail comme point de départ.
+Contester un complément de loyer
+Relire le bail Repérer le loyer de référence majoré, le montant du complément et la description des caractéristiques invoquées.
+Saisir la commission de conciliation C’est obligatoire avant le juge, dans l’année qui suit la signature du bail.
+Saisir le juge si besoin Dans les trois mois qui suivent l’avis de la commission, si aucun accord n’a été trouvé.
+Pour une baisse du loyer de base, la saisine de la commission suspend le délai d’un an jusqu’à réception de son avis.
+07 Les sanctions
+Le préfet peut mettre en demeure un propriétaire de mettre son bail en conformité et de rembourser le trop-perçu, puis prononcer une amende administrative. La loi de 2026 permet de déléguer ce pouvoir aux maires, le produit des amendes revenant alors à la commune. Un locataire peut signaler son bail à la préfecture ou à la collectivité, en parallèle de sa propre démarche.
+À partir du 1er janvier 2027, les propriétaires devront aussi déclarer à l’administration fiscale le loyer hors charges de leurs logements, loyer de base et complément, ce qui facilitera les contrôles.
+08 Les deux côtés
+À la signature et après
+Côté locataire
+Cherchez dans votre bail le loyer de référence majoré et multipliez-le par la surface : c’est votre plafond.
+Si un complément de loyer figure au bail, notez la date de signature : vous avez un an pour saisir la commission.
+Côté propriétaire
+Indiquez les deux loyers de référence dans le bail et dans l’annonce, à partir de l’arrêté en vigueur à la signature.
+Décrivez précisément ce qui justifie un complément de loyer : une mention générale ne tient pas devant la commission.
+Pour aller plus loin
+Le loyer de référence majoré, le complément et sa justification figurent parmi les montants que Scansa vérifie dans un bail d’habitation situé dans une commune concernée. Voir ce que Scansa vérifie →
+§ Textes et sources
+Loi n° 2026-1072 du 21 novembre 2026 pour retrouver la confiance et l’équilibre dans les rapports locatifs Légifrance, JORF du 22 novembre 2026
+Analyse juridique de la loi n° 2026-1072 ANIL
+Le plafonnement des hausses de loyer est prolongé jusqu’au 31 juillet 2027 Service-public.fr, actualité A17566
+Décret n° 2026-644 du 20 juillet 2026 (évolution des loyers en zone tendue) Légifrance
+→ À lire aussi
+Geler ou suspendre son loyer Dossier
+Zone tendue : ce que cela change dans le bail Guide
+Charges locatives et régularisation Dossier
+? Questions fréquentes
+L’encadrement des loyers s’arrête-t-il en 2026 ?
+Non. La loi du 21 novembre 2026 le prolonge de deux ans, jusqu’au 24 novembre 2028 selon le calcul de l’ANIL, dans les mêmes territoires.
+Comment savoir si mon loyer dépasse le plafond ?
+Multipliez le loyer de référence majoré indiqué dans le bail par la surface habitable, et comparez avec le loyer de base hors charges et hors complément.
+Combien de temps ai-je pour contester un complément de loyer ?
+Un an à compter de la signature du bail, en saisissant d’abord la commission départementale de conciliation.
+Les nouveaux délais valent-ils pour mon bail déjà signé ?
+Oui. Ils s’appliquent aux contrats en cours, dans les conditions de l’article 2222 du code civil.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Charges locatives : provisions, régularisation annuelle et justificatifs | Scansa
+URL : https://scansa.fr/blog/charges-locatives-regularisation.html
+
+Accueil / Blog / Charges locatives
+Dossier · Charges
+Charges locatives : lire sa régularisation
+Chaque mois, le locataire verse avec son loyer une somme pour les charges de l’immeuble. Une fois par an, le propriétaire compare ce qui a été versé avec ce qui a été réellement dépensé. Cette régularisation obéit à des règles précises : ce qui peut être facturé, quand, et sur quelles pièces.
+Mis à jour le 26 novembre 2026
+Par la rédaction de Scansa 4 min de lecture
+6 mois pour consulter les justificatifs des charges, à compter de l’envoi du décompte.
+En bref
+Seules les charges listées par le décret du 26 août 1987 peuvent être réclamées au locataire, et toujours sur justification.
+Le décompte par nature de charges est communiqué un mois avant la régularisation ; les justificatifs restent consultables six mois.
+Une régularisation trop tardive peut être payée en douze mensualités, et aucune somme ne peut être réclamée au-delà de trois ans.
+Sommaire
+Ce que recouvrent les charges
+Provisions ou forfait
+La régularisation annuelle
+Ce qui est récupérable
+Le cas du gardien
+Une régularisation tardive
+Contester ou récupérer
+Les deux côtés
+01 Ce que recouvrent les charges
+Les charges locatives, qu’on appelle aussi charges récupérables, sont des dépenses payées d’abord par le propriétaire puis remboursées par le locataire. Elles correspondent à des services dont le locataire profite directement : l’entretien des parties communes, l’eau, le chauffage collectif, l’ascenseur.
+L’article 23 de la loi du 6 juillet 1989 pose deux conditions. La dépense doit figurer dans la liste fixée par décret, et elle doit pouvoir être justifiée. Une charge qui n’apparaît pas dans la liste reste au propriétaire, même si le bail dit le contraire.
+02 Provisions ou forfait
+Provisions avec régularisation Forfait
+Principe Une avance mensuelle, ajustée une fois par an sur les dépenses réelles. Un montant fixe, versé avec le loyer.
+Régularisation Annuelle, sur décompte et justificatifs. Aucune : ni complément ni remboursement.
+Quand Location vide ; en meublé, si le bail le prévoit. Location meublée ou colocation, au choix des parties et selon le bail.
+Limite Les provisions sont justifiées par les résultats de la régularisation précédente et, en copropriété, par le budget prévisionnel. Pas manifestement disproportionné par rapport aux charges ; révisable chaque année comme le loyer.
+Articles 8-1, 23 et 25-10 de la loi du 6 juillet 1989.
+03 La régularisation annuelle
+Le calendrier de la régularisation
+1 Toute l’année Provisions Le locataire verse chaque mois sa provision avec le loyer.
+2 1 mois avant Décompte Le propriétaire communique le décompte par nature de charges et, en copropriété, la répartition entre locataires.
+3 Régularisation Solde Le locataire paie le complément, ou le propriétaire rembourse le trop-versé.
+4 6 mois Justificatifs Pendant six mois à compter de l’envoi du décompte, le locataire peut consulter les pièces justificatives.
+Article 23 de la loi du 6 juillet 1989. Le récapitulatif peut être transmis sous forme dématérialisée à la demande du locataire.
+Le décompte détaille les charges par nature : eau, chauffage, entretien, ascenseur, et ainsi de suite. Un montant global, sans ventilation, ne permet pas de vérifier ce qui est réclamé. Les justificatifs sont les factures, les contrats d’entretien et, en copropriété, les comptes approuvés et la clé de répartition.
+04 Ce qui est récupérable
+Le décret n° 87-713 du 26 août 1987 fixe la liste, classée par grandes rubriques : ascenseurs, eau et chauffage collectif, installations individuelles, parties communes intérieures, espaces extérieurs, hygiène, équipements divers, impositions et redevances. Cette liste est limitative.
+Cette dépense peut-elle être facturée au locataire ?
+Figure-t-elle dans la liste du décret de 1987 ?
+Oui, et justifiée Par exemple l’entretien courant de l’ascenseur ou l’électricité des parties communes. Récupérable.
+Oui, sans justificatif Le locataire peut demander les pièces. Tant qu’elles ne sont pas produites, la somme est à vérifier.
+Non Par exemple les grosses réparations, les honoraires du syndic ou l’assurance de l’immeuble. Reste au propriétaire.
+Décret n° 87-713 du 26 août 1987 et article 23 de la loi du 6 juillet 1989.
+05 Le cas du gardien
+Quand l’immeuble a un gardien ou un concierge, une partie de sa rémunération est récupérable, selon les tâches qu’il assure.
+Part du salaire du gardien récupérable sur les locataires
+75 % S’il assure l’entretien des parties communes et l’élimination des déchets
+40 % S’il assure l’une de ces deux tâches seulement
+Service-public.fr, fiche F2122.
+06 Une régularisation tardive
+Le propriétaire qui régularise après la fin de l’année civile suivant celle où les charges étaient dues ne perd pas son droit. Le locataire peut toutefois demander à payer le complément en douze mensualités.
+Au-delà, la prescription est de trois ans, en vertu de l’article 7-1 de la loi de 1989. Le propriétaire ne peut plus réclamer des charges vieilles de plus de trois ans, et le locataire ne peut plus demander le remboursement d’un trop-versé au-delà du même délai.
+Une provision qui ne bouge jamais
+Si aucune régularisation n’a eu lieu depuis plusieurs années, le locataire peut demander le décompte des années non prescrites. Tant que les dépenses réelles ne sont pas justifiées, les provisions versées restent des avances à vérifier.
+07 Contester ou récupérer
+La première étape est une demande écrite, de préférence en lettre recommandée, qui vise les postes contestés et réclame les justificatifs. Si le désaccord persiste, la commission départementale de conciliation peut être saisie gratuitement, puis le juge des contentieux de la protection. Les modalités exactes de saisine dépendent du montant et de la situation.
+08 Les deux côtés
+Au moment de la régularisation
+Côté locataire
+Demandez le décompte par nature de charges, puis consultez les justificatifs dans les six mois.
+Comparez chaque poste à la liste du décret de 1987 : ce qui n’y figure pas n’est pas dû.
+Côté propriétaire
+Envoyez le décompte un mois avant la régularisation et tenez les pièces à disposition six mois.
+Ajustez la provision chaque année : une provision trop faible prépare une régularisation lourde.
+Pour aller plus loin
+Le mode de paiement des charges, leur montant et la clause qui les prévoit font partie de ce que Scansa relit dans un bail d’habitation. Voir les montants relus dans un bail →
+§ Textes et sources
+Loi n° 89-462 du 6 juillet 1989, article 23 Légifrance
+Loi n° 89-462 du 6 juillet 1989, article 25-10 (meublé) Légifrance
+Loi n° 89-462 du 6 juillet 1989, article 7-1 (prescription) Légifrance
+Décret n° 87-713 du 26 août 1987 fixant la liste des charges récupérables Légifrance
+Le salaire du gardien fait-il partie des charges locatives ? Service-public.fr, fiche F2122
+→ À lire aussi
+Encadrement des loyers prolongé jusqu’en 2028 Dossier
+État des lieux de sortie et dépôt de garantie Dossier
+La quittance de loyer Guide
+? Questions fréquentes
+Mon propriétaire peut-il me faire payer les honoraires du syndic ?
+Non. Ils ne figurent pas dans la liste des charges récupérables fixée par le décret du 26 août 1987.
+Combien de temps ai-je pour vérifier ma régularisation de charges ?
+Les justificatifs sont consultables pendant six mois à compter de l’envoi du décompte. Une contestation reste possible pendant trois ans.
+Le propriétaire me réclame deux ans de charges d’un coup : que faire ?
+Si la régularisation intervient après la fin de l’année civile suivant celle où les charges étaient dues, vous pouvez demander à payer en douze mensualités.
+En colocation, le forfait de charges peut-il être régularisé ?
+Non. Le forfait choisi par les parties ne donne lieu à aucun complément ni remboursement, mais il peut être révisé comme le loyer.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Travaux et réparations dans un logement loué : qui paie quoi | Scansa
+URL : https://scansa.fr/blog/travaux-et-reparations-qui-paie.html
+
+Accueil / Blog / Travaux et réparations
+Dossier · Travaux
+Travaux et réparations : la part de chacun
+Un robinet qui fuit, une chaudière en panne, une fenêtre qui ne ferme plus. Dans un logement loué, la question vient toujours vite : qui doit payer ? La loi répond par une répartition assez nette, fixée en 1989 et précisée par une liste de 1987. Les difficultés viennent surtout des cas limites et des délais.
+Mis à jour le 26 novembre 2026
+Par la rédaction de Scansa 5 min de lecture
+21 jours au-delà desquels des travaux urgents donnent droit à une baisse du loyer, à proportion de la gêne.
+En bref
+Le locataire assure l’entretien courant et les menues réparations listées par le décret du 26 août 1987 ; le propriétaire fait toutes les autres.
+L’usure normale, les malfaçons, les vices de construction et la force majeure restent au propriétaire, même pour une réparation dite locative.
+Des travaux urgents qui durent plus de 21 jours donnent droit à une réduction du loyer.
+Sommaire
+Le principe de partage
+Les réparations du locataire
+Quand la réparation change de main
+Chaudière et ramonage
+Laisser faire les travaux
+Faire ses propres travaux
+Si le propriétaire ne fait rien
+Les deux côtés
+01 Le principe de partage
+L’article 6 de la loi du 6 juillet 1989 oblige le propriétaire à entretenir les locaux et à faire toutes les réparations autres que locatives. L’article 7 met à la charge du locataire l’entretien courant du logement, les menues réparations et les réparations locatives définies par décret.
+Autrement dit, la règle se lit à partir du locataire : ce qui figure dans la liste lui revient, tout le reste revient au propriétaire.
+Élément Locataire Propriétaire
+Robinetterie Joints, clapets, détartrage Remplacement d’un robinet hors d’usage par vétusté
+Électricité Interrupteurs, prises, fusibles, ampoules Mise aux normes, tableau électrique, câblage
+Menuiseries Graissage des gonds, vitres cassées, clés perdues Fenêtres et portes à remplacer
+Murs et sols Menus raccords de peinture, rebouchage de trous, entretien courant des revêtements Infiltrations, fissures, réfection complète
+Chauffage Entretien annuel de la chaudière individuelle, rinçage des radiateurs Remplacement de la chaudière
+Décret n° 87-712 du 26 août 1987, annexe, et articles 6 et 7 de la loi du 6 juillet 1989. La colonne propriétaire donne des exemples usuels.
+02 Les réparations du locataire
+La liste annexée au décret n° 87-712 est organisée pièce par pièce et équipement par équipement. On y trouve notamment le dégorgement des conduits, le remplacement des joints et des tuyaux souples de gaz, la vidange des fosses, l’entretien courant des appareils mentionnés dans le bail et le ramonage des conduits de fumée et de ventilation.
+Le locataire répond aussi des dégradations et des pertes survenues pendant la location, sauf s’il prouve qu’elles sont dues à la force majeure, à la faute du propriétaire ou au fait d’un tiers qu’il n’a pas fait entrer dans le logement.
+03 Quand la réparation change de main
+Une réparation de la liste revient-elle toujours au locataire ?
+Quelle est la cause du problème ?
+Usage normal Une prise qui lâche, un joint qui s’use. Réparation locative, à la charge du locataire.
+Vétusté ou malfaçon Un équipement en fin de vie, une installation mal faite. Reste au propriétaire.
+Vice de construction ou force majeure Un défaut du bâtiment, une tempête, une inondation. Reste au propriétaire.
+Article 7 d) de la loi du 6 juillet 1989.
+C’est souvent là que se joue le désaccord. Un chauffe-eau de quinze ans qui cesse de fonctionner relève de la vétusté ; le même appareil entartré faute d’entretien peut relever du locataire. Garder les factures d’entretien tranche la plupart des discussions.
+04 Chaudière et ramonage
+L’entretien annuel de la chaudière
+Pour une chaudière individuelle, l’entretien annuel par un professionnel qualifié revient au locataire, sauf si le bail le met à la charge du propriétaire.
+L’attestation d’entretien est remise dans les quinze jours et se conserve deux ans.
+Pour une chaudière collective, l’entretien est à l’initiative du propriétaire ou du syndicat de copropriété.
+Le ramonage des conduits de fumée et de ventilation du logement est une réparation locative. Sa fréquence est fixée localement, par le règlement sanitaire du département : elle se vérifie auprès de la mairie.
+05 Laisser faire les travaux
+Le locataire doit laisser entrer les entreprises pour les travaux d’entretien, d’amélioration, de rénovation énergétique ou de mise en décence. Le propriétaire doit l’en informer au préalable, par remise en main propre ou par lettre recommandée. Sauf accord exprès du locataire, aucun travail n’a lieu le samedi, le dimanche ou un jour férié. Le juge peut interdire ou interrompre des travaux abusifs ou vexatoires.
+Des travaux urgents qui s’éternisent
+1 Début Travaux urgents Le locataire doit les accepter, même s’ils le privent d’une partie du logement.
+2 Au-delà de 21 jours Réduction du loyer Le loyer est diminué à proportion de la durée et de la partie du logement dont il est privé.
+3 Logement inhabitable Résiliation Si les travaux rendent inhabitable ce qui est nécessaire au logement, le locataire peut demander la résiliation du bail.
+Article 1724 du code civil, rendu applicable par l’article 7 e) de la loi du 6 juillet 1989.
+06 Faire ses propres travaux
+Le locataire peut aménager le logement, poser une étagère ou repeindre une pièce. Il ne peut pas le transformer sans l’accord écrit du propriétaire : abattre une cloison, déplacer une cuisine, modifier une installation.
+Deux exceptions existent. Les travaux d’adaptation au handicap ou à la perte d’autonomie, et certains travaux de rénovation énergétique, peuvent être faits aux frais du locataire après une demande par lettre recommandée. Si le propriétaire ne répond pas dans les deux mois, il est réputé d’accord, et il ne peut pas exiger la remise en état au départ. La liste de ces travaux est fixée par décret.
+Le bail peut aussi prévoir que le locataire réalise certains travaux et les déduise du loyer. Cette clause n’est possible que si le logement est décent.
+07 Si le propriétaire ne fait rien
+Obtenir une réparation qui revient au propriétaire
+Prévenir par écrit Décrire le problème, joindre des photos, dater la demande. Une lettre recommandée laisse une trace.
+Mettre en demeure Rappeler l’obligation de l’article 6, fixer un délai raisonnable. C’est la condition des recours suivants.
+Saisir la commission de conciliation Gratuite, elle permet souvent de débloquer la situation.
+Saisir le juge Le juge peut ordonner les travaux et réduire le loyer. Il peut aussi autoriser le locataire à les faire exécuter aux frais du propriétaire, ou lui accorder une avance des sommes.
+Article 20-1 de la loi du 6 juillet 1989 et article 1222 du code civil.
+Continuer à payer le loyer pendant ces démarches reste la règle. La suspension du loyer n’est possible que dans des cas précis, qui font l’objet d’un dossier à part.
+08 Les deux côtés
+Pendant la location
+Côté locataire
+Signalez une panne par écrit dès qu’elle survient, et gardez les factures d’entretien de vos équipements.
+Avant de transformer quoi que ce soit, demandez un accord écrit.
+Côté propriétaire
+Prévenez par écrit avant les travaux et évitez les week-ends sans accord du locataire.
+Au-delà de 21 jours de travaux urgents, prévoyez la réduction du loyer.
+Pour aller plus loin
+Une mise en demeure de faire des travaux se rédige à partir des clauses du bail et de l’état des lieux. Scansa en vérifie les mentions et le fondement avant l’envoi. Voir la vérification d’une mise en demeure →
+§ Textes et sources
+Loi n° 89-462 du 6 juillet 1989, article 7 Légifrance
+Loi n° 89-462 du 6 juillet 1989, article 6 Légifrance
+Décret n° 87-712 du 26 août 1987 relatif aux réparations locatives Légifrance
+Code civil, article 1724 Légifrance
+Code civil, articles 1221 et suivants (exécution forcée) Légifrance
+Entretien annuel de la chaudière : les règles pour le locataire Service-public.fr, fiche F20760
+→ À lire aussi
+Logement indécent, insalubre, dangereux Dossier
+Geler ou suspendre son loyer Dossier
+État des lieux de sortie et dépôt de garantie Dossier
+? Questions fréquentes
+Qui paie le remplacement d’un chauffe-eau en panne ?
+Le propriétaire, si la panne vient de la vétusté de l’appareil ou d’un défaut. Le locataire, si elle résulte d’un défaut d’entretien courant.
+L’entretien de la chaudière est-il à la charge du locataire ?
+Oui pour une chaudière individuelle, sauf si le bail le met à la charge du propriétaire. L’attestation se conserve deux ans.
+Le propriétaire peut-il faire des travaux le samedi ?
+Pas sans l’accord exprès du locataire. Les samedis, dimanches et jours fériés sont exclus.
+Les travaux durent depuis un mois : ai-je droit à une baisse de loyer ?
+Oui, s’il s’agit de réparations urgentes qui durent plus de 21 jours : le loyer est diminué à proportion de la durée et de la partie du logement dont vous êtes privé.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Loyers impayés : du commandement de payer à l’expulsion, les étapes et les délais | Scansa
+URL : https://scansa.fr/blog/loyers-impayes-procedure-expulsion.html
+
+Accueil / Blog / Loyers impayés et expulsion
+Dossier · Impayés
+Loyers impayés : chaque étape, chaque délai
+Un impayé de loyer ne mène pas directement à l’expulsion. Entre le premier retard et le départ forcé, la loi prévoit une suite d’étapes, chacune avec ses délais et ses possibilités de régler la situation. La loi du 27 juillet 2023 en a raccourci plusieurs. Les connaître permet d’agir au bon moment, d’un côté comme de l’autre.
+Mis à jour le 26 novembre 2026
+Par la rédaction de Scansa 4 min de lecture
+6 semaines pour régler la dette après un commandement de payer, avant que la clause résolutoire puisse jouer.
+En bref
+Le commandement de payer, un acte extrajudiciaire, ouvre un délai de six semaines pour régler la dette.
+Le juge peut accorder jusqu’à trois ans de délais de paiement et suspendre la résiliation du bail si le loyer courant est de nouveau payé en entier avant l’audience.
+Aucune expulsion n’a lieu pendant la trêve hivernale, du 1er novembre au 31 mars, sauf exceptions prévues par la loi.
+Sommaire
+Dès le premier retard
+Le commandement de payer
+L’audience et le jugement
+Le commandement de quitter les lieux
+La trêve hivernale et la force publique
+Les aides et les interlocuteurs
+Ce que la loi sanctionne
+Les deux côtés
+01 Dès le premier retard
+Avant toute procédure, un échange écrit règle beaucoup de situations : un retard ponctuel, une aide au logement suspendue, une perte de revenus temporaire. Un plan d’apurement amiable, signé des deux côtés, fixe le montant et le rythme du remboursement en plus du loyer courant.
+Si une caution s’est engagée, le propriétaire peut s’adresser à elle. Si le bail est couvert par une assurance loyers impayés, ses conditions imposent souvent des délais de déclaration qu’il faut respecter.
+02 Le commandement de payer
+Si le bail contient une clause résolutoire, le propriétaire fait délivrer un commandement de payer, qui est un acte extrajudiciaire. L’acte comporte des mentions obligatoires : le décompte de la dette, l’avertissement que le bail pourra être résilié, l’adresse du fonds de solidarité pour le logement du département, et la possibilité de demander des délais au juge.
+De l’impayé à l’audience
+1 Commandement Délai de 6 semaines Le locataire peut régler la dette. Le commandement est signifié à la caution dans les quinze jours.
+2 Signalement CCAPEX Le commandement est signalé à la commission de prévention des expulsions, selon le montant de la dette.
+3 Assignation Information du préfet L’assignation est notifiée au préfet au moins six semaines avant l’audience.
+4 Audience Décision du juge Résiliation, délais de paiement, expulsion, indemnité d’occupation.
+Article 24 de la loi du 6 juillet 1989, dans sa rédaction issue de la loi n° 2023-668 du 27 juillet 2023.
+Un acte à lire de près
+Le commandement de payer est l’acte qui fait courir les délais. Sa date, le montant réclamé et la distinction entre loyer, charges et frais sont les premières choses à vérifier. Une somme mal ventilée se discute devant le juge.
+03 L’audience et le jugement
+Le juge des contentieux de la protection vérifie la dette et la régularité de la procédure. Il peut constater la résiliation du bail, ordonner l’expulsion et fixer une indemnité d’occupation jusqu’au départ.
+Il peut aussi accorder des délais de paiement, jusqu’à trois ans, à deux conditions : le locataire doit être en situation de régler sa dette et avoir repris le versement intégral du loyer courant avant la date de l’audience. Les effets de la clause résolutoire sont alors suspendus pendant ces délais. La suspension prend fin au premier impayé ; si l’échéancier est tenu jusqu’au bout, la clause est réputée ne pas avoir joué.
+04 Le commandement de quitter les lieux
+Étape Délai Texte
+Commandement de quitter les lieux 2 mois, que le juge peut réduire ou supprimer Article L412-1 du code des procédures civiles d’exécution
+Prolongation Jusqu’à 3 mois supplémentaires Article L412-2
+Délais de grâce du juge de l’exécution De 1 mois à 1 an Article L412-4
+Trêve hivernale Du 1er novembre au 31 mars Article L412-6
+Les délais de deux mois ne s’appliquent pas en cas d’entrée dans les lieux par voie de fait. Service-public.fr, fiche F31272.
+05 La trêve hivernale et la force publique
+Pendant la trêve, aucune expulsion ne peut être exécutée, même si le jugement est rendu. La procédure peut en revanche continuer : un commandement de payer ou une audience peuvent avoir lieu en hiver. La trêve ne joue pas pour les personnes entrées dans le logement par manœuvres, menaces, voies de fait ou contrainte.
+Si le locataire ne part pas, le professionnel chargé de l’exécution demande au préfet le concours de la force publique. Le silence du préfet pendant deux mois vaut refus. Le propriétaire peut alors demander à l’État une indemnisation de son préjudice.
+06 Les aides et les interlocuteurs
+Côté locataire, dès les premières difficultés
+Appeler SOS Loyers impayés 0 805 160 075, du lundi au vendredi, appel gratuit. Le service informe locataires et propriétaires.
+Contacter le FSL Le fonds de solidarité pour le logement du département peut aider à régler une dette. Ses conditions varient selon le département.
+Prévenir la CAF ou la MSA Une aide au logement peut être maintenue si un plan d’apurement est en place.
+Demander des délais au juge Même après le commandement, le locataire peut demander des délais de paiement.
+Service-public.fr, fiche F31272.
+Un dossier de surendettement ne suspend pas automatiquement la procédure d’expulsion. Il peut en revanche conduire à des mesures sur la dette de loyer.
+07 Ce que la loi sanctionne
+Se maintenir dans le logement plus de deux mois après un commandement de quitter les lieux est puni de 7 500 € d’amende, hors trêve hivernale, hors logement social et hors demande de délais en cours.
+S’introduire dans le logement d’autrui par voie de fait et s’y maintenir est puni de deux ans d’emprisonnement et de 30 000 € d’amende.
+Un propriétaire qui expulse lui-même son locataire, en changeant les serrures ou en coupant l’eau, s’expose lui aussi à des poursuites : seule une décision de justice exécutée par un professionnel habilité permet l’expulsion.
+08 Les deux côtés
+Dès les premiers impayés
+Côté locataire
+Ne laissez pas courir les six semaines du commandement : appelez SOS Loyers impayés et contactez le FSL tout de suite.
+Reprenez le paiement intégral du loyer courant avant l’audience : c’est une condition pour obtenir des délais.
+Côté propriétaire
+Vérifiez que le bail contient une clause résolutoire et que le décompte de la dette est exact avant de faire délivrer le commandement.
+Prévenez la caution et l’assureur dans les délais prévus par leur contrat.
+Pour aller plus loin
+Un commandement de payer, une assignation ou un commandement de quitter les lieux font courir des délais courts. Scansa relit ces actes et indique les dates qui en découlent. Voir ce qui est relu dans un acte reçu →
+§ Textes et sources
+Loi n° 89-462 du 6 juillet 1989, article 24 Légifrance
+Loyers impayés : procédure d’expulsion du locataire Service-public.fr, fiche F31272
+Code des procédures civiles d’exécution, articles L412-1 et suivants Légifrance
+Code des procédures civiles d’exécution, article L412-6 (trêve hivernale) Légifrance
+Code pénal, article 315-2 Légifrance
+Peut-on être expulsé pendant une procédure de surendettement ? Service-public.fr, fiche F31604
+→ À lire aussi
+Acte reçu : les délais qui courent Guide
+GLI et caution Guide
+Geler ou suspendre son loyer Dossier
+? Questions fréquentes
+Combien de temps ai-je pour payer après un commandement de payer ?
+Six semaines. Passé ce délai, la clause résolutoire peut jouer et le propriétaire peut saisir le juge.
+Peut-on être expulsé en hiver ?
+Non, pas du 1er novembre au 31 mars, sauf pour les personnes entrées dans le logement par voie de fait. La procédure, elle, peut continuer.
+Le juge peut-il m’accorder des délais ?
+Oui, jusqu’à trois ans, si vous êtes en mesure de régler la dette et avez repris le paiement intégral du loyer courant avant l’audience. La résiliation du bail est alors suspendue pendant ces délais.
+Un dossier de surendettement arrête-t-il l’expulsion ?
+Pas automatiquement. Il peut aboutir à des mesures sur la dette, sans suspendre de lui-même la procédure d’expulsion.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Blog : droit du logement, congés, état des lieux, loyers | Scansa
+URL : https://scansa.fr/blog/
+
+Accueil / Blog
+Le blog de Scansa
+Le droit du logement, expliqué à fond.
+Logement indécent ou insalubre, congé du bailleur, état des lieux de sortie, encadrement des loyers, charges, travaux, impayés : des dossiers longs, sourcés article par article, écrits pour les locataires comme pour les propriétaires.
+Mis à jour le 26 novembre 2026
+Habitat indigne 9 m² Logement indécent, insalubre ou dangereux : les recours
+Non-décence, insalubrité, mise en sécurité : qui saisir, ce que devient le loyer, ce que doit le propriétaire.
+Lire le dossier
+Loyer 0 € Geler ou suspendre son loyer : ce que la loi permet
+Gel légal des logements F et G, révision à l’IRL qui se perd, suspension décidée par le juge : trois règles à ne pas confondre.
+Lire le dossier
+DPE et énergie 2028 Passoires thermiques : le calendrier, classe par classe
+G non décent depuis 2025, F en 2028, E en 2034 : à quel moment la règle touche un bail, et ce que chacun peut faire.
+Lire le dossier
+Congé et fin de bail 6 mois Congé du propriétaire : reprise, vente, motif sérieux
+Échéance, préavis, motif, préemption, locataires âgés : la lecture d’un congé, mention par mention.
+Lire le dossier
+Congé et fin de bail 2 h Logement vendu avec son locataire : les droits de chacun
+Le bail continue, le dépôt suit, les visites sont limitées : ce qu’une vente change, et ce qu’elle ne change pas.
+Lire le dossier
+État des lieux 10 % État des lieux de sortie, vétusté et dépôt de garantie
+Usure normale ou dégradation, délais d’un ou deux mois, majoration de 10 % : la restitution du dépôt, étape par étape.
+Lire le dossier
+Loyer +20 % Encadrement des loyers prolongé jusqu’en 2028
+Plafond à +20 %, complément de loyer, délais portés à un an : la règle prolongée par la loi du 21 novembre 2026.
+Lire le dossier
+Charges 6 mois Charges locatives et régularisation annuelle
+Provisions, décompte, justificatifs, étalement, prescription : la régularisation des charges, point par point.
+Lire le dossier
+Travaux 21 jours Travaux et réparations : qui paie quoi
+Réparations locatives, vétusté, chaudière, travaux urgents, recours : la répartition entre locataire et propriétaire.
+Lire le dossier
+Impayés 6 semaines Loyers impayés : la procédure d’expulsion étape par étape
+Commandement de payer, CCAPEX, audience, délais, trêve hivernale : la procédure d’impayés, dans l’ordre.
+Lire le dossier
+← Retour à l’accueil
+
+---

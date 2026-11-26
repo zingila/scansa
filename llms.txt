@@ -72,6 +72,19 @@ Les pages donnent une information générale, à jour au 26 novembre 2026. Elles
 - [Période d'essai : durées maximales et rupture](https://scansa.fr/guides/periode-d-essai-duree-maximale.html): Deux, trois ou quatre mois selon la catégorie. Un seul renouvellement, et rien sans mention écrite.
 - [Clause de mobilité : ce que le contrat peut prévoir](https://scansa.fr/guides/clause-de-mobilite.html): Zone géographique précise, pas d’extension par l’employeur seul, pas de mutation dans une autre société.
 
+## Blog : dossiers de fond
+
+- [Logement indécent, insalubre, dangereux](https://scansa.fr/blog/logement-indecent-insalubre-dangereux.html): Non-décence, insalubrité, mise en sécurité : qui saisir, ce que devient le loyer, ce que doit le propriétaire.
+- [Geler ou suspendre son loyer](https://scansa.fr/blog/geler-ou-suspendre-son-loyer.html): Gel légal des logements F et G, révision à l’IRL qui se perd, suspension décidée par le juge : trois règles à ne pas confondre.
+- [Passoires thermiques et DPE](https://scansa.fr/blog/dpe-passoires-thermiques-calendrier.html): G non décent depuis 2025, F en 2028, E en 2034 : à quel moment la règle touche un bail, et ce que chacun peut faire.
+- [Le congé du propriétaire](https://scansa.fr/blog/conge-du-proprietaire-reprise-vente-motif.html): Échéance, préavis, motif, préemption, locataires âgés : la lecture d’un congé, mention par mention.
+- [Vente d'un logement occupé](https://scansa.fr/blog/vente-logement-occupe-droits-locataire.html): Le bail continue, le dépôt suit, les visites sont limitées : ce qu’une vente change, et ce qu’elle ne change pas.
+- [État des lieux de sortie et dépôt](https://scansa.fr/blog/etat-des-lieux-sortie-vetuste-depot-garantie.html): Usure normale ou dégradation, délais d’un ou deux mois, majoration de 10 % : la restitution du dépôt, étape par étape.
+- [Encadrement des loyers](https://scansa.fr/blog/encadrement-des-loyers-complement-de-loyer.html): Plafond à +20 %, complément de loyer, délais portés à un an : la règle prolongée par la loi du 21 novembre 2026.
+- [Charges locatives](https://scansa.fr/blog/charges-locatives-regularisation.html): Provisions, décompte, justificatifs, étalement, prescription : la régularisation des charges, point par point.
+- [Travaux et réparations](https://scansa.fr/blog/travaux-et-reparations-qui-paie.html): Réparations locatives, vétusté, chaudière, travaux urgents, recours : la répartition entre locataire et propriétaire.
+- [Loyers impayés et expulsion](https://scansa.fr/blog/loyers-impayes-procedure-expulsion.html): Commandement de payer, CCAPEX, audience, délais, trêve hivernale : la procédure d’impayés, dans l’ordre.
+
 ## À propos
 
 - [Méthode et sources](https://scansa.fr/methode-et-sources.html): origine des règles citées, niveaux d'alerte, limites
