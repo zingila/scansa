@@ -4265,3 +4265,212 @@ Lire le dossier
 ← Retour à l’accueil
 
 ---
+
+---
+
+## Révision du loyer : calcul avec l’IRL 2026 | Scansa
+URL : https://scansa.fr/outils/revision-loyer-irl.html
+
+Accueil/Outils/Révision du loyer à l’IRL
+Outil gratuit
+Révision du loyer : le calcul avec l’indice de référence des loyers
+Votre loyer, le trimestre de référence de votre bail, l’année : l’outil donne le loyer révisé au plus, avec les indices de l’Insee jusqu’au 3e trimestre 2026.
+Mis à jour le 26 novembre 2026
+L’essentiel
+Nouveau loyer = loyer actuel × nouvel indice ÷ indice de référence du bail, sur le même trimestre un an plus tard.
+Pas de clause de révision dans le bail, pas de révision.
+Le bailleur a un an après la date de révision pour la demander ; elle s’applique à partir de sa demande, sans effet rétroactif.
+Logement classé F ou G au DPE : aucune révision possible.
+01Le calcul
+[Calculateur interactif sur la page]
+Le calcul se fait dans votre navigateur : rien de ce que vous saisissez n’est envoyé ni enregistré.
+02La règle
+La révision du loyer en cours de bail n’est possible que si le bail la prévoit. Elle a lieu une fois par an, à la date fixée par le bail ou, à défaut, à la date anniversaire du contrat. La hausse ne peut pas dépasser la variation de l’indice de référence des loyers (IRL) publié par l’Insee sur un an, pour le trimestre indiqué dans le bail.
+Après la date de révision, le bailleur a un an pour demander la révision. S’il laisse passer ce délai, il est réputé y avoir renoncé pour l’année écoulée. S’il la demande dans l’année, la révision prend effet à la date de sa demande : il ne peut pas réclamer les mois passés. Les mêmes règles valent en location meublée (article 25-9).
+À corriger
+Un rappel de révision sur les mois écoulés
+« Le loyer révisé s’applique depuis la date anniversaire du bail ; le rappel de 84 € sera ajouté à la prochaine échéance. »
+Une révision demandée après la date prévue au bail ne s’applique qu’à partir de la demande. Le rappel des mois antérieurs n’est pas dû.
+Loi du 6 juillet 1989, art. 17-1
+Ce que vous pouvez répondre
+Votre demande de révision m’est parvenue le [date]. L’article 17-1 de la loi du 6 juillet 1989 prévoit que la révision prend effet à compter de la demande. Je réglerai le loyer révisé à partir de cette date, sans rappel pour la période antérieure.
+03Les indices publiés
+Valeurs de l’IRL pour la France hexagonale, base 100 au 4e trimestre 1998. Le dernier indice publié est celui du 3e trimestre 2026 : 148,06, en hausse de 1,57 % sur un an. La Corse (143,80) et l’outre-mer (145,21) ont leur propre indice ; pour eux, saisissez les valeurs vous-même.
+Année | 1er trim. | 2e trim. | 3e trim. | 4e trim. |
+2026 | 146,60 | 148,37 | 148,06 | à paraître |
+2025 | 145,47 | 146,68 | 145,77 | 145,78 |
+2024 | 143,46 | 145,17 | 144,51 | 144,64 |
+2023 | 138,61 | 140,59 | 141,03 | 142,06 |
+2022 | 133,93 | 135,84 | 136,27 | 137,26 |
+2021 | 130,69 | 131,12 | 131,67 | 132,62 |
+2020 | 130,57 | 130,57 | 130,59 | 130,52 |
+2019 | 129,38 | 129,72 | 129,99 | 130,26 |
+Source : Insee, série 001515333. Chaque indice paraît au Journal officiel environ deux semaines après la fin du trimestre suivant.
+04Quand le loyer ne peut pas être révisé
+Le bail ne contient pas de clause de révision.
+Le logement est classé F ou G au DPE (article 17-1, issu de la loi Climat et résilience).
+Le bailleur demande la révision plus d’un an après la date prévue : l’année est perdue pour lui.
+La révision annuelle ne se confond pas avec la réévaluation d’un loyer manifestement sous-évalué au renouvellement du bail (article 17-2), qui suit une autre procédure, ni avec l’encadrement des loyers à la relocation dans les communes concernées.
+→À lire aussi
+Bail d’habitation : les mentions obligatoires Guide
+Zone tendue : préavis et évolution du loyer Guide
+DPE et passoires thermiques : le calendrier Blog
+Quittance de loyer à imprimer Outil
+?Questions fréquentes
+Le bailleur peut-il réviser le loyer si le bail ne le prévoit pas ?
+Non. La révision annuelle suppose une clause de révision dans le bail. Sans clause, le loyer reste le même jusqu’au renouvellement.
+Quel est le dernier IRL publié ?
+Celui du 3e trimestre 2026 : 148,06 pour la France hexagonale, soit +1,57 % sur un an. Celui du 4e trimestre 2026 paraîtra mi-janvier 2027.
+Le bailleur peut-il réclamer les mois passés ?
+Non. S’il demande la révision après la date prévue au bail, elle s’applique à partir de sa demande. Au-delà d’un an, il est réputé avoir renoncé pour l’année écoulée.
+Mon logement est classé G : le loyer peut-il augmenter ?
+Non. Un logement classé F ou G au DPE ne peut faire l’objet ni d’une révision, ni d’une majoration, ni d’une réévaluation du loyer.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Bail meublé : la liste du mobilier obligatoire | Scansa
+URL : https://scansa.fr/guides/bail-meuble-liste-du-mobilier.html
+
+Accueil/Guides/Bail meublé : le mobilier obligatoire
+Guide · Location
+Bail meublé : la liste du mobilier obligatoire et les règles du bail
+Onze équipements au minimum, un inventaire joint au bail, une durée d’un an. Ce qui fait qu’un logement est vraiment loué meublé, et ce qui change pour les deux parties.
+Mis à jour le 26 novembre 2026
+L’essentiel
+Un logement meublé doit permettre d’y dormir, manger et vivre au quotidien : le décret du 31 juillet 2015 fixe onze éléments minimum.
+Bail d’un an, ou neuf mois pour un étudiant ; dépôt de garantie de deux mois au plus.
+Un inventaire et un état détaillé du mobilier sont joints au bail.
+Préavis d’un mois pour le locataire ; trois mois avant l’échéance pour le congé du bailleur.
+01La liste du mobilier obligatoire
+L’article 25-4 de la loi du 6 juillet 1989 définit le logement meublé comme un logement garni de meubles en nombre et en qualité suffisants pour y dormir, manger et vivre convenablement. Le décret n° 2015-981 du 31 juillet 2015 en donne la liste minimale :
+Une literie comprenant couette ou couverture.
+Un dispositif d’occultation des fenêtres dans les pièces destinées à servir de chambre.
+Des plaques de cuisson.
+Un four ou un four à micro-ondes.
+Un réfrigérateur et un congélateur ou, au minimum, un réfrigérateur avec un compartiment à congélation à −6 °C ou moins.
+La vaisselle nécessaire à la prise des repas.
+Des ustensiles de cuisine.
+Une table et des sièges.
+Des étagères de rangement.
+Des luminaires.
+Du matériel d’entretien ménager adapté au logement.
+Il s’agit d’un minimum. Quand un élément manque, le logement risque d’être regardé comme loué vide, avec les règles de la location vide : bail de trois ans, dépôt d’un mois, préavis de trois mois hors zone tendue.
+À vérifier
+Un bail meublé sans inventaire, pour un logement à moitié équipé
+« Le logement est loué meublé. Le locataire déclare avoir pris connaissance des meubles. »
+Le bail meublé doit être accompagné d’un inventaire et d’un état détaillé du mobilier, établis à l’entrée et à la sortie. Une mention générale ne permet de vérifier ni la liste du décret ni l’état des meubles au départ.
+Loi du 6 juillet 1989, art. 25-4 et 25-5 ; décret n° 2015-981
+Ce que vous pouvez répondre
+Le bail est conclu en meublé. Les articles 25-4 et 25-5 de la loi du 6 juillet 1989 prévoient un inventaire et un état détaillé du mobilier joints au bail, et le décret du 31 juillet 2015 fixe la liste minimale des équipements. Je vous propose de dresser cet inventaire ensemble à la remise des clés et de compléter [élément manquant].
+02Durée, dépôt, préavis
+Durée : un an, reconduit tacitement ; neuf mois sans reconduction quand le locataire est étudiant (article 25-7).
+Dépôt de garantie : deux mois de loyer hors charges au plus (article 25-6).
+Préavis du locataire : un mois, à tout moment (article 25-8).
+Congé du bailleur : trois mois avant l’échéance, pour reprise, vente ou motif légitime et sérieux, motivé dans la lettre (article 25-8).
+Charges : provisions avec régularisation annuelle, ou forfait fixé au bail (article 25-10).
+Les mentions obligatoires du bail, l’état des lieux, le dossier de diagnostic technique et l’encadrement des loyers en zone tendue s’appliquent comme en location vide.
+03À l’entrée et à la sortie
+L’inventaire se fait en même temps que l’état des lieux. À la sortie, la comparaison des deux inventaires sert de base aux retenues sur le dépôt de garantie : un meuble usé par le temps n’est pas un meuble dégradé, et la vétusté reste à la charge du bailleur.
+→À lire aussi
+Dépôt de garantie : le maximum légal Guide
+Préavis du locataire : un mois ou trois Guide
+Bail mobilité : qui peut le signer Guide
+État des lieux de sortie et vétusté Blog
+?Questions fréquentes
+Que se passe-t-il s’il manque un équipement de la liste ?
+Le logement risque d’être regardé comme loué vide, avec un bail de trois ans, un dépôt d’un mois et un préavis de trois mois hors zone tendue.
+Le lave-linge fait-il partie de la liste ?
+Non. Le décret du 31 juillet 2015 ne l’impose pas. S’il est fourni, il figure à l’inventaire et le bailleur l’entretient.
+Un étudiant peut-il signer un bail de neuf mois ?
+Oui. Le bail meublé d’un étudiant peut être de neuf mois ; il prend fin à son terme sans reconduction tacite.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Trêve hivernale 2026-2027 : dates et exceptions | Scansa
+URL : https://scansa.fr/guides/treve-hivernale.html
+
+Accueil/Guides/Trêve hivernale 2026-2027
+Guide · Location
+Trêve hivernale 2026-2027 : ce qu’elle suspend, ce qu’elle laisse courir
+Du 1er novembre au 31 mars, aucune expulsion n’est exécutée et l’énergie n’est pas coupée pour impayé. La dette, elle, continue, et la procédure aussi.
+Mis à jour le 26 novembre 2026
+L’essentiel
+Du 1er novembre 2026 au 31 mars 2027, aucune expulsion ne peut être exécutée, sauf relogement assuré ou exceptions prévues par la loi.
+La procédure continue pendant ce temps : commandement, assignation et jugement restent possibles.
+Le loyer, ou l’indemnité d’occupation, reste dû.
+Les fournisseurs ne peuvent pas couper l’électricité, le gaz ou la chaleur d’une résidence principale pour impayé pendant la même période.
+01Ce que la trêve suspend
+L’article L412-6 du Code des procédures civiles d’exécution prévoit qu’il est sursis à toute mesure d’expulsion non exécutée au 1er novembre, jusqu’au 31 mars de l’année suivante. Seule l’exécution est suspendue : le bailleur peut délivrer un commandement de payer, saisir le juge et obtenir un jugement d’expulsion pendant l’hiver. L’expulsion pourra être exécutée à partir du 1er avril, après le commandement de quitter les lieux et son délai de deux mois.
+La trêve ne s’applique pas quand le relogement des occupants est assuré dans des conditions suffisantes, respectant l’unité et les besoins de la famille.
+02Les exceptions
+Les personnes entrées sans droit ni titre dans le domicile d’autrui à l’aide de manœuvres, de menaces, de voies de fait ou de contrainte : la trêve ne les protège pas.
+Pour un autre lieu occupé de cette manière, le juge peut réduire ou supprimer le bénéfice de la trêve.
+Le relogement assuré, mentionné plus haut.
+03Électricité, gaz, chaleur et eau
+Du 1er novembre au 31 mars, les fournisseurs d’électricité, de chaleur et de gaz ne peuvent pas interrompre la fourniture d’une résidence principale pour une facture impayée (article L115-3 du Code de l’action sociale et des familles). Un fournisseur d’électricité peut réduire la puissance, sauf pour les ménages qui bénéficient du chèque énergie ou d’une aide du fonds de solidarité pour le logement. Pour l’eau, la coupure d’une résidence principale est interdite toute l’année.
+04Locataire ou bailleur : quoi faire pendant l’hiver
+Pour le locataire, la trêve donne du temps, pas un effacement de la dette. C’est le moment de demander un plan d’apurement au bailleur, de saisir le fonds de solidarité pour le logement ou de demander des délais de paiement au juge, qui peut en accorder jusqu’à trois ans.
+Pour le bailleur, la procédure se prépare : commandement de payer visant la clause résolutoire, signalement à la commission de prévention des expulsions, assignation. L’exécution, elle, attend le 1er avril.
+Ce que vous pouvez écrire au bailleur
+Je vous confirme ma volonté de régler la dette de [montant]. Je vous propose de verser [montant] par mois en plus du loyer courant à partir du [date], et je dépose en parallèle une demande auprès du fonds de solidarité pour le logement de [département].
+→À lire aussi
+Loyers impayés : la procédure dans l’ordre Blog
+Un acte reçu : ce qu’il ouvre et les délais Guide
+GLI et caution : pas les deux Guide
+?Questions fréquentes
+Le locataire peut-il arrêter de payer le loyer pendant la trêve ?
+Non. Le loyer ou l’indemnité d’occupation reste dû, et la dette continue de s’accumuler.
+Un jugement d’expulsion peut-il être rendu en hiver ?
+Oui. La trêve suspend l’exécution de l’expulsion, pas la procédure. Le jugement peut être rendu et exécuté à partir du 1er avril.
+La trêve protège-t-elle les occupants d’un domicile squatté ?
+Non. Elle ne s’applique pas aux personnes entrées dans le domicile d’autrui par manœuvres, menaces, voies de fait ou contrainte.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil
+
+---
+
+## Sous-location : accord écrit du bailleur et prix | Scansa
+URL : https://scansa.fr/guides/sous-location-accord-du-bailleur.html
+
+Accueil/Guides/Sous-location : l’accord du bailleur
+Guide · Location
+Sous-location : l’accord écrit du bailleur et le loyer au m²
+Une chambre, un été, une plateforme de courte durée : toute sous-location demande l’accord écrit du bailleur, et le prix au m² ne peut pas dépasser celui du bail.
+Mis à jour le 26 novembre 2026
+L’essentiel
+Le locataire ne peut sous-louer qu’avec l’accord écrit du bailleur, qui porte aussi sur le prix.
+Le loyer au m² demandé au sous-locataire ne peut pas dépasser celui que paie le locataire.
+Le locataire remet au sous-locataire l’accord écrit du bailleur et la copie du bail.
+Le sous-locataire n’a aucun droit à faire valoir envers le bailleur quand le bail principal prend fin.
+01La règle
+L’article 8 de la loi du 6 juillet 1989 interdit au locataire de céder son bail ou de sous-louer le logement sans l’accord écrit du bailleur, y compris sur le prix du loyer. La règle vaut en location vide comme en meublé, et pour une partie du logement comme pour la totalité, une chambre louée à un étudiant ou une location de courte durée sur une plateforme.
+Quand le bailleur est d’accord, le prix au mètre carré de surface habitable demandé au sous-locataire ne peut pas dépasser celui payé par le locataire principal. Le locataire transmet au sous-locataire l’autorisation écrite du bailleur et la copie du bail en cours.
+À corriger
+Une sous-location plus chère que le loyer principal
+« Chambre de 12 m² dans un 60 m², 550 € par mois charges comprises. »
+Si le locataire paie 1 100 € pour 60 m², soit 18,33 € le m², la chambre de 12 m² ne peut pas être sous-louée plus de 220 € hors charges, même avec l’accord du bailleur.
+Loi du 6 juillet 1989, art. 8
+02Sans accord du bailleur
+Une sous-location non autorisée est un manquement au bail. Le bailleur peut demander la résiliation du bail au juge. La Cour de cassation a jugé, le 12 septembre 2019, que les sous-loyers perçus sans accord du bailleur sont des fruits civils qui lui reviennent : le locataire peut être condamné à les lui rembourser.
+Ce que vous pouvez écrire au bailleur
+Je souhaite sous-louer [une chambre / le logement] du [date] au [date]. Conformément à l’article 8 de la loi du 6 juillet 1989, je sollicite votre accord écrit, pour un loyer de [montant] €, soit [montant] € par m², inférieur au loyer au m² de mon bail.
+03Le sous-locataire
+Le sous-locataire n’a de contrat qu’avec le locataire principal. Quand le bail principal prend fin, par congé ou résiliation, il ne peut se prévaloir d’aucun droit envers le bailleur ni d’aucun titre d’occupation. Avant d’emménager, demandez l’accord écrit du bailleur et la copie du bail : ce sont les deux pièces que la loi impose de vous remettre.
+Le logement social obéit à des règles propres : la sous-location y est en principe interdite, hors les cas prévus par le Code de la construction et de l’habitation.
+→À lire aussi
+Colocation : la clause de solidarité Guide
+Location saisonnière : le contrat Guide
+Bail d’habitation : les mentions obligatoires Guide
+?Questions fréquentes
+Puis-je louer mon logement sur une plateforme pendant mes vacances ?
+Seulement avec l’accord écrit du bailleur, qui porte aussi sur le prix. Sans accord, les sommes perçues peuvent devoir lui être reversées.
+Le bailleur peut-il refuser la sous-location ?
+Oui. La loi lui laisse le choix ; son accord doit être écrit et porter sur le prix.
+Que devient le sous-locataire si le bail principal prend fin ?
+Il n’a aucun droit envers le bailleur ni aucun titre d’occupation. Son contrat ne vaut qu’avec le locataire principal.
+Cette page donne une information générale, à jour au 26 novembre 2026. Elle ne remplace pas l’avis d’un professionnel du droit sur votre situation. Les textes cités se consultent sur Légifrance ; notre méthode explique comment ils sont choisis et vérifiés.
+← Retour à l’accueil

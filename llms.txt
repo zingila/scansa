@@ -42,6 +42,7 @@ Les pages donnent une information générale, à jour au 26 novembre 2026. Elles
 - [Prix d'un état des lieux](https://scansa.fr/outils/frais-etat-des-lieux.html)
 - [Congé du bail commercial](https://scansa.fr/outils/conge-bail-commercial.html)
 - [Préavis du locataire](https://scansa.fr/outils/preavis-locataire.html)
+- [Révision du loyer à l'IRL](https://scansa.fr/outils/revision-loyer-irl.html): loyer révisé au plus, indices Insee jusqu'au 3e trimestre 2026 (148,06), gel des logements F et G.
 - [Période d'essai](https://scansa.fr/outils/periode-d-essai.html)
 - [Validité d'un justificatif](https://scansa.fr/outils/validite-justificatif-de-domicile.html)
 - [Tous les outils](https://scansa.fr/outils/)
@@ -57,6 +58,9 @@ Les pages donnent une information générale, à jour au 26 novembre 2026. Elles
 - [Quittance de loyer : gratuite et sur demande](https://scansa.fr/guides/quittance-de-loyer.html): Gratuite, sur demande, loyer et charges distingués. Aucun frais d’envoi ni de relance.
 - [Résiliation en ligne : ce que la loi impose](https://scansa.fr/guides/resiliation-en-trois-clics.html): Ce qui se souscrit en ligne se résilie en ligne, gratuitement. Le parcours, ses limites, le message à envoyer.
 - [Clauses abusives : liste noire et liste grise](https://scansa.fr/guides/clauses-abusives-liste-noire-liste-grise.html): Douze clauses toujours interdites, dix présumées abusives : les deux listes en clair, et comment s’en servir.
+- [Bail meublé : la liste du mobilier obligatoire](https://scansa.fr/guides/bail-meuble-liste-du-mobilier.html): onze équipements du décret 2015-981, inventaire, un an, deux mois de dépôt.
+- [Sous-location : l'accord écrit du bailleur](https://scansa.fr/guides/sous-location-accord-du-bailleur.html): accord écrit sur le principe et le prix, loyer au m² plafonné (art. 8).
+- [Trêve hivernale 2026-2027](https://scansa.fr/guides/treve-hivernale.html): du 1er novembre au 31 mars, expulsions suspendues, énergie maintenue, procédure qui continue.
 - [Bail mobilité : qui peut le signer, ce qu'il interdit](https://scansa.fr/guides/bail-mobilite.html): Motif, durée d’un à dix mois, aucun dépôt de garantie, un mois de préavis.
 - [Bail commercial : durée, congé, renouvellement](https://scansa.fr/guides/bail-commercial-clauses.html): Neuf ans, congé triennal, renouvellement, clause résolutoire.
 - [Location saisonnière : le contrat et ses règles](https://scansa.fr/guides/location-saisonniere-contrat.html): Contrat écrit, prix, état descriptif, quatre-vingt-dix jours au plus.

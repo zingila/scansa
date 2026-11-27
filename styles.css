@@ -643,3 +643,35 @@ textarea.form-control { min-height: 140px; resize: vertical; }
 .blog-liste p { font-size: 15px; line-height: 1.5; margin: 0 0 18px; }
 .blog-liste .mono { margin-top: auto; color: var(--ink); }
 @media (max-width: 760px) { .blog-liste { grid-template-columns: 1fr; } }
+
+/* ==========================================================================
+   Animations (anim.js, 26 novembre 2026). Tout état masqué dépend de
+   html.anim, posé par le script : sans script, rien n'est caché.
+   ========================================================================== */
+html.anim .rv { opacity: 0; transform: translateY(18px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+html.anim .rv.in { opacity: 1; transform: none; }
+
+/* héros : envol des contrats vers le téléphone */
+html.anim .hero { overflow: clip; }
+.hero-sky { position: absolute; top: -40px; bottom: -60px; left: -6%; width: 150%; height: calc(100% + 100px); pointer-events: none; z-index: 0; }
+.hero-anim .device { z-index: 1; transition: transform .25s ease; }
+.hero-anim .device.gulp { animation: gulp .42s ease; }
+@keyframes gulp { 40% { transform: scale(1.018); box-shadow: 0 2px 4px rgba(20,17,20,.1), 0 30px 60px -12px rgba(20,17,20,.28), 0 0 0 6px rgba(200,40,46,.1); } }
+html.anim .hero-anim .scr-sum, html.anim .hero-anim .scr-list li { opacity: 0; transform: translateY(8px); transition: opacity .45s ease, transform .45s ease, background-color 1.2s ease; }
+html.anim .hero-anim .scr-sum.on, html.anim .hero-anim .scr-list li.on { opacity: 1; transform: none; }
+html.anim .hero-anim .scr-list li.on { animation: rowflash 1.4s ease; }
+@keyframes rowflash { 0% { background: rgba(200,40,46,.08); } 100% { background: transparent; } }
+.hero-anim .screen::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--red); box-shadow: 0 0 14px 3px rgba(200,40,46,.35); opacity: 0; z-index: 3; }
+html.anim .hero-anim:not(.done) .screen::before { animation: screenscan 2.4s ease-in-out .4s infinite; }
+@keyframes screenscan { 0% { top: 12%; opacity: 0; } 15% { opacity: .9; } 85% { opacity: .9; } 100% { top: 92%; opacity: 0; } }
+@media (max-width: 960px) { .hero-sky { left: -8%; width: 116%; } }
+
+/* rapport de la section « analyse » : ligne de lecture */
+.report.scan-ready { position: relative; }
+.report.scan-ready::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; background: var(--red); box-shadow: 0 0 18px 4px rgba(200,40,46,.3); opacity: 0; pointer-events: none; }
+.report.scanning::after { animation: reportscan 2.1s cubic-bezier(.45,0,.55,1) .15s forwards; }
+@keyframes reportscan { 0% { top: 0; opacity: 0; } 8% { opacity: 1; } 92% { opacity: 1; } 100% { top: 100%; opacity: 0; } }
+html.anim .report.scan-ready .report-row { opacity: .12; transition: opacity .5s ease; }
+html.anim .report.scan-ready .report-row.on { opacity: 1; }
+html.anim .report.scan-ready .report-row .st { transform: scale(.85); transition: transform .4s cubic-bezier(.3,1.6,.5,1); }
+html.anim .report.scan-ready .report-row.on .st { transform: none; }
