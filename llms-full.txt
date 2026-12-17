@@ -7,8 +7,8 @@ Information générale sur le droit français, à jour au 26 novembre 2026. Ne r
 ## Vérifier un bail, un état des lieux, un contrat de travail | Scansa
 URL : https://scansa.fr/
 
-Scansa, le tiers de confiance du logement Les documents du logement, vérifiés selon la règle.
-Scansa lit votre bail, votre état des lieux ou le courrier reçu et dit, article de loi à l’appui, ce qui respecte la règle, ce qui est à corriger et quoi faire. La même lecture pour le locataire et pour le propriétaire.
+Locataires et propriétaires Le droit du logement, accessible à tous, au bon moment.
+Une question, un bail, un courrier : en moins d’une minute, Scansa vous dit ce que prévoit la loi, ce que vous pouvez faire et avant quelle date. Dans votre langue, et à écouter si vous préférez.
 Télécharger sur App Store
 Obtenir sur Google Play
 Gratuit pour commencer · iPhone et Android · noté 5/5 sur l’App Store (6 notes au 10 novembre 2026)
@@ -20,29 +20,29 @@ Rapport d’analyse
 À vérifier Provision pour charges Loi 89-462 · art. 23
 Conforme Révision selon l’IRL Loi 89-462 · art. 17-1
 Exemple de rapport, données fictives
-Un tiers de confiance
-La même lecture pour le locataire et pour le propriétaire.
-Scansa ne défend personne. Il compare le document à la règle et le dit de la même façon à celui qui loue et à celui qui met en location : une base claire pour les deux parties.
+L’information au bon moment
+Trop de personnes découvrent leurs droits trop tard.
+L’information juridique existe, mais elle n’arrive pas toujours à temps. Que vous louiez ou que vous mettiez en location, Scansa vous la donne au moment où vous en avez besoin, de la même façon à chacun.
 Si vous louez
-Relire le bail avant de le signer, ou pendant qu’il court.
-Savoir quelles pièces le bailleur peut demander pour le dossier.
-Vérifier l’état des lieux, le congé et le préavis.
-Comprendre un acte extrajudiciaire reçu et ses délais.
+Un bail à signer, sans être sûr de tout comprendre.
+Un dépôt de garantie qui ne revient pas.
+Un courrier reçu, avec une date limite.
+Un logement mis en vente, ou en mauvais état.
 Scansa pour les locataires
 Si vous mettez en location
-Relire le bail avant de l’envoyer : dépôt, durée, révision, mentions.
-Contrôler la nature et la date d’un justificatif de domicile.
-Préparer un état des lieux complet et un congé dans les formes.
-Connaître les garanties que la loi permet de demander.
+Un bail à mettre à jour avant de l’envoyer.
+Un loyer à réviser : à quelle date, de combien.
+Des loyers impayés : les étapes et les délais.
+Des travaux : ce qui est à votre charge, et ce qui ne l’est pas.
 Scansa pour les propriétaires
 Comment ça marche
-Trois étapes, un rapport.
-Photographiez ou importez
-Les pages du document, ou le PDF. Scansa en extrait le texte et reconnaît le type de document.
-Scansa compare à la règle
-Chaque clause est rapprochée des 932 articles de sa base. Le modèle énonce la règle, le programme en déduit l’article.
-Lisez le rapport
-Conforme, à vérifier, à corriger : chaque point cite son article et dit quoi faire. Une trentaine de secondes pour un bail de trois pages.
+Une question, un bail, un courrier.
+Posez votre question ou photographiez le document
+Un bail, un état des lieux, un courrier reçu, ou simplement une question sur votre situation.
+Scansa le compare à la loi
+Chaque point est rapproché des textes en vigueur, et l’article appliqué est cité.
+Vous savez quoi faire, et avant quand
+Ce que prévoit la loi, ce que vous pouvez faire et les délais à respecter. À lire, ou à écouter dans votre langue.
 Un rapport d’exemple
 Chaque point cite son article et dit quoi faire.
 Voici ce que Scansa rend pour un bail de logement vide. Le locataire et le propriétaire reçoivent exactement le même rapport.
@@ -79,7 +79,7 @@ Que faire : rien à changer.
 Loi 89-462 art. 7 g et 4 b
 Exemple fictif. Une analyse automatique peut se tromper : chaque alerte cite son article pour que chacun puisse la vérifier.
 Ce que Scansa vérifie
-Neuf familles de documents.
+Du bail au courrier reçu.
 Le logement d’abord, du bail à l’acte reçu, et le contrat de travail. Pour chacun, Scansa sait ce qu’il vérifie et ce qu’il ne juge pas.
 Bail d’habitation, vide ou meublé
 Dépôt de garantie, durée, révision du loyer, loyer de référence, zone tendue, diagnostics, garanties demandées.
@@ -129,7 +129,7 @@ Ce que Scansa fait, et ce qu’il ne fait pas.
 La même lecture pour les deux parties
 Le rapport ne change pas selon que vous louez ou que vous mettez en location. La règle est la même pour tous.
 L’article, toujours
-Chaque point cite le texte appliqué. Le modèle énonce la règle, le programme en déduit l’article : vous pouvez tout vérifier sur Légifrance.
+Chaque point cite le texte appliqué : vous pouvez tout vérifier sur Légifrance.
 Ce que Scansa ne juge pas
 Scansa ne déclare jamais un document conforme dans son ensemble, ne juge pas l’état réel d’un logement sur photo et n’annule aucun acte : seul un juge le peut.
 Vos documents
@@ -166,6 +166,7 @@ Tous les outils
 Bientôt
 Pour les professionnels de l’immobilier.
 Agences, gestionnaires, administrateurs de biens : une version de Scansa pour relire les baux et les dossiers à plusieurs est en préparation.
+Collectivités, associations, structures d’accompagnement : parlons de l’information de vos habitants à contact@scansa.fr.
 En savoir plus
 Relire un bail avant de l’envoyer au locataire
 Contrôler les justificatifs d’un dossier de location
@@ -174,11 +175,11 @@ Donner aux deux parties la même lecture du document
 Questions fréquentes
 Avant de commencer.
 Qu’est-ce que Scansa ?
-Scansa est une application pour iPhone et Android qui vérifie les documents du logement selon la règle. Vous photographiez les pages ou vous importez le PDF : l’application en extrait le texte, compare chaque clause aux textes qui s’appliquent et rend un rapport. Chaque point est classé conforme, à vérifier ou à corriger, cite son article et dit quoi faire.
-Scansa ne prend le parti de personne : le rapport est le même que vous soyez locataire ou propriétaire.
+Scansa est une application pour iPhone et Android qui rend le droit du logement accessible. Vous posez une question, ou vous photographiez un bail, un état des lieux ou un courrier reçu : Scansa vous dit en moins d’une minute ce que prévoit la loi, ce que vous pouvez faire et avant quelle date. Chaque point cite son article, et la réponse peut s’écouter dans votre langue.
+Scansa ne prend le parti de personne : la réponse est la même que vous soyez locataire ou propriétaire.
 À qui Scansa s’adresse-t-il ?
-Aux locataires qui veulent relire un bail, un état des lieux ou un courrier avant de répondre, et aux propriétaires qui veulent un bail et un dossier en règle avant de les envoyer. Un salarié peut aussi faire vérifier la période d’essai ou les mentions de son CDD.
-Une version pour les professionnels de l’immobilier est en préparation.
+Aux locataires qui veulent comprendre un bail, un état des lieux ou un courrier avant de signer ou de répondre, et aux propriétaires qui veulent louer sur des bases claires. Un salarié peut aussi faire vérifier la période d’essai ou les mentions de son CDD.
+Les collectivités, les associations et les structures qui accompagnent les habitants peuvent nous écrire pour en parler. Une version pour les professionnels de l’immobilier est en préparation.
 Quels documents Scansa analyse-t-il ?
 Le bail d’habitation vide ou meublé, le bail mobilité , le bail commercial , la location saisonnière et la location d’une résidence secondaire. Autour du bail : l’état des lieux, le congé, le préavis, la mise en demeure et les actes extrajudiciaires reçus. Hors du logement : la période d’essai et le CDD dans le contrat de travail .
 Scansa contrôle aussi les justificatifs de domicile : la nature du document, sa date et l’adresse.
@@ -2492,19 +2493,19 @@ Une référence inexacte, une règle qui a changé, une phrase peu claire : écr
 
 ---
 
-## À propos de Scansa, le tiers de confiance du logement | Scansa
+## À propos de Scansa : le droit du logement accessible à tous | Scansa
 URL : https://scansa.fr/a-propos.html
 
 Accueil / À propos
 À propos
-Scansa, le tiers de confiance du logement
-Un bail, un état des lieux, un justificatif, un acte reçu : on signe ou on répond souvent sans savoir ce que la règle prévoit. Scansa a été créé pour que les deux parties lisent le même document de la même façon.
+Scansa, le droit du logement accessible à tous
+Un bail à signer, un dépôt de garantie qui ne revient pas, un courrier avec une date limite : trop de personnes découvrent leurs droits trop tard. Scansa a été créé pour que chacun, locataire ou propriétaire, sache ce que prévoit la loi au moment où il en a besoin.
 Télécharger sur App Store
 Obtenir sur Google Play
-Mis à jour le 26 novembre 2026
+Mis à jour le 17 décembre 2026
 01 Ce que fait Scansa
-Scansa est une application pour iPhone et Android qui vérifie les documents du logement selon la règle. Vous photographiez les pages ou vous importez le PDF ; l’application compare chaque clause aux textes qui s’appliquent, classe chaque point conforme, à vérifier ou à corriger, cite l’article et dit quoi faire.
-Scansa se veut un tiers de confiance : il ne défend ni le locataire ni le propriétaire, et rend le même rapport aux deux parties. Il sert avant la signature comme après : pour relire un bail avant un congé, préparer la restitution du dépôt de garantie ou vérifier une clause.
+Scansa est une application pour iPhone et Android qui rend le droit du logement accessible. Vous posez une question, ou vous photographiez un bail, un état des lieux ou un courrier reçu ; l’application compare chaque point aux textes qui s’appliquent, cite l’article et dit quoi faire, et avant quelle date. La réponse peut aussi s’écouter dans votre langue.
+Scansa ne prend le parti de personne : il ne défend ni le locataire ni le propriétaire, et donne la même réponse aux deux parties. Il sert avant la signature comme après : pour relire un bail avant un congé, préparer la restitution du dépôt de garantie ou vérifier une clause.
 02 Ce que Scansa vérifie
 Bail d’habitation, état des lieux, courriers Location
 Bail mobilité Location
@@ -2875,7 +2876,7 @@ Un document que l’application ne reconnaît pas est refusé : il n’est ni en
 Scansa vérifie un document selon la règle qui s’applique à lui, et rend le même rapport à chacune des parties. Un locataire et son propriétaire qui font lire le même bail obtiennent les mêmes constats, avec les mêmes articles.
 Pour chaque type de document, l’application sait quels textes s’appliquent : la loi du 6 juillet 1989 pour le bail d’habitation, le code civil pour la résidence secondaire, le code de commerce pour le bail commercial, le code du tourisme pour la location saisonnière, le code du travail pour le contrat de travail. Elle n’applique pas une règle hors de son champ : la loi de 1989 n’est jamais opposée à une location saisonnière.
 Un modèle de contrat non rempli est lu lui aussi, mais seules ses clauses sont vérifiées : sans noms, sans dates et sans montants, le reste ne peut pas l’être.
-02 Les documents du logement
+02 Le logement
 Bail d’habitation, vide ou meublé
 Ce que Scansa vérifie : chaque clause, comparée à l’article qui la régit ; les signatures ; le diagnostic de performance énergétique et la notice d’information ; l’inventaire du mobilier pour un meublé ; le dépôt de garantie (un mois de loyer hors charges en location vide, deux en meublé) ; la durée (neuf mois réservés aux étudiants en meublé, six ans lorsque le bailleur est une personne morale) ; la révision du loyer d’un logement classé F ou G ; le loyer de référence et la zone tendue ; le cumul d’une assurance loyers impayés et d’une caution ; les charges, les réparations, les pièces demandées et les honoraires.
 Ce qu’il ne juge pas : le montant du loyer au regard du marché, sauf là où un loyer de référence s’applique.
