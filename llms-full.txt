@@ -179,7 +179,7 @@ Scansa est une application pour iPhone et Android qui rend le droit du logement 
 Scansa ne prend le parti de personne : la réponse est la même que vous soyez locataire ou propriétaire.
 À qui Scansa s’adresse-t-il ?
 Aux locataires qui veulent comprendre un bail, un état des lieux ou un courrier avant de signer ou de répondre, et aux propriétaires qui veulent louer sur des bases claires. Un salarié peut aussi faire vérifier la période d’essai ou les mentions de son CDD.
-Les collectivités, les associations et les structures qui accompagnent les habitants peuvent nous écrire pour en parler. Une version pour les professionnels de l’immobilier est en préparation.
+Une version pour les professionnels de l’immobilier est en préparation.
 Quels documents Scansa analyse-t-il ?
 Le bail d’habitation vide ou meublé, le bail mobilité , le bail commercial , la location saisonnière et la location d’une résidence secondaire. Autour du bail : l’état des lieux, le congé, le préavis, la mise en demeure et les actes extrajudiciaires reçus. Hors du logement : la période d’essai et le CDD dans le contrat de travail .
 Scansa contrôle aussi les justificatifs de domicile : la nature du document, sa date et l’adresse.
