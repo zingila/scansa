@@ -487,19 +487,6 @@ textarea.form-control { min-height: 140px; resize: vertical; }
 .duo-card .link-arrow { margin-top: auto; }
 @media (max-width: 800px) { .duo { grid-template-columns: 1fr; } .duo-card { padding: 24px 22px 20px; } }
 
-/* professionnels */
-.pros { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; background: var(--ink); color: #fff; border-radius: 28px; padding: 56px; }
-.pros h2 { color: #fff; margin: 0 0 16px; }
-.pros p { color: rgba(255, 255, 255, .74); margin: 0 0 14px; }
-.pros .eyebrow { color: rgba(255, 255, 255, .6); }
-.pros ul { list-style: none; margin: 0; padding: 0; }
-.pros li { padding: 13px 0; border-bottom: 1px solid rgba(255, 255, 255, .14); color: rgba(255, 255, 255, .88); font-size: 15.5px; }
-.pros li:first-child { border-top: 1px solid rgba(255, 255, 255, .14); }
-.pros .btn-ghost { color: #fff; border-color: rgba(255, 255, 255, .35); margin-top: 10px; }
-.pros .btn-ghost:hover { border-color: #fff; }
-.soon { display: inline-block; font-size: 12px; font-weight: 600; color: var(--ink); background: var(--rose); border-radius: 980px; padding: 4px 10px; margin: 0 0 16px; }
-@media (max-width: 860px) { .pros { grid-template-columns: 1fr; padding: 34px 24px; gap: 28px; border-radius: 22px; } }
-
 /* questions de l'accueil */
 .home-faq { max-width: 800px; margin: 0 auto; }
 
