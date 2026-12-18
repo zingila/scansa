@@ -180,6 +180,9 @@ strong { font-weight: 600; }
 .notice p:last-child { margin: 0; }
 .reset-actions { display: flex; margin: 26px 0 20px; }
 .legal-body .reset-actions .btn-red { color: #fff; text-decoration: none; }
+/* boutons placés dans un texte : la règle des liens (.legal-body a) ne doit pas les mettre en noir souligné */
+.legal-body a.btn-red, .legal-body a.btn-red:hover, .legal-body a.btn, .legal-body a.btn:hover { color: #fff; text-decoration: none; }
+.legal-body a.btn-ghost { text-decoration: none; }
 
 /* l'essentiel en quelques lignes */
 .gist { background: var(--soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 28px 20px; margin: 0 0 44px; }

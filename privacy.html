@@ -54,7 +54,7 @@
       <header class="legal-head">
         <p class="eyebrow">Légal</p>
         <h1>Politique de confidentialité</h1>
-        <p class="mono">Dernière mise à jour : 1 mars 2026</p>
+        <p class="mono">Dernière mise à jour : 18 décembre 2026</p>
       </header>
 
       <div class="legal-body">
@@ -73,12 +73,22 @@
         <p>Scansa est conçu pour garantir la confidentialité absolue des documents personnels :</p>
         <ul>
           <li>Tous les contrats et documents transmis sont traités uniquement pour procéder à l’analyse juridique.</li>
-          <li>Les données extraites par reconnaissance optique de caractères (OCR) sont analysées temporairement par nos systèmes d’Intelligence Artificielle et ne sont jamais utilisées pour entraîner nos modèles de base sans consentement explicite.</li>
-          <li>Les utilisateurs disposent d’un contrôle total sur leurs documents (fonctionnalité de suppression complète de l’historique et des fichiers en base de données).</li>
+          <li>Le texte de vos documents est lu et analysé par des modèles d’intelligence artificielle de nos prestataires OpenAI et Groq (voir ci-dessous). Scansa n’entraîne aucun modèle avec vos documents, et OpenAI n’utilise pas les données que Scansa lui transmet pour entraîner ses modèles.</li>
+          <li>Vos documents restent sur votre compte jusqu’à ce que vous les supprimiez : chaque document se supprime depuis l’historique, et la suppression du compte efface tout (<a href="suppression-compte.html">voir comment</a>).</li>
         </ul>
 
-        <h2><span class="num">03</span>Hébergement des données</h2>
-        <p>L’infrastructure technique de l’application (base de données, fichiers, authentification) s’appuie sur la plateforme technique moderne Supabase. Les données sont hébergées de manière sécurisée sur des serveurs situés géographiquement en accord avec les normes européennes RGPD.</p>
+        <h2><span class="num">03</span>Hébergement des données et prestataires</h2>
+        <p>L’infrastructure technique de l’application (base de données, fichiers, authentification) s’appuie sur Supabase. Les données sont hébergées à Paris (France).</p>
+        <p>Pour fonctionner, l’application fait appel aux prestataires suivants. Ils traitent les données pour notre compte, uniquement pour rendre le service :</p>
+        <ul>
+          <li><strong>Supabase :</strong> hébergement du compte, des documents, des analyses et des conversations avec l’assistant.</li>
+          <li><strong>OpenAI (États-Unis) :</strong> lecture du texte des photos, recherche dans les textes de loi et réponses de l’assistant juridique. Les données reçues sont conservées 30 jours au plus, pour la détection des abus.</li>
+          <li><strong>Groq (États-Unis) :</strong> analyse du texte des documents et traduction de la synthèse pour la lecture audio. Par défaut, Groq ne conserve pas les données des requêtes.</li>
+          <li><strong>RevenueCat (États-Unis) :</strong> gestion des abonnements. Le paiement lui-même passe par l’App Store ou Google Play.</li>
+          <li><strong>Expo (États-Unis) :</strong> mises à jour de l’application, avec un identifiant technique tiré au hasard, sans lien avec votre identité.</li>
+          <li><strong>IONOS (Allemagne) :</strong> envoi des e-mails de l’application (création du compte, mot de passe oublié).</li>
+        </ul>
+        <p>Les prestataires établis aux États-Unis reçoivent ces données dans le cadre des garanties prévues par le RGPD pour les transferts hors de l’Union européenne (clauses contractuelles types de la Commission européenne).</p>
         <p>Sur ce site, nous comptons les visites pour savoir quelles pages sont lues et d’où viennent nos visiteurs. Cette mesure n’utilise aucun cookie et ne sert à aucune publicité : un identifiant tiré au hasard est gardé 13 mois au plus dans votre navigateur, et nous ne recevons que la page ouverte, le site d’où vous arrivez, la largeur de l’écran, la langue du navigateur, le temps passé et la part de la page lue. Ces chiffres sont rangés dans notre tableau de statistiques (Google) et ne servent qu’à nous. Si votre navigateur demande à ne pas être suivi, rien n’est envoyé. <button type="button" id="mesure-refus" class="legal-refus">Ne plus être compté sur ce navigateur</button></p>
 
         <h2><span class="num">04</span>Vos droits (RGPD)</h2>
